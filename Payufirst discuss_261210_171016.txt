@@ -1,0 +1,392 @@
+Speaker 1 (00:00)
+I will share the table where we store the risk hold volley flags. When the risk team Put on hold The fullest trees available in those tables. So you can use that And reasons, I think, in the Same table there.
+
+Speaker 1 (00:25)
+You will find reasons also, but the reasons are like not very Accurate or specific. I would say, okay, and those are pretty generic.
+
+Speaker 2 (00:39)
+And this also unboarding data, customer data, like who is making payments and payment instrument data. And I pin.
+
+Speaker 1 (00:46)
+So in translation data, you will have this thing, right? All this, I think
+
+Speaker 2 (00:50)
+Great, I think
+
+Speaker 1 (00:53)
+You can explore the transition data. Once the tablem, you already have consolidated dB transactions. So it will contain all these.
+
+Speaker 1 (01:03)
+If something is missing, then you can let me know.
+
+Speaker 2 (01:07)
+Okay. Okay? So dimensions like we want to explore is one is the vintage so vintage, that would be in transaction data only, right?
+
+Speaker 2 (01:17)
+Volume business type activity like whether the inactive or active merchants
+
+Speaker 1 (01:25)
+Aren't it that you can fetch front transaction data and what line of business? But mcc, that will be there in one sales for stable. That will be your merchant master.
+
+Speaker 2 (01:36)
+Kind of okay and integral, like seamless and non seamless adults will be there in the transaction data only you think.
+
+Speaker 1 (01:45)
+That you will have to see. Once I am also not sure about that. You can check once if that is present in the transition table.
+
+Speaker 1 (01:58)
+If it is not present. Then let me know I will Talk to someone.
+
+Speaker 2 (02:05)
+Okay. And activity. And So do we have something like, you know, acquisition, like something like enterprise, kind of emerchant partnership or organic merchant?
+
+Speaker 1 (02:24)
+Ah, that all the all those things will be in the sales for stable. Now, all the merchant related information will be there. What type of entity?
+
+Speaker 1 (02:35)
+What line of business? What is the like? How the merchant came like?
+
+Speaker 1 (02:41)
+Is it direct merchant or partner merchant? All those things will be there.
+
+Speaker 2 (02:51)
+Okay, I think most of the things is in that transaction data only which you guys have shared and some other. What are the other tables? Also?
+
+Speaker 2 (02:59)
+If you just list it out, just text us that the table name with the schema in just start looking at the data.
+
+Speaker 1 (03:07)
+Yeah, I will chase the relevant table's name. At the 23 more tables that will be green off. I think for what you have mentioned.
+
+Speaker 1 (03:24)
+Let me share one table. Try to see if you can access it.
+
+Speaker 2 (03:39)
+And so far, have you guys done any analysis before? Based on that, like and reach some dead end, or anything like that.
+
+Speaker 1 (03:50)
+So I think vintage analysis money from our team has done in the past. Today she is not available, maybe you can try to bring her ones if she can share.
+
+Speaker 2 (04:04)
+And also any analysis related to reach Vs limited customer information, some kind of a data availability.
+
+Speaker 1 (04:13)
+Sorry I didn't get that.
+
+Speaker 2 (04:15)
+Like the merchants, you know, like, for example, some merchants would be having only rich customers, some merchants. They have in the customers.
+
+Speaker 1 (04:22)
+Any, no I don't think that kind of analysis.
+
+Speaker 2 (04:25)
+Internal, okay.
+
+Speaker 1 (04:27)
+So this one table I have shared on the chat. Just try to see if you can access it. So this is the merchant master kind of like you will get all the information about merchant.
+
+Speaker 1 (04:41)
+Maybe you can share your screen and try to Look at some rows, you will see what all columns are there.
+
+Speaker 2 (04:52)
+Yeah, one question is that, like how do we raise define a merchant fraud? Like, is it just like a anomally? You know, suddenly last month there was some, like in specific time there was 900 suddenly, there is some 10000 transactions, so this yeah.
+
+Speaker 1 (05:07)
+At least 11 thing, and normally is one part. But whenever we are training a supervised model at that time, how we define risky merchandise like as we discussed earlier. Also, now key risk team puts merchant on hold settlement hold.
+
+Speaker 1 (05:28)
+And what our definition is if that merchant, like, let's say we have created a risk or model for at the time of onboarding. Okay, so what definition we took was after 3 months of onboarding, within 3 months of onboarding, if that merchant went on, hold and stayed on, hold at for at least one month. Okay, after that, so that was one of the flags.
+
+Speaker 1 (05:52)
+Now you can decide what exact flag you want to create. I will share the table. With you where we have the history of this onhold, and then release
+
+Speaker 2 (06:07)
+There are certain rules like based on that. Do you guys have read the merchants like
+
+Speaker 1 (06:14)
+No, the rule that we follow is this one that I told that it should go on hold within 3 months and stay on hold for at least one month because sometimes what happen is restream Put them on, hold and ask for some documents to verify and if they feel it is fine, then they release it okay. So that's why being on hold for at least one month or so gives more confidence.
+
+Speaker 2 (06:43)
+Okay, so do you have any idea of like soft fraud, hard fraud? Like Come
+
+Speaker 1 (06:52)
+How do you want to define it like soft and hard fraud?
+
+Speaker 2 (06:55)
+For example. Some like, you know, okay, for example, from the documentation level only like. No, you would have you guys have found out like, these guys might be fraud, and from the observation point of view, you know, like, after few months, you guys would have been seen this kind of a fraud.
+
+Speaker 2 (07:14)
+So like this like it is just a simple direct target. If there is fraud or not or use
+
+Speaker 1 (07:19)
+Yes, yes, no, by furkation. Currently, we haven't done any wifrication level of fraud. Yeah.
+
+Speaker 2 (07:28)
+Okay? And
+
+Speaker 1 (07:30)
+Risky or non risky, that's it.
+
+Speaker 2 (07:32)
+Understood. Any no typology, guys maintain some like, you know, some hierarchy or different types of merchant frauds.
+
+Speaker 1 (07:40)
+No, I don't think there is A Byfurcation at that level, there are some of the risk reasons that risteam fills while quitting merchant.
+
+Speaker 2 (07:50)
+Guys Meta known right. Like some reasons like only
+
+Speaker 1 (07:56)
+Yeah, that's what I was saying key. Whenever risk inputs some merchant on hold, they add some comments like why they are putting them on hold. But as I mentioned like it is not very well-defined, kind of Pretty generic statements they write
+
+Speaker 2 (08:16)
+Understood. And I would see, maybe after this meeting, you know, like guys can send some 10 to, you know, some 1015 actual examples of fraud cases, you know, so that we get a like proper context. So we will stay in the same context they just wanted.
+
+Speaker 2 (08:35)
+You guys.
+
+Speaker 1 (08:36)
+In fraud, cases like You want some samples, you can easily find
+
+Speaker 2 (08:41)
+This has brought actual merchant, brought cases of some, like 10 examples or something.
+
+Speaker 1 (08:47)
+Ah, that like I am sharing the tables now you can find from there in this salespost table. If you find someone is on risk, hold those are risky merchants, you can look at those.
+
+Speaker 2 (09:00)
+Okay, the result is okay, understood okay.
+
+Speaker 1 (09:04)
+So if you can just share your screen and try to like, fetch 10 rows, I will tell you which column to look
+
+Speaker 2 (09:13)
+Okay, 1 minute, let me present screen.
+
+Speaker 2 (10:03)
+So which Table.
+
+Speaker 1 (10:08)
+Shared on chat.
+
+Speaker 2 (10:19)
+Toh salf was dot opportunity to understand me, is it?
+
+Speaker 1 (10:24)
+Yes.
+
+Speaker 2 (10:25)
+Okay. And what are the filters you want to
+
+Speaker 1 (10:32)
+Just select star, let's see the columns.
+
+Speaker 2 (10:43)
+Ok dot
+
+Speaker 1 (11:27)
+Yeah, so there is a column called settlement status. Something like that search settlement Top right. No, this is not
+
+Speaker 2 (11:49)
+Settlement settlement currency settlement.
+
+Speaker 1 (11:53)
+Settlement states, this oneCY so Whenever you see a risk holder, that means a risk team has Put this merchant on hold. So it is a risky merchant, and this is the current status. Now I will share one more table name where there is a history that I was mentioning when it went on old and again released and went on old like that.
+
+Speaker 1 (12:18)
+Okay for every merchant. So you can see from there also And here in this table, only there are some columns for reasons as well.
+
+Speaker 2 (12:30)
+Merchant, affordability frequency.
+
+Speaker 1 (12:33)
+What you can see is subset. Now there are many columns you will have to see. There is a maybe you can search reason.
+
+Speaker 2 (12:40)
+A reasoner, okay. On Obi, whole reason email
+
+Speaker 1 (12:49)
+This is onboarding, hold. This is at the time of onboarding. Are there any other columns?
+
+Speaker 2 (12:55)
+Risk, hold reason.
+
+Speaker 1 (12:58)
+So maybe in this column, you can have some of the reasons of getting old like it might not be there in all the cases.
+
+Speaker 2 (13:07)
+We observe website error. Party, because website status website error so what does So this is so according to you guys, this is a fraud. Or like risk, you know?
+
+Speaker 1 (13:24)
+This is risky because we cannot identify or validate the merchant. This is not a fraud exactly, so The confirmed fraud, I think the GST or laava cases I will have to check where that information is. No, the target is basically the definition that I told you.
+
+Speaker 2 (13:49)
+Okay.
+
+Speaker 1 (13:50)
+Whenever we train the model. Now what you have to take as a target that is your call.
+
+Speaker 2 (13:56)
+Okay, okay.
+
+Speaker 1 (14:02)
+So I will share that history, valuable table, and what else you need? Transaction data, you already have merchant master. You have Transition data will have these things like Payment instruments, I keep browser.
+
+Speaker 1 (14:26)
+Select this sales for table. This will have the M CC business categories. Subcategory, then partner or non partner.
+
+Speaker 1 (14:38)
+So those kind of things will be there in this table. To there are many columns. This is kind of high level overview of all the merchants
+
+Speaker 2 (14:53)
+Okay. So I think So right now, we have These 2 tables
+
+Speaker 1 (15:11)
+I will share one more with the history of the olds.
+
+Speaker 2 (15:15)
+One is transaction. The other one is
+
+Speaker 1 (15:37)
+Let me share that also.
+
+Speaker 1 (16:20)
+Okay, I'm sharing one query. Get the tables. There are 2 tables there.
+
+Speaker 1 (16:30)
+Like not a full query, it is just a snipet. Okay, okay?
+
+Speaker 2 (16:37)
+So guys don't have any data dictionary. Save right, like maybe.
+
+Speaker 1 (16:44)
+Not the formal data dictionary, like there are too many tables here, and there.
+
+Speaker 2 (16:49)
+Us have close. Now you can use it.
+
+Speaker 1 (16:53)
+Like I have created one, but it does not cover everything. Maybe I can share if that helps. I created one for myself.
+
+Speaker 2 (17:28)
+So is it the whole table? I have to limit it to limit it.
+
+Speaker 1 (17:36)
+So these are the 2 tables like details and detailed history.
+
+Speaker 2 (17:40)
+Okay, I'll limit it to some 100 or sorry.
+
+Speaker 1 (17:46)
+I don't exactly remember the fields there.
+
+Speaker 2 (17:51)
+Start from
+
+Speaker 1 (17:53)
+Maybe created, like created date. You can filter.
+
+Speaker 2 (18:02)
+Limit 110 or something. This won't help
+
+Speaker 1 (18:07)
+So this is just a small part of a very large query, not sure this will then yeah. The idea was to just let you know how to use these tables.
+
+Speaker 2 (18:19)
+Understood. Okay. Okay, that is right?
+
+Speaker 2 (18:21)
+It is right. Okay, but just looking at it, I'll just try to how to like, okay, how the different tables you have to map it and get the data out right at the same level. This is the framework.
+
+Speaker 2 (18:33)
+Okay, okay, okay?
+
+Speaker 1 (18:35)
+And I will share that data dictionary that I created for myself. Okay, not sure how helpful it will be for you because it does not cover all the tables but You think mostly
+
+Speaker 2 (18:49)
+I'm dealing with what this transaction tables opportunity and like one more, maybe if you might share, what is
+
+Speaker 1 (18:59)
+No, I already share.
+
+Speaker 2 (19:00)
+East Barrs, details details as far as strict ministry. Yeah, maybe only this
+
+Speaker 1 (19:06)
+3 or yeah, maybe you can start exploring these tables, and if you feel something else is missing, then let me know. I will share those tables from Like looking at the data.
+
+Speaker 2 (19:19)
+Okay, okay.
+
+Speaker 1 (19:22)
+So mainly basically or the transactions data you will find in transaction table, all the merchant related information you will find in salesforce table and risk hold related history, and all you will find in these 2 tables.
+
+Speaker 2 (19:36)
+So this is risk-based on the timeline. For this date, this was the risk for this merchants.
+
+Speaker 1 (19:42)
+So no, this is basically let's suppose S TM Put a merchant on hold at some day, and then again release them after some day, so this will be all the whole
+
+Speaker 2 (19:54)
+Okay, the whole history place of that merchant, yes. Roke roke.
+
+Speaker 1 (20:01)
+And if you want to know the current status that is already there in sales, first ever. Like currently if that merchant is on, hold or active
+
+Speaker 2 (20:14)
+Okay, I'm just checking We have transaction transaction frequency, customer behaviour okay. Customer payment instruments, device information, network behaviour refunds. Chargeback settlement merchant history seasonality.
+
+Speaker 2 (20:37)
+Okay I think most of the things I can get from this only. Take whatever you have shared. Okay, if there is anything, geography, related details also would be there.
+
+Speaker 2 (20:51)
+Merchant doesn't matter right whether it is A
+
+Speaker 1 (20:56)
+What kind of inform
+
+Speaker 2 (20:57)
+Geography related location related off
+
+Speaker 1 (21:00)
+Merchant.
+
+Speaker 2 (21:01)
+No like of the customer, so makes the payment or something.
+
+Speaker 1 (21:05)
+Oh, not sure if that is available. Like IP and cookie are available, but that is also not like IPI don't think is reliable.
+
+Speaker 2 (21:16)
+This is very least important actors actually wanted us. That's all, not that
+
+Speaker 1 (21:21)
+Yeah, if you feel something is missing, just ping on that group, I will release those tables for you.
+
+Speaker 2 (21:28)
+Okay, right now we have 4 tables, so you'll just explore it based on that. We'll just figure it out what data to use. Okay
+
+Speaker 1 (21:35)
+So, sir, sir, sir.
+
+Speaker 2 (21:37)
+Anything Pragati, you have anything to ask. Have any doubts?
+
+Speaker 1 (21:44)
+No, I think first step, you will just try to explore the data, and as we discussed, I think You will try to build a supervised model for this right. Yeah Got it. I think let's explore the data and let me know if you have any doubts.
+
+Speaker 1 (22:09)
+Maybe next week. Also, we can have that call with everyone. As we discussed one weekly call.
+
+Speaker 2 (22:16)
+Okay, sure, sir. We'll just keep some calling somewhere in the middle by Tuesday?
+
+Speaker 1 (22:23)
+Ah, and take care. Okay, that works.
+
+Speaker 2 (22:26)
+Okay. Then yeah, so we'll just reach out to you if there have any doubts, okay.
+
+Speaker 1 (22:32)
+Yeah, and let's suppose, if on any day if I am not available just telling then you can like
