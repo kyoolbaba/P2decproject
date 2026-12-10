@@ -1,0 +1,329 @@
+Speaker 1 (00:00)
+Kishan Rahul earlier. But now that we are starting the process after a while, just wanted to go through. The brief plan again and then Talk about what all access that we might need, what all data that we might eat.
+
+Speaker 1 (00:22)
+And in case if we are missing something, then Nikhil in Rahul akashit, we can add something to that, I think it will be. It will be good. So I'll just share my screen.
+
+Speaker 1 (00:39)
+Yeah
+
+Speaker 2 (00:40)
+Model and separate table for analysis that you use it, unless it's a lot of tables that are being used just to make sure that at least if the word that you have done is repeatable, and we know we can trace back to particular data. Is that a small request from my side? Natil will take care of this, and Nikhil will be your Spock for every Activities within payu.
+
+Speaker 1 (01:06)
+Right? Correct, rapid sure.
+
+Speaker 2 (01:09)
+Every continuously.
+
+Speaker 1 (01:10)
+That makes sense. So I think this is the broad plan, I think it's similar to what we it's actually the same that we discussed last time. Around I have just added some data level details here, so what kind of data we will be needing?
+
+Speaker 1 (01:29)
+So So first I think it's the transaction data, of course, that is something that we will be needing. Second is of course, the fraud tag. Right, so one, whether it is, if it's a soft fraud, hard fraud or and it will be better if we can get okay.
+
+Speaker 1 (01:51)
+The reason for the fraud as well. Yes
+
+Speaker 2 (01:53)
+That that's the four things. All of those are available, and people can help you with that.
+
+Speaker 1 (01:58)
+Okay, okay, alright, and reasons for fraud as well, right?
+
+Speaker 2 (02:06)
+In whatever we have, we'll share
+
+Speaker 1 (02:08)
+Okay, okay, so I'll help I'll get back to the reasons for fraud, and why is it important in a moment so Kashish? Basically why we were thinking about this is this is the data that we have. Are we able to identify the frauds or not?
+
+Speaker 1 (02:26)
+Like? Is it even possible with the data? For example, if you have got to know about the fraud from Arun, no, some Stern source, right?
+
+Speaker 1 (02:36)
+Which is Not there in the data, then that's really something that will be noised for us. So I mean, I have talked about it separately at the end that even if we don't take care of it here at the end when we talk about the misclassification, we will have to do that kind of a deep dive later to understand why misclassification is occurring, and is it occurring in some of those cases where the fraud is not identifiable at all, given whatever input data that we have. Right?
+
+Speaker 1 (03:11)
+So for example, if there is aronos, some GST, non-compliance and because of it that particular merchant has been flagged, and we declared it afraud, now that is something that we don't have access to the GST data, right? So we going to going to flag that particular customer out using the model, right?
+
+Speaker 2 (03:36)
+No, I didn't get this clearly as done. Can you repeat this once?
+
+Speaker 1 (03:40)
+Yeah, so what I mean is you would have probably tacked a customer as fraud. Now in case you tagged the customer as fraud, not based on observing the data that we have, but in case from some external, like you based him like you tap him fraud based on some external information, right non-compliance to something right or some government procedure, or something like that. So if that is the case, then because we are trying to identify fraud using whatever transaction data or peer deviation or self deviation, etc.
+
+Speaker 1 (04:19)
+We won't be able to identify this person as fraud basis. This data, right? Even though you would have trapped him as F.
+
+Speaker 2 (04:26)
+Not fully agree there what we have noticed is in many cases. When let's say GST or launch formal agencies come to us, the merchants already already on, hold and R. If they're doing non compliant things outside, they're probably do using a lot platform to do so some of those non compliant things as well.
+
+Speaker 2 (04:42)
+So I'm not fully agree there, I think you can capture this. I think we can check the data to see a bottle can be captured with that or not, but I think a good chunk of that we should be able to capture using the data that we already have on us.
+
+Speaker 1 (04:58)
+Yeah That's why I didn't mention it in this part. Instead, I just mentioned it towards the end right where we are talking about understanding misclassification, right, and from where does it originate, like, is there a certain segment of that classification that arises because of these kind of customers? Right so again, I mean, we can.
+
+Speaker 1 (05:25)
+We can look at it later in case there are very few cases. Like these, when most of these are identifiable using later, then that's great, no problem about that. Okay.
+
+Speaker 1 (05:38)
+So I think these 4 should be fine the other. I think as I said, there should be a merchant master which will have all of these. I think this should be available then mcc grouping, right?
+
+Speaker 1 (05:50)
+This is, of course, to define ps, to be able to calculate the deviation from them. So here we want to talk about What are some of those additional Patributes, uh, with regards to the merchant grouping, so one is only the mcc. The other one is attributes, along with mcc, that will help us create the merchant grouping, so we will need some kind of a business input in trying to identify what are some of those other attributes.
+
+Speaker 1 (06:24)
+Right apart from the mccs. Okay, that makes sense. Okay, then specifically with regards to mcc, I think, I broadly remember, Kashish, you were talking about some of the work that already exists in identifying.
+
+Speaker 1 (06:48)
+Like mature Vs new onboarded, merchants like that definition already exists. Or maybe what we can do is create some kind of vintage curves to figure out stabilisation right after certain number of transactions based on which we can classify the merchants mature or immature. Okay.
+
+Speaker 1 (07:16)
+Right? So, uh that is something that we can do other than that. I think this is fine.
+
+Speaker 1 (07:22)
+SnapShot selection is something that we'll do once we get access. To the to the data and again, the thing that we'll have to do is do stratified sampling within those groups that we create here like within these merchant, all the ncc and the groups right, whatever exist within the peer, the non events include that so that is something that we will make sure is a part of the model design itself? And of course, there will be an independent out of sample set, so then in terms of modelling, these are the different type of features that we will be creating one is of course the baseline features, which is like, whatever how much you know, in the last 180 days, how many?
+
+Speaker 1 (08:20)
+How many transactions we see what is the average ticket size, etc. So these are all of the baseline features that we have slightly longer term, and then these are signal features, which are basically velocity, kind of features. We will try and see what happened in the near-term extreme, near-term, for example, in the last 1 week or last 3 days as compared to what has happened.
+
+Speaker 1 (08:46)
+Over the slightly longer period like 23 months or 6 months to be able to find out The trigger before before the event, right, and we'll then try and create a supervised model, because And Kashish, you know, and like initially, we were discussing about augmenting the target, but what we understood from Rahul is there is any way enough fraud tags available with us that we might not need to do the fraud like the augmentation for the target target, at least to begin with. Right? So the first model could just be a supervised model itself.
+
+Speaker 1 (09:30)
+Right, and then what we were then thinking of Kashish, then we will do a reason code in a fraud typology assignment post the model results. So We know like, we will calculate our SHAP values at a local level, which is like for every fraud prediction that we make. And depending on the type of features that come out as important for that specific customer in determining fraud, right?
+
+Speaker 1 (10:01)
+We can then Basically create rules based on combination of features to say that probably this is the type of fraud that might have happened. Now we will, of course have to see to what extent are we able to do that? But that is something that we can also try and do.
+
+Speaker 1 (10:19)
+So this will be able to, we'll be able to not only say that somebody is afraud, but maybe also tack them and say that this is the type of fraud that they might have committed.
+
+Speaker 2 (10:31)
+Model is done Rahul.
+
+Speaker 3 (10:35)
+Yardin na, I have A Suggestion here one is that not all the merchants, you know? Would fall in the same category of fraud type of fraud or buckets like you said, like there can be newly on boarded, there can be old virginial merchant.
+
+Speaker 1 (11:00)
+Yes
+
+Speaker 3 (11:00)
+Deep merchants who were doing lot of transactions with us where you will see lot of data, there can be let merchants who are doing very, very well, sometimes active type merchants there can be like inactive merchants. Then, we have, I mean, you can do classification at a type of data merchant shares with us, and that level. Also I mean, I am just giving you some examples.
+
+Speaker 3 (11:24)
+Maybe we will have to see, like what segments we can create, but not everything will fall under one bucket. So for example, one can be, say, for example, some merchant sharing phone and email with us where you have okay. This is you know what a user who is doing the transaction on that merchant, while some merchant or right, it's an optional field in transactions, so phone email jump in emailga, you will not be able to identify user directly with fi, maybe through card or VP a whatever payment instrument you may still be able to do some of it, but not not very, very, you know, for all the transition, the coverage will Of knowing the user would be low, so from that perspective also maybe the results may differ.
+
+Speaker 3 (12:08)
+So my suggestion is that instead of directly going into a supervised model, we should create some kind of segmentation on top of it. And then see, like, where do we need a model where we don't need a model is tool civil suffies, or if we need multiple models that
+
+Speaker 1 (12:26)
+Understood. So what the robot was? And this is something that we generally do for all the models I mean, Kashish, would tell you that whenever we create a like, even if it is at the overall level, we will anyway, do a segment level validation, right?
+
+Speaker 1 (12:47)
+For the model that we develop, so for example, if we, if we find out that these are the type of segments on which we need to test the model on, and we figure out that there are certain segments on which this model does not really hold good, we can then probably talk about creating custom models for specifically those segments, right? Rather than first creating models for all the possible segments, and then trying to think of combining them, we can go this route as well. Finally, we will reach a place where whatever model will we will be using will be tested across all the segments.
+
+Speaker 3 (13:20)
+One segment, which is now which I think I've been, is basically we have a type of Integration also, seamless and non seamless seamless, are those where there is no pay you page, which outside
+
+Speaker 1 (13:34)
+Peace, right and
+
+Speaker 3 (13:35)
+Not ODP but check out page opens. Okay, and Tom simulate me. We get a checkout page also in between where we get to capture IP and other details also browser, etc.
+
+Speaker 2 (13:47)
+I think so let me summarise, but Rahul is asking for us. There might be sentiments, but might need a separate model depending on the type of integration. They have with pay.
+
+Speaker 2 (13:56)
+You or depending on the type of information that is coming to us that we wish to evaluate in this has done other than this. When we are talking about this model, I need actually need to separate models right, as I mentioned, doing electrical position as well. While I need AB score equivalent.
+
+Speaker 2 (14:13)
+So what your data analysis could say is okay. If a merchant is with me, they have done X number of transactions like in these course. We see.
+
+Speaker 2 (14:21)
+Now okay, the customer will go back 90 plus in next 12 months, correct? Should I say in this case, the merchant? My B score equivalent is the merchant goes bad the next X transactions or next Y transaction.
+
+Speaker 2 (14:33)
+What that number is I don't want to identify and that is one score that I need. It can be X transactions or Y days, whichever is earlier, something like that. So that is one score, something like a bis origulant that I can say, this is my level of trust.
+
+Speaker 2 (14:47)
+Now why do I need? This is so that it's still help me identify other things. It can help me identify I which type of rules.
+
+Speaker 2 (14:52)
+I want to run, if I have a 3540 rules that I know are fraud patterns. Maybe I'll run, not run some of those rules somewhere most lowest risky setback. So maybe I'll change the cut off the lowest risky segments.
+
+Speaker 2 (15:05)
+Right? That is why a second is what you have mentioned earlier, which is basically to say once Okay, my merchant starts transacting every X number of transactions. I should be reviewing the merchant or every Y days, whichever is earlier right again.
+
+Speaker 2 (15:21)
+Similarly, and seeing in the last X transitions of Y transactions. Did the customer do anything suspicious? It can be suspicious respect to known patterns.
+
+Speaker 2 (15:32)
+It can be suspicious with respect to let's say division from their earlier trends, suspicious, respect to division from other peers that they have, or any other thing, right? It can be supervised, model, unsupervised, etc. Whatever may be the B square equivalent that we created till fit into this Got it.
+
+Speaker 2 (15:49)
+This do. That's how I am thinking about this. Because in the end, see like this is sort of like a credit card book you guys done right?
+
+Speaker 2 (16:00)
+Basically, credit card, will you give a limit here? Also, we are giving a limit to merchants, we will tell them you can transact up to this amount only and we keep increasing, decreasing their limit and we're checking anytime the customer might bust out, the customer might commit fraud, etc. They might go delinked, etc.
+
+Speaker 2 (16:14)
+Whatever it is, so this is very much similar. To a credit card. Make at least at least in principles, that's how the equivalent I am thinking about having the mob this year.
+
+Speaker 1 (16:25)
+Great right understood. So basically the BC co equivalent that we are talking about is we say that this is the propensity of them committing a fraud in whatever the next 10 transactions, right or the next 200 transactions, something like that.
+
+Speaker 2 (16:39)
+Something like something like that? That might also be based upon how many transistors the monthly does already. Your merchant has already done 200000 transactions.
+
+Speaker 1 (16:47)
+It's a percentage of whatever they would have done right
+
+Speaker 2 (16:50)
+Something like maybe a percentage, or maybe a minimum guarantee, right? Like, let's say at least 100 transactions or it or 10%, whichever is higher, something like that.
+
+Speaker 1 (17:02)
+Okay, okay, understood.
+
+Speaker 2 (17:06)
+Just go back and say, okay, I'll have to I have to check it every 500 plus Maybe that's also answer that might be come back to right. See every final intervention, project, irrespective of how many transitions are Mercedes done. Another type of segmentation that might exist.
+
+Speaker 2 (17:20)
+Here is the type of how the merchant came to us if they come to us directly. Organically, come to a website. Did they come to us through our enterprises?
+
+Speaker 2 (17:30)
+Did they come to us through partnerships like let's say you have shopped fire, etc. They come to us by that, I think that also will dictate a lot on the risk levels of emergency. Because it's very right for someone that you're getting my enterprise sales team is likely to be very genuine.
+
+Speaker 2 (17:45)
+Correct someone you're writing directly on your website. You don't know, maybe the top, the probability is different, right? The higher the odds, the more touch points you have with the merchants, the more trust for the sources.
+
+Speaker 2 (17:57)
+They come from the lower the likelihood that they'll do something problem.
+
+Speaker 1 (18:01)
+Make them make 10 and causes, I think, you raise an important point. There Right, which is regarding the fact that if it's a seamless versus a non seamless merchant right a non seamless merchant, you will have much more like more information about that merchant right as compared to seamless, correct, so in that case, it's just basically the fact that there is some additional data for us to work with in those cases, right?
+
+Speaker 2 (18:29)
+Yes
+
+Speaker 1 (18:31)
+Okay, so then that will, of course, require something. Uh, kind of a tiger's model because different input data exists there, right?
+
+Speaker 2 (18:41)
+It is not, you can evaluate that during the analymalsis. Limited hill and Rahul will help you with the type of features. Nikhil Rahul makes.
+
+Speaker 2 (18:51)
+Let's make sure all the features that we are know in insights that we have from the recent incidents we share that with yaazan. Regarding the features like whatever round amounts, same UK handle, etc, as well as information around scoring the customers. Yeah, then we also one thing you also do is to score the customers of the market so merchant that has customers that are all never seen by pay you given.
+
+Speaker 2 (19:15)
+We are a very big company, and if we are not seen someone online chances are they are maybe the very young or something prominent right. And if that pattern repeats across multiple transactions, you know, something is off with that question. So that was kind of features.
+
+Speaker 2 (19:30)
+Please make sure you take inputs from this group as well, as it will also set up weekly, at least with our risk team. For that, their inputs can be taken in the design, etc.
+
+Speaker 1 (19:40)
+Got it. Got it, got it. Okay.
+
+Speaker 1 (19:45)
+So I think yeah, we'll need a little bit of help from Unichikel and Rahul on that front Right to yeah, sort of taken. Yeah
+
+Speaker 2 (19:57)
+They will have, yeah, hasn't just last one last thing. Unlike on the credit side, where I think the timelines are little more flexible. This is direct visibility with our see you, and he doesn't like miss timelines, and we've all like raises the analysis that inputs they are shared.
+
+Speaker 2 (20:13)
+We already committed an end of Feb as the goal life date form like not the goal like date, but at least completion date for all of these models, right? So league cannot miss that yeah, 2 days can there is okay, but it cannot be a few weeks. Yeah, I have also from time to
+
+Speaker 1 (20:29)
+No, that's fine. That's fine.
+
+Speaker 2 (20:31)
+N see anytime anytime you are flicking. At a risk, please escalate to me Hast.
+
+Speaker 1 (20:35)
+I will do that. I will do that. I think we should be fine.
+
+Speaker 1 (20:42)
+That's what my sense is. It's just third part that may be a little iterative in nature, but then I think at a certain point of time we should get enough confidence in the model. And I mean, you can, of course, keep on doing as many tests as we want, but I think we should be fine.
+
+Speaker 1 (21:00)
+So in this testing part rate, I think we spoke about that instead of augmentation, we want to use the unsupervised learning for validating the target Right, so what we are then saying is we'll find these kind of outliers through this unsupervised model. And then we'll try and see what is the overlap that we see with the existing fraud, right? And are we able to find out some cases, which were probably not highlighted, and we are confident enough that probably they should have been tracked as fraud, and were not in that case, then does it make a case for us to then again go back and then tag them as fraud, and then redevelop the supervised model.
+
+Speaker 1 (21:55)
+Or if we are unsure about them, then we just know that probabilities are cases that needed to be whatever exam.
+
+Speaker 2 (22:02)
+Yeah, see the situation that we are in. We already have a high flow rate. I think of recently I mean you'll get that I will might be presently surprised.
+
+Speaker 2 (22:11)
+So I'm not sure how much of value at this will yield, we can keep it as a lower priority and do this at the end of the project. Yes, but something I would actually like to get an insight into, because even though I might, I expect later, I think this film might be inside that we can generate from this. So correct, definitely, we can do this, or I don't think that should be a blocker inherent maybe you might find 1% extra merchants.
+
+Speaker 2 (22:36)
+That are maybe 0.5% extra merchants that are somewhat suspicious. In fact, that is going to change your
+
+Speaker 1 (22:43)
+Supervised models as much So I think this came up initially, when we thought that the fraud labels might actually be lower than what they really are, I don't think now, knowing the number of frauds that we are tacking, this must be as much
+
+Speaker 2 (23:00)
+Of an India team is more little, more the conservative side.
+
+Speaker 1 (23:05)
+So he expried, which is where I think I added this part, which is to see if the existing fraud labels, if some of them made it to be excluded from the model evaluation. And this comes to the same part that I was referring earlier. That are there some frauds which are non identifiable using whatever data we have, like, the transaction level data or the merchant level data right?
+
+Speaker 1 (23:29)
+Are there some cases like that? And this is where the fraud reason comes in right whenever you tax somebody else fraud. What was the reason you identified?
+
+Speaker 1 (23:39)
+If all of that is visible in data or not, so then what might happen is such cases which are actually not only misclassifying, but are noise for the model right? And if we identify such cases like, depending on whatever, like amount or volume of these cases are, if they are small, as you said, again, it will not change the model much. But in if there is some misclassification, that's happening, and the majority of that misclassification is because of cases, like these, then may be excluding them, makes the model output look much better, right?
+
+Speaker 1 (24:14)
+Which would be like. The The true win, which you should judge the model
+
+Speaker 2 (24:19)
+This is actually something I would be more interested in. And this is always a always. There's a running belief on how much false positive or false negatives do we have right?
+
+Speaker 2 (24:31)
+And people are the opinion that we have a lot more false positives. This is something that would be pretty interesting to see.
+
+Speaker 1 (24:37)
+Yes, yes, yes, I think this I just added, given a fact that we have maybe too many frauds, right? So it would make sense. And then, of course, the segment specific model validation, which I just mentioned work, which we do anyways, in all the cases that in the last part this is, of course, we will need a lot of help on and Kashish, I think you are mentioning a couple of scores that already exist, right?
+
+Speaker 1 (25:05)
+On fraud for the merchant, so I think you mentioned initially how we can combine the model output from this and those, and those existing scores to come up with a grid for decision-making.
+
+Speaker 2 (25:22)
+And so I don't know how much you want to use the existing scores. See, we have 2 existing models already. These are both anomaly detection, and they're not a clear-cut, self deviation and peer deviation.
+
+Speaker 2 (25:35)
+But yeah, they capture more or less, the same behaviour okay, so something you can evaluate whether those models still make sense, or maybe they can be replaced with these new ones.
+
+Speaker 1 (25:44)
+The ideally it should be replaced. Why? Because this model is like a super set of those right?
+
+Speaker 1 (25:51)
+Yes, because you are already including the flavour of that inside the model, like all of like for both of them, so ideally you should not need. But then I did not be
+
+Speaker 2 (26:02)
+Seema that those are unsupervised models, so they might still have some value, at least historically what we have seen is, in one case the answer model still had some orthogonality over the supervised model.
+
+Speaker 1 (26:13)
+Okay, okay, okay, but something
+
+Speaker 2 (26:15)
+We can evaluate, we can evaluate and see here
+
+Speaker 1 (26:17)
+Worth the react, we can probably evaluate it. Once we are done with the model right? And we get those goals cool.
+
+Speaker 1 (26:23)
+So I think this is broadly the plan, I hope that makes sense. And then we'll start looking at the data. Now in terms of what kind of data that we have got access to and see if we have everything that we need and of course throughout this way, we need a lot of help, especially because Kashish, you know, unlike finance, there is a lot of business inputs that will be requiring here.
+
+Speaker 2 (26:51)
+Yes, so we are available. Let me know if you some if you're getting stuck somewhere know when someone is not responding. See as I said, we have CV see you level visibility into this project so I can assure you that we will have everyone compact, if they are not basically get supported here.
+
+Speaker 1 (27:10)
+Okay, okay, I think sounds good Kashi. We'll get started then. Yeah.
+
+Speaker 2 (27:17)
+That's sure, ok.
