@@ -1,0 +1,122 @@
+Speaker 1 (00:00)
+At any time they should have mcc, good, if you find some examples like where we will share, they have unbounded, but don't have mccode, then you can share
+
+Speaker 2 (00:12)
+Okay, and settlement status like no? What does the blank value indicate? And that statement settlement status?
+
+Speaker 2 (00:18)
+C you know that we have it in
+
+Speaker 1 (00:23)
+I think mainly, we should focus on active or whole Wali cases blank cases, I'm not sure maybe you can share some examples with me for blank cases. I think you can connect with Aman on this. Okay, so he might idea.
+
+Speaker 2 (00:46)
+Okay, so here you guys have only you know, like tax that these are risky. So you guys, I think they discussed in the last crown. Also, let me ask again.
+
+Speaker 2 (00:54)
+So you guys have tagged anyone as fraud or Or you just guy?
+
+Speaker 1 (01:00)
+The confirmed fraud, I think the LA and G LA complaints and all that might be present in one table. I will let me Give me a minute, I'm adding one.
+
+Speaker 1 (01:32)
+Simon.
+
+Speaker 3 (01:34)
+In my
+
+Speaker 1 (01:36)
+I'm manager with how a merchants, Kaza. Confirmed fraud valley cases, ottanjo GST, Eli, a complaint woke AAP Mein mega information.
+
+Speaker 3 (01:51)
+Bank portal ke tables hai.
+
+Speaker 1 (01:54)
+Igbo share kar, do kya, aapke saath Pragati and Milan ke saath Yeh Toh matlab ek group Mein share kar dena.
+
+Speaker 3 (02:04)
+He came a group Bana, Deno, main book query toon ke phir Bhuj deta.
+
+Speaker 1 (02:08)
+Okay. Ok.
+
+Speaker 2 (02:12)
+And also, I
+
+Speaker 1 (02:13)
+Will be up to main aisi, call Mein add kar, Dunga, join Mat karna, jab need hogi, tum bulal, aapko, AAP channel ka, share karte, rehna, jab, the information chahiye.
+
+Speaker 3 (02:23)
+Take A
+
+Speaker 1 (02:25)
+And ecology is a in sales first table settlement status, Agra, kisi, kar nalaya blank. Basically, those ka kya matlab Hota.
+
+Speaker 3 (02:37)
+Yeah, also, data issue.
+
+Speaker 1 (02:40)
+A joy. Mule onboard NE hua wah film, mostly
+
+Speaker 3 (02:46)
+Pehla actually dusri tables, Sam lete thae Treasury tables force money dusry tables, but Ko data iss, we consider kar. Lowe.
+
+Speaker 1 (02:59)
+I think recent data as Meta nahin hoga issue Jayada. Last 2 years, Agra Aman ke chale Toh
+
+Speaker 3 (03:08)
+Ideally, you are not sure
+
+Speaker 1 (03:11)
+Okay, Milan, like you can see what is the extent of this issue, then we can see how to handle it, Agra, bhatcome cases only. Then, we can drop it as well.
+
+Speaker 2 (03:25)
+Okay, okay? And if fraud techner, can you just tell me at what level it is? Is it like just you guys have marked merchant?
+
+Speaker 2 (03:34)
+As fraud? Is it at a merchant level or is just at a transaction level? Like how we guys have market?
+
+Speaker 2 (03:38)
+What level the fraud tag?
+
+Speaker 1 (03:43)
+Aman woh protect like
+
+Speaker 3 (03:46)
+Concern of road tech lab after yes, settlement status.
+
+Speaker 1 (03:51)
+Settlement status Toh is at merchant level.
+
+Speaker 3 (03:55)
+Ali ala allies at transaction level
+
+Speaker 1 (03:59)
+Okay.
+
+Speaker 2 (04:01)
+Pumpkey, h*. Thik hai so Pragati, have many questions left.
+
+Speaker 3 (04:11)
+No, I think we are good. Yeah, as of now.
+
+Speaker 1 (04:16)
+Cool, then I will add Aman to this group. He will, he can join the call when needed. Otherwise, he don't need to and you can ask your queries in that group itself related to any table or something.
+
+Speaker 1 (04:30)
+In my absence, like he can also guide you.
+
+Speaker 2 (04:35)
+Okay, okay.
+
+Speaker 1 (04:37)
+Cool.
+
+Speaker 3 (04:39)
+Okay, no.
+
+Speaker 1 (04:40)
+Okay, thank you, thanks everyone.
+
+Speaker 3 (04:43)
+But.
