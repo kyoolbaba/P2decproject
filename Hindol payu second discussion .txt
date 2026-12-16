@@ -1,0 +1,1202 @@
+Speaker 1 (00:01)
+6
+
+Speaker 2 (00:02)
+Ok.
+
+Speaker 1 (00:02)
+Yeah, and they have active and risk hold Settlement status, because he said, we have to focus on only active and risk. Hold one
+
+Speaker 2 (00:16)
+We have to focus only on active
+
+Speaker 1 (00:18)
+And revenue score.
+
+Speaker 2 (00:19)
+What other ones are there?
+
+Speaker 1 (00:22)
+Adarsha third party. Third party and blank.
+
+Speaker 2 (00:30)
+So he said, just remove it.
+
+Speaker 1 (00:33)
+He said, yeah, I mean, we just have to focus on those active and discourse.
+
+Speaker 2 (00:40)
+So active, the basically, of course, non fraud and risk holder thing are fraud.
+
+Speaker 1 (00:45)
+Take on.
+
+Speaker 3 (00:50)
+Presenting presenting something.
+
+Speaker 1 (00:54)
+Let me share that. Nice screen recipe. Yeah, yeah, so I could test data for years.
+
+Speaker 1 (01:12)
+32K merchant, who got on boarded in 2026, and then they have actively scored. But they do have mcc code blank, so I did ask Nikhil, why is it so to connect somebody else? He said to connect to somebody else to check, why do we, because we should not have if the if there is a onboarding date, then we should not have mcguard, blank?
+
+Speaker 1 (01:42)
+That's difficultly.
+
+Speaker 2 (01:46)
+This is merchant data. We are saying we are able to run queries on this.
+
+Speaker 1 (01:49)
+Merchant, we can do yeah, merchant, there is no issue
+
+Speaker 2 (01:55)
+But if you take a merchant and check-in transaction
+
+Speaker 1 (01:59)
+To apply some filter in transaction data. I can't just simply do a query.
+
+Speaker 2 (02:05)
+It's such where merchant died is equal to this. Okay, this is not running.
+
+Speaker 1 (02:10)
+I mean, I can run for some, but I think this merchant is huge, so I can't run for I try to run for one merchant, I was able to get the data for that merchant before At that time, yeah, if you see yes, I did try to run, but this is not merchant. Okay, sorry, this is not merchant. This is some idea.
+
+Speaker 1 (02:30)
+I try to check. But yeah, for merchant ID, I have to apply some. I think date filter, then only we can get information.
+
+Speaker 2 (02:42)
+But inval, we will need the data for all the merchants, right? For a particular term
+
+Speaker 4 (02:48)
+We need for all the merchants just 1 minute. Yes than just 1 minute, 1 minute.
+
+Speaker 1 (02:57)
+Yeah, I can check with the Nikhil. He did mention to apply date filter but again date filter doesn't make sense if
+
+Speaker 2 (03:05)
+If that is ye merchant, ID ka filter hataken, sit time, ka filter lagao time.
+
+Speaker 4 (03:12)
+Hi, yes, I'm sorry, sorry.
+
+Speaker 2 (03:15)
+And see I was saying, we will lead the data for a time period right, like for one month, all the merchants that are
+
+Speaker 4 (03:24)
+Exactly. Exactly, exactly.
+
+Speaker 1 (03:28)
+Second.
+
+Speaker 2 (03:29)
+To impurbu Chala ke dekho Pragati. Thank you. Since we 1st November setieth, November ke beach Mein 2026.
+
+Speaker 4 (03:47)
+Vikas, select karungi per quick timestamp. Ab kar. Ye ek ek Mand karke Chala Raha.
+
+Speaker 4 (03:59)
+Na.
+
+Speaker 1 (04:00)
+I'm just checking for this one. Since the
+
+Speaker 2 (04:07)
+Toh ismein kareeb per dedh mahine ka. Data hoga, right?
+
+Speaker 1 (04:11)
+Yeah Should I instantly?
+
+Speaker 2 (04:17)
+No, that's okay. Let's try and see if this gives
+
+Speaker 1 (04:20)
+I think it will also take time. I feel so Transaction data doesn't have lot of columns too.
+
+Speaker 1 (04:56)
+Or I can check this merchant and then settlement
+
+Speaker 2 (05:00)
+What would say fayda nahin, hai or Rakhi gai Hoon?
+
+Speaker 1 (05:03)
+Malama.
+
+Speaker 2 (05:04)
+You cannot have mujhe kar sakta hai, but we will need everything for that.
+
+Speaker 1 (05:08)
+Thank you, survival.
+
+Speaker 3 (05:12)
+So roughly for we have to, for how much period we want me to filter as well. Like for
+
+Speaker 2 (05:17)
+Finally, one month, I reached
+
+Speaker 3 (05:19)
+Month, recent month?
+
+Speaker 2 (05:20)
+Recent patlab, just teen Char mahine ka gap chhod dena.
+
+Speaker 3 (05:24)
+Pragati, you just Put limit because It will try to load the whole thing into that data frame so okay you can't just Put limit. I know we are doing the data, but limit one or a by limit 5. Limit 10 or something.
+
+Speaker 3 (05:51)
+Or if you want, just if you want to see the whole count? And all just you can Put Star count and remove the limit. How many are there if you want or distinct unique?
+
+Speaker 1 (06:01)
+But that also I think, will take times
+
+Speaker 3 (06:04)
+Okay, home, start.
+
+Speaker 1 (06:05)
+I think count doesn't work. I feel so
+
+Speaker 3 (06:10)
+Count should work.
+
+Speaker 1 (06:14)
+As like it takes time or not.
+
+Speaker 3 (06:16)
+Greater, thank you very much.
+
+Speaker 1 (06:23)
+Okay, yeah.
+
+Speaker 4 (06:26)
+What is the account is 7?
+
+Speaker 3 (06:30)
+Tell me 70 to
+
+Speaker 1 (06:31)
+4 million 77.
+
+Speaker 3 (06:33)
+22.
+
+Speaker 4 (06:34)
+Court.
+
+Speaker 2 (06:35)
+We have to apply some filters on transactions. Also, right, like which transactions we have to consider.
+
+Speaker 3 (06:40)
+I think there are. There is something like Pragati, we have some columns, like soft delete and test transaction in the
+
+Speaker 1 (07:00)
+This now, which one you said soft? Soft, go transaction.
+
+Speaker 3 (07:06)
+So we have something like soft delete and test transactions right? It's a columns columns, yeah.
+
+Speaker 3 (07:25)
+Yeah, we have. Let me paste that in.
+
+Speaker 4 (07:29)
+Soft delete 0 so only soft. Delete one or soft delete, right?
+
+Speaker 3 (07:33)
+Half Delhi, it is equal to 0, and test transaction is equal to 0.
+
+Speaker 4 (07:39)
+Keep mind so open. I think good, how out of the transactions we were seeing that there were number of say first ride then approved authorised, so I have understood that.
+
+Speaker 3 (07:56)
+Those are the different factors. Of the same transaction recording
+
+Speaker 4 (08:00)
+So what is the final show? Just let's take one transaction. So if you take 23 or just expand column B.
+
+Speaker 4 (08:16)
+So, but They are different transaction ids, right where
+
+Speaker 1 (08:24)
+Like, if you see these are paid
+
+Speaker 4 (08:29)
+Can you just? Can you just Put a filter on one specific transaction ID? And see if there are multiple versions of multiple rows for it.
+
+Speaker 3 (08:47)
+No, na sort it sort it first. Sort it and Sort the idea on the ID part, okay?
+
+Speaker 3 (09:16)
+Go back, go back.
+
+Speaker 1 (09:24)
+Ah
+
+Speaker 3 (09:24)
+Okay, disorted.
+
+Speaker 1 (09:26)
+I think let me do this.
+
+Speaker 4 (10:13)
+Actually, is nothing. Okay, take another
+
+Speaker 1 (10:16)
+Yeah
+
+Speaker 2 (10:17)
+This is an old merchant.
+
+Speaker 1 (10:19)
+No, not new, but let me try this. It should give
+
+Speaker 1 (11:20)
+They are much etcetera.
+
+Speaker 4 (11:34)
+Big mark products sheet, which was, which had some
+
+Speaker 1 (11:38)
+Much there is some issue the time frame problem uh, created because it the show, but it's not highlighted.
+
+Speaker 4 (11:49)
+See, we don't have to look at created date of the merchant. For a month? See this, that's one.
+
+Speaker 4 (11:59)
+What is what is this? What is his K created date? What is the created date for the merchant or created?
+
+Speaker 1 (12:05)
+For the transaction line transaction, this is transaction could be
+
+Speaker 4 (12:09)
+So this should be in so This created text should be in a specific month. Reduce your this thing, or don't Put any created tip filter, also, just Put a few for any merchants.
+
+Speaker 1 (12:23)
+But then it takes time, okay. Yeah, that's what I'm
+
+Speaker 4 (12:27)
+Okay, fine, this is fine.
+
+Speaker 1 (12:33)
+Thank you.
+
+Speaker 2 (12:40)
+No, no, if you take greater than this now, then there'll be lots of transactions.
+
+Speaker 1 (12:45)
+Then
+
+Speaker 2 (12:46)
+You have to take greater than and less than also right?
+
+Speaker 4 (12:49)
+Between, who are between?
+
+Speaker 1 (12:52)
+But tip doesn't have any data. Remember, it has okay.
+
+Speaker 2 (13:00)
+It is up-to-date table, right?
+
+Speaker 2 (13:18)
+His date format is Cor.
+
+Speaker 1 (13:20)
+Right? Yeah, it should work with this.
+
+Speaker 3 (14:23)
+Transaction data date format. 1 minute?
+
+Speaker 3 (14:49)
+Use this. Pragati.
+
+Speaker 1 (15:00)
+In shirt Dandi.
+
+Speaker 3 (15:01)
+No, I sent you okay? I'm sending you in personal yes, sir. Yeah, use that.
+
+Speaker 1 (15:28)
+2024.
+
+Speaker 3 (15:31)
+You are not change the date. Change the dates. I have just said the phone
+
+Speaker 1 (18:14)
+A thin government is not correct.
+
+Speaker 3 (18:18)
+Format is not correct. I'm running that only amazing that only for running.
+
+Speaker 1 (18:28)
+Taste much time. 1994.
+
+Speaker 1 (19:17)
+To understand 1000 day
+
+Speaker 3 (19:22)
+So it is at ID source and action.
+
+Speaker 4 (19:27)
+Pull-down so now. No, no, it is not common.
+
+Speaker 1 (19:33)
+No, you can't.
+
+Speaker 2 (19:36)
+Milan, tell me one thing, are we able to execute this? P*** on the sequel directly like without P Jupiter notebooks. Yeah, we can Is it faster?
+
+Speaker 3 (19:48)
+It is faster, yeah?
+
+Speaker 2 (19:50)
+So then why aren't we doing that?
+
+Speaker 3 (19:54)
+Oh, actually started creating it now. But yeah, actually still ready.
+
+Speaker 1 (20:04)
+You have resulted for this one.
+
+Speaker 3 (20:06)
+Can you send that Then, this one say again, send that I will just run it.
+
+Speaker 3 (20:51)
+1 minute?
+
+Speaker 3 (21:06)
+Did you share it? Jeth did not in the chat, okay?
+
+Speaker 3 (22:11)
+Here also, it is taking time.
+
+Speaker 4 (22:23)
+So this is Now, if you take this To refund, refund, capture failed. So first question that we need to understand is when we say a transaction, what is the which actions Should qualify it to be a transaction, or do we take everything?
+
+Speaker 1 (22:48)
+So I asked that, so if you see, we do have 27 actions, total in transaction data. So out of this, we take only 5 actions as number of transaction which is capture failed. Authorization.
+
+Speaker 1 (23:12)
+I think I did mention time really this. Ah Failed sale. Any kind of capture authorization and cancel these 5 consider as a number of transactions.
+
+Speaker 1 (23:27)
+Okay, yeah. So we have to consider on 80s.
+
+Speaker 4 (23:31)
+These are the 5 transactions only to be considered.
+
+Speaker 1 (23:33)
+You are dried. Yeah, 5 actions to be considered for number of transactions.
+
+Speaker 4 (23:38)
+And who has proved this Nikhil?
+
+Speaker 1 (23:41)
+From Akshay told This Who works?
+
+Speaker 4 (23:50)
+Quite fair enough, so whoever told so okay fine? He has
+
+Speaker 2 (23:55)
+Look at one thing one thing in hall wherever there are 2 status for one transaction. Right. Like, how do we know what is the final status?
+
+Speaker 2 (24:06)
+Or it is like telling about every intermediate status and recording that
+
+Speaker 1 (24:12)
+Try off to recommend. Can see the latest one right? Based on created.
+
+Speaker 1 (24:16)
+What's the status?
+
+Speaker 2 (24:19)
+So if there is one same transaction ID saying, oh also, and saying, some ills also right? Maybe Whatever some final status like cancelled, right, so in that case Is that transaction cancelled? Is that transaction successful?
+
+Speaker 2 (24:40)
+What happened?
+
+Speaker 1 (24:44)
+Like by transaction ID, we can just see the latest created date. That would be the updated status that would give dimension like you if you want to see the status of that particular transaction, right? What's the action actual, so you have to just take the latest one?
+
+Speaker 1 (25:04)
+Who can say a for this one? But yeah, I suppose for this merchant, if you see, in this case, this would be the last one.
+
+Speaker 2 (25:14)
+And that is merchant, but like transaction, ids are not repeating here. Right?
+
+Speaker 1 (25:20)
+Transaction ids, I think that's all hi, I mean, if you see by transaction ID, also, like, since it's repetitive, we have to just do the filter based on Latest one. That would be
+
+Speaker 2 (25:38)
+So okay, so it should be latest. And it should be from amongst those 5, what if the latest is out of the, like the other 22 out of the 27?
+
+Speaker 1 (25:50)
+And
+
+Speaker 2 (25:51)
+Status can also be from one of those 22, right? And what do we do for those transactions? Do we not consider them?
+
+Speaker 1 (26:06)
+Teen jabtar thi.
+
+Speaker 2 (26:08)
+See this action. What we need to ask is, how is this getting? Populated, like authorization, is something that happens for every transaction right for economic transaction.
+
+Speaker 2 (26:20)
+So then is it like every stage that is getting recorded for the transition separate rows? Is it like that? Because I understand for refund for cancellation for them.
+
+Speaker 2 (26:34)
+It will be a separate row that makes sense. But for a regular transaction will authorisation be recorded separately and the final? Whatever status of the transaction is recorded separately.
+
+Speaker 1 (26:49)
+I mean, from date, it looks like that. But because we do have multiple Rose with different actions for same transaction ID. So true.
+
+Speaker 2 (27:03)
+So we will just need to understand this a little bit more. So
+
+Speaker 1 (27:09)
+Industry
+
+Speaker 2 (27:12)
+Indal, what do you think?
+
+Speaker 4 (27:14)
+See, the thing is, we have to understand how you are saying that if I say that for a merchant, there were 10 transactions in November, how do we say 10? So what are the 10 eligible like? The way azdan is saying, is it that we take the latest?
+
+Speaker 4 (27:35)
+Created this thing date for a given transaction ID, and that has to be one of those. So how do you look at The latest, how do you look at it transaction? You have to just see for a merchant.
+
+Speaker 4 (27:49)
+How many transactions happened in a month? How will I know that?
+
+Speaker 1 (27:55)
+Understood. Okay. I can check that, okay?
+
+Speaker 2 (27:59)
+Hmm, just ask a simple ambition when you do reporting for number of transactions right? What filters do you apply like? Can I just apply these filters?
+
+Speaker 2 (28:10)
+And then you do a count as risk? It should give me the number of transactions in that month. Let's say
+
+Speaker 1 (28:17)
+Okay, I can confirm here. Okay.
+
+Speaker 4 (28:23)
+See, I will just share my screen. I'll tell you what is it that I finally, or we finally need to get as the first analysis. Okay, so that you will get some idea about what we are trying what do we need?
+
+Speaker 4 (28:35)
+And we need to get that relatively quickly. Okay, so we have to look at Let's see if I take a particular month. Let's say Jan 2026 okay so Jan 2026 I have to find out how many month first thing is, how many merchants P transactions?
+
+Speaker 4 (28:59)
+Streaming, till day. Okay, so 0 to 50 okay, so let's say 0 to 50 transactions. Then, 50 say, 51 to 100 transactions.
+
+Speaker 4 (29:18)
+History. Till date similarly, say 1:01 to 5:00 > 500 First is, I need the number of merchants with This, okay, let's say whatever number of merchants. They say 200 merchants here, say 700 merchants.
+
+Speaker 4 (29:45)
+Here 1 million merchants here Some merchants here. So these are the total number of merchants, okay, this is the first thing I need for a given month. Then, I need to know in the next one month, which is in Feb 2026.
+
+Speaker 4 (30:05)
+How many frauds happened from these many? These 20000 merchants. So next I have to know Let's say.
+
+Speaker 4 (30:23)
+In February. 2026, how many frauds happened? Reported.
+
+Speaker 4 (30:34)
+So let's say out of this. There are 100 crores reported out of this. There were 500 fraud reported.
+
+Speaker 4 (30:39)
+Whatever number it is, then I need to see how many frauds were reported in the next 3 month. Which is Feb, March April? Okay, so we need this table.
+
+Speaker 4 (30:59)
+Or let's say I wanted for 31st March then I want this for April 2026 like that. So that we know what is the fraud rate for merchants who had specific number of transactions in history? First, we will do it at overall level.
+
+Speaker 4 (31:16)
+Then we will cut it like, for example, we will look at by mcc code group, etc. Etc. That we will look later, so this is the first thing that we need to know.
+
+Speaker 4 (31:25)
+So for that, when I am saying 0 to 50 transactions, I need to know how do we define transactions? Is that clear? Okay, so first is how
+
+Speaker 2 (31:43)
+One thing, this 31st Jan, 2026, so this is everything prior to this, right.
+
+Speaker 4 (31:51)
+Everything prior to this
+
+Speaker 2 (31:55)
+This data will be huge.
+
+Speaker 1 (32:00)
+Save 258 transaction. Yeah, it's like we are. Just checking all transaction data, right?
+
+Speaker 4 (32:07)
+So see see, therefore, therefore, what we Main NEET, and so how is the transaction data? Stored, it is by month, right?
+
+Speaker 1 (32:24)
+Fine? By date.
+
+Speaker 4 (32:26)
+Date by date.
+
+Speaker 1 (32:27)
+Yeah, date and time steps.
+
+Speaker 4 (32:32)
+No, no, that I understand this is one table containing all transactions right? Yes, right? Correct?
+
+Speaker 4 (32:43)
+So if you run a group by count of transactions and group by that merchant ID, see if I Put where transaction type is This film Thank you. And transaction date is before this and group by count transactions.
+
+Speaker 2 (33:04)
+See basically what we will have to do is get this exact table out in the query itself. So the output of that query has to be exactly this table, rather than first getting the data out. And that
+
+Speaker 4 (33:17)
+Okay, it was sadly exactly. So it first will be this and then possibly you may have to then, but the thing is, you have to get these tags in the merchant idea. Also so that you will join it with the fraud.
+
+Speaker 2 (33:32)
+Table to get 10 level anything Will be problematic is what I feel.
+
+Speaker 1 (33:39)
+So instead, they are checking from history, right? So this will create an issue anyway. Right?
+
+Speaker 2 (33:45)
+Click Ahan, no, but see because you are not displaying everything at a transaction level right? You are, it's a sub query you are creating a detailed query with a sub query, and you are directly getting this output that before 31st Jan 2026, how many 0 to 50 transactions, how many merchants had 0 to 50 transactions, right all of that, so you are getting that directly as an output from the query itself.
+
+Speaker 1 (34:11)
+Understood, Tr.
+
+Speaker 2 (34:13)
+So yes, it will still take some time. But because you are not displaying or storing the entire transaction data, it might still work. The problem is, when for the next level, you need to create the merchant level joints.
+
+Speaker 2 (34:29)
+Right? Figure out the frauds that happened right at a merchant level for the next one month and the next 3 months, then you will need to have the data at a merchant, sorry at a transaction level right, and then you can do that join. So that part Will be a little problematic.
+
+Speaker 2 (34:50)
+I feel But okay, I think, let us first start and get some kind of an analysis. This table right this prior to 31st Jan 2026, so at least try and get the aggregated. Insights out, because that I think will still be possible.
+
+Speaker 1 (35:14)
+So you can try, okay? Because they're nice to mind it for 1. Only the same exercise she did for 1 like very indoor mention history do tilted, she dig within that quarter, how many transaction like bye buckets?
+
+Speaker 1 (35:33)
+But yeah, we can try from history till date.
+
+Speaker 4 (35:36)
+Haha, see the things. If it may be that you take so yeah, it's the history do we then restrict it to last one year.
+
+Speaker 2 (35:46)
+Yeah, it is better to do that only it is better to do that. This data is Really huge, so if we should take as minimum data as possible.
+
+Speaker 4 (36:01)
+Because we have to say that if there are like, let's say 00 to 50 transactions in the last one year. But before that, there was A lot of transactions, we will still almost consider it as a fresh merchant because it was inactive.
+
+Speaker 2 (36:21)
+That is correct. Correct? Wish I'm not concerned about this first table.
+
+Speaker 2 (36:34)
+This we will be able to do I somehow feel it might like run overnight or something, but aggregated data, we should be able to get, I'm only concerned about that second part.
+
+Speaker 4 (36:58)
+Because the thing is, if we do, if we are not able to do the second part, there is no point in doing the first part.
+
+Speaker 2 (37:03)
+Exactly.
+
+Speaker 4 (37:05)
+So we better try to find out a way in which we can do both assess, correct, or so if we do it like this. So let's say I do Number of Transactions in last one year Okay. So This becomes my 0 to 15 51 to 100 and all of these 1:00 to 5:00 502000 > 1000 we can have some different groupings.
+
+Speaker 4 (37:44)
+Also now what we could do is to satisfy that, we can further say that 0 to 50. We So you have a merchant onboarding date, right?
+
+Speaker 1 (38:04)
+Yeah
+
+Speaker 2 (38:05)
+No, I guess.
+
+Speaker 4 (38:07)
+Merchant, onboarding date. Within the last 12 months? And same 0 to 50, with merchant onboarding date Before last 12 months.
+
+Speaker 4 (38:29)
+So can we do it this way? Then, what will happen is so those cases which are very old onboarded, but they have not transacted we will take them out separately. We can do it this way then.
+
+Speaker 2 (38:44)
+Haha, I think this is This is better.
+
+Speaker 4 (38:47)
+In fact, in fact, that thing we can do at each one itself.
+
+Speaker 2 (38:50)
+Hi, I. It has to be done for every
+
+Speaker 4 (38:54)
+Toh iska 0 to 50 kar, dete, so for each So this let's so each it will be onboarded within last 12 month, unboarded, before last 12 months.
+
+Speaker 2 (39:15)
+You will, so there'll be 10 groups
+
+Speaker 4 (39:22)
+In last 12M. So each one will have these 2 groups So we will have to then create these tags at the merchandi level so that we can merge it with the fraud data later. Let's do it this way then.
+
+Speaker 4 (39:54)
+Is this okay?
+
+Speaker 2 (39:56)
+I think this is
+
+Speaker 4 (40:00)
+This is, but when we say transactions, it is whatever definitions Pragati has got from them and we will double-check that definition once
+
+Speaker 2 (40:09)
+Siri Pragati bahut, he simple question hai, usko pucho ki Whenever you are figuring out number of transactions that happened in a month right or whatever. In a in a day, what are the kind of filters that you apply?
+
+Speaker 1 (40:28)
+Yeah
+
+Speaker 4 (40:32)
+Then, one is the count, and then number of fraud in next 1M. And number of fraud in next To 3M3 months. So that's our initial analysis to see where we stand if I take one particular month, come, then we will do it for various other month cuts.
+
+Speaker 1 (41:06)
+Okay.
+
+Speaker 4 (41:08)
+And this, of course, we will now even calculate fraud rate, and all, which is easy. And these numbers are indicative, so it can be the 200, instead of 500, it could be 200. In
+
+Speaker 2 (41:28)
+Just one year one year Mein Toh Jayada, he honge. All these bands will
+
+Speaker 4 (41:32)
+Humble, if you see at least 2 transactions a month, then also it will be 25 transactions. If a good merchant will do at least 100 transactions a month.
+
+Speaker 2 (41:45)
+Aankh, it's actually itna do hoga onboard karke NE Toh fayda ke Hain.
+
+Speaker 4 (41:49)
+So 100 × 12 will be This thing, so maybe we Put a few more groups here. Or you see this, I mean that this is
+
+Speaker 2 (42:00)
+Kiss ek kaam karna for figuring this out. We will have to do this emergent pen akbarbu dekhna, padega, ki distribution, kaisa, hai correct, would distribution karke, we will have to figure out
+
+Speaker 4 (42:14)
+Correct distribution, karke, vector figure out where how much we go. And where do we Put this cuts? But essentially, this is what we need to get to
+
+Speaker 2 (42:25)
+Mother group by merchant karke pehle, dekh Lowe ki kitna count of transactions hai, and the last one year, then uska distribution se we can decide ki Yeh bucket capenge.
+
+Speaker 4 (42:35)
+Correct, so that is, this should be our first sort of deliverable. After we get this, the, and what is the question do we need to ask them is, how do we How do we define our transaction? This is a question that we have to ask them for this.
+
+Speaker 4 (42:58)
+Next, we may want to do it by Various mcc code group. Now, this thing, let's say for mcc. Group one where we Put maybe five different mccs.
+
+Speaker 4 (43:14)
+Mcc group 2 value Put 10 different mccs, so this buy Mccc. True. So for this, you have to understand what is mcc, so mcc, missing.
+
+Speaker 4 (43:36)
+Reason, this is what we have to understand then we have to understand mccodes, how to Logically. Proof them. Based on Business input, like it's like this.
+
+Speaker 4 (43:55)
+For example, all electronics together, all e-commerce together, all maybe large companies together, whichever way Based on business input, how to Group mcc quotes together. So these are the 2 main questions. We have to ask here, okay.
+
+Speaker 4 (44:20)
+Fine? And that's pretty much it
+
+Speaker 2 (44:25)
+Abhi ke liye lagte Hain.
+
+Speaker 4 (44:26)
+Allegedly, naidi na rakhta hai. Let's just stop at this, okay? And once we have the codes for listener, then things will be faster.
+
+Speaker 4 (44:37)
+For example, we will do the same thing for credit card transaction. You Put another filter, their credit card. You will do it for maybe UPI transaction.
+
+Speaker 4 (44:46)
+Put one filter for UPI, so this whole thing we will repeat for CC UPI, etc, etc. It will be easier after that.
+
+Speaker 2 (45:02)
+So this is one, then you have another meeting that is set up with these guys right? Today.
+
+Speaker 1 (45:10)
+Steam testing.
+
+Speaker 2 (45:12)
+Right, so uh see some of these questions like, what are transactions and all of that, that you are not going to ask is team, right? You are going to check with Neeraj and Accept these guys. Correct, correct, so the thing is hindul Akbar ab Soch.
+
+Speaker 2 (45:32)
+Let
+
+Speaker 4 (45:33)
+Yeah, but these 2, we can ask the risk team right again.
+
+Speaker 2 (45:37)
+Tool sakte, yabs.
+
+Speaker 4 (45:38)
+So whatever we can ask for this team, I am putting it in yellow or something, and we can Put it here, whatever we will be asking the risk team, what all what else do we ask for is this
+
+Speaker 2 (45:48)
+Mcc, missing reason also had them, they would
+
+Speaker 4 (45:52)
+The me they would will see last time.
+
+Speaker 2 (45:55)
+How to logically group them based on business input this, though they can certainly say. How to logically group them It is actually better to ask them. This caurya, Wala party logically group them based on business in group because they are also doing from a risk standpoint.
+
+Speaker 2 (46:13)
+We are also supposed to do it from that same view, right? So it is better to ask them.
+
+Speaker 4 (46:20)
+Right? Right? And What else do we ask
+
+Speaker 2 (46:26)
+Milling, you had created that list right through your
+
+Speaker 4 (46:32)
+Why didn't you show that Milan? Stop sharing.
+
+Speaker 3 (46:36)
+Hey, okay. I paste it on the
+
+Speaker 4 (46:40)
+Instead of The WHO you paste it on the chat, okay? Then, I will share my screen and copy it from the chat.
+
+Speaker 4 (46:59)
+Okay. And Put them. What is the business definition of merchant fraud?
+
+Speaker 4 (47:07)
+Okay, this is fine. This is fine, and then to that. Will we take this?
+
+Speaker 4 (47:20)
+And which where should we take this from, from the data?
+
+Speaker 3 (47:25)
+Yeah, so that is
+
+Speaker 2 (47:28)
+It pulled you something Pragati, right? Yeah, which column so that also we will have to, what did they say
+
+Speaker 1 (47:36)
+That is settlement status C column dimension But they don't have exactly, I mean, we can confirm with them, but they don't have exact idea like, yeah
+
+Speaker 2 (47:50)
+So this is the most important thing that you need to check. Basically, how do we get the fraud tag?
+
+Speaker 3 (47:55)
+Yeah, based, second set of questions also in that category.
+
+Speaker 4 (47:58)
+Okay, but on then the next is along with that, there is an additional question, is are there any fraud types which we need to exclude? I mean, they are, for example, something happened. Police came and caught someone.
+
+Speaker 2 (48:13)
+So I see basically everything that you can't get from your data.
+
+Speaker 4 (48:19)
+Okay, the Panna tax that we need to exclude and how will we X clue 10? This is a second question. How is merchant fruit?
+
+Speaker 4 (48:37)
+Okay, so this is this is clear, right? Or maybe I will Put them in edge in a separate separate question.
+
+Speaker 4 (48:59)
+How is merchant for different from customer fraud? What does what do you mean by that? Do we need to ask this?
+
+Speaker 3 (49:06)
+Because like, even the cards get blocked because of frauds, so just wanted to ask, yeah, we can actually risk we can exclude this part.
+
+Speaker 4 (49:20)
+Byaas done, what was the idea of this?
+
+Speaker 2 (49:25)
+Don't come other. This is a very broad question.
+
+Speaker 3 (49:27)
+This weekend.
+
+Speaker 2 (49:28)
+Kuch chhoda dete Hain.
+
+Speaker 4 (49:30)
+Tiger, what are the major merchant front patterns currently observe? We will ask it, but Put it for little later because this is a very generic question.
+
+Speaker 2 (49:39)
+Incorrect. And this is something that we are supposed to comment on our idea.
+
+Speaker 4 (49:45)
+Our fraud cases categorise based on fraud type or severity. This is fine, I think this you can should ask
+
+Speaker 2 (49:55)
+Common reasons. This is also Important.
+
+Speaker 3 (50:03)
+Thus, I think so very. I think last year you can eat that us.
+
+Speaker 2 (50:07)
+Us, any reason column.
+
+Speaker 1 (50:11)
+Or fraud? Yeah.
+
+Speaker 4 (50:19)
+So let us ask it, is there any Column. Their data to Understand. Fraud reason.
+
+Speaker 3 (50:33)
+I think so. Let's ask this question this last 4 we can ignore. I think we can keep it if those are not that input.
+
+Speaker 4 (50:40)
+On the stroke detection through ML manual portal, different stages involving nations You can still ask
+
+Speaker 2 (50:51)
+After any different stages involved from initially suspecting a merchant to confirming fraud Here puts.
+
+Speaker 3 (51:02)
+Cool. Yeah, this second one is literally, yeah, we might get confused later. We can ask this point.
+
+Speaker 4 (51:07)
+Which one? What are the different this one?
+
+Speaker 3 (51:09)
+Yes, second one.
+
+Speaker 2 (51:11)
+Stages, Bala, yeah.
+
+Speaker 4 (51:15)
+You're asking you you want to ask this? Yes, okay. In 5
+
+Speaker 2 (51:20)
+Rodrigo Rodriguez in the merchant, became active active again after investigation achha.
+
+Speaker 4 (51:32)
+There has been this
+
+Speaker 2 (51:40)
+Ye baaki Toh nahin.
+
+Speaker 4 (51:42)
+We will take this out and
+
+Speaker 3 (51:45)
+Active and second set of also pasted second set of questions also
+
+Speaker 4 (51:49)
+So you can settle questions, you have restaurant You can obtain forward information to stable and columns institutions through certification merchant. Confirm fraud suspected fraud. So do we want to Put all?
+
+Speaker 4 (52:06)
+Let's pay this in Excel first, then we can discuss
+
+Speaker 1 (52:16)
+I can see there can be therefore risk cold reason C. Serving. Is one column in merchant at a risk?
+
+Speaker 1 (52:25)
+Hold reasons.
+
+Speaker 3 (52:28)
+See, okay, we'll add that inscription.
+
+Speaker 1 (52:30)
+Yeah, it was
+
+Speaker 4 (52:32)
+Inst.
+
+Speaker 2 (52:32)
+About that thing. Yeah, yeah, okay, we find us about reasons. Hold in settlements and getting common one going investor.
+
+Speaker 2 (52:44)
+What are the data sources now? Which we can obtain fraud information which David and column against outsourc. For identifying fraudle and merchant, it already post Liya hai, how can
+
+Speaker 4 (52:52)
+We input sector update
+
+Speaker 3 (53:00)
+Because after identifying the anomalies, they started investigation right? So there will be different dates.
+
+Speaker 4 (53:11)
+Yes, and cool, please. Also so it is important. This is front flag already.
+
+Speaker 4 (53:21)
+Is there? This I'm taking out because this is already is there. Yeah?
+
+Speaker 4 (53:35)
+These Trump taken out, so I think another thing that you need to ask is there is this transaction level fraud flat? Yeah, how do we identify this, have they told us that?
+
+Speaker 1 (53:49)
+Yeah, nikl mentioned. They do create one LA flag at transaction level. His team does, so they did share the code for that.
+
+Speaker 2 (53:58)
+Okay, so just confirm that with the risk team that what you are going to use to transaction level fraud is that correct?
+
+Speaker 4 (54:07)
+We will identify. Transaction level. Plug Because we are talking about mart Chen, but if there are many merchants from many transactions from a Martin, which has a fraud that is a very important feature.
+
+Speaker 3 (54:25)
+And is there any delay between fraudulent activity and its detection?
+
+Speaker 2 (54:30)
+That I think you have asked somewhere in between. What are the different stages involved from initially suspecting a merchant to confirming fraud, right? You have, anyway, asked, so those stages means ideally, there will be some kind of a time stamp associated with them, right?
+
+Speaker 2 (54:51)
+Oh, right?
+
+Speaker 3 (54:55)
+Okay.
+
+Speaker 4 (55:02)
+If it's not questions, even talking about questions.
+
+Speaker 2 (55:07)
+And well, in you are anyway, keeping that Meeting recording on right
+
+Speaker 3 (55:13)
+Proceed H recorded here. Everything is going.
+
+Speaker 1 (55:18)
+I think we can mention these ones if they refer to these tables. Involution response, these 3 tables he mentioned. They refer this one.
+
+Speaker 1 (55:32)
+We can just confirm For transaction level frauds
+
+Speaker 2 (56:08)
+Okay, they have given some code also right on these taples, not just the name of the table. Right? So what is the output of that table?
+
+Speaker 2 (56:16)
+Is it putting a flag in front of transactions or just giving out the fraud transactions data terms?
+
+Speaker 4 (56:34)
+Seriously.
+
+Speaker 1 (56:35)
+Introsortable.
+
+Speaker 3 (56:37)
+What's your table name?
+
+Speaker 1 (56:40)
+They are use, he The query he sent there using these tables.
+
+Speaker 2 (56:48)
+Okay, and what is the output of that query?
+
+Speaker 1 (56:51)
+Put, I think.
+
+Speaker 2 (56:54)
+In select like what is he having at the top?
+
+Speaker 1 (56:57)
+I'm changed. Create table this one pay UID transaction date. Dispute received transaction number
+
+Speaker 3 (57:06)
+Count, I think it's very less than like in the Chartsback came h* Gaya.
+
+Speaker 1 (57:17)
+Querify, for table join. Merchant Swar sales amount froad amount TS fraud amount divided by sale amount. Is getting merchant?
+
+Speaker 1 (57:33)
+ID and then source, then sale amount for the amount for that merchant.
+
+Speaker 2 (57:39)
+Oh, he's getting fraud amount.
+
+Speaker 1 (57:41)
+Yeah, and then he's calculating fts.
+
+Speaker 2 (57:46)
+No, no, he's doing this at what level this is at merchant level.
+
+Speaker 1 (57:50)
+Merchant level.
+
+Speaker 2 (57:52)
+Frozen, then how will we get transaction level flag? To transaction level, flag has to be a transaction level right?
+
+Speaker 1 (58:02)
+I think this basic table let me just run this basic depictor.
+
+Speaker 2 (58:08)
+Figure anyway, you should ask this question to the risk team that how do they identify transaction? Which are fraud, right? And which is the column?
+
+Speaker 4 (58:24)
+Yeah, that can we send the quest? Should we send the questions before or call me?
+
+Speaker 3 (58:30)
+Discuss, I think before we should send
+
+Speaker 2 (58:34)
+Yeah, it's okay. If we send it before Name is there has got 330. You have that call, right?
+
+Speaker 1 (58:51)
+I got for that one merchant transaction, one79k for one month. What we were running
+
+Speaker 2 (59:01)
+That ran now yeah. But finally has this
+
+Speaker 1 (59:07)
+Count districts, yeah, not count just astrics as in all columns.
+
+Speaker 3 (59:13)
+O.
+
+Speaker 2 (59:14)
+Now you have got the result For one merchant, and what was the time period you had Put in?
+
+Speaker 1 (59:20)
+November Upar, bunmatya, operator.
+
+Speaker 4 (59:25)
+So this has to run month by month. And we have to sort of see where we are. Even when we are talking about 12 months, we have to run it in the background and let it run for one all night or something like that.
+
+Speaker 3 (59:38)
+Yeah
+
+Speaker 1 (59:39)
+Let me do that. It won't be disconnected.
+
+Speaker 2 (59:41)
+Connect.
+
+Speaker 3 (59:42)
+There is something like you have to set a screen and from the screen, there is some command you know, even though, if you know
+
+Speaker 4 (59:53)
+No, Hugh doesn't work.
+
+Speaker 3 (59:55)
+No hub, no, no, it doesn't work. No, here they have some kind of a command so Jupiter notebook will be active on if we close. So
+
+Speaker 1 (01:00:03)
+Okay.
+
+Speaker 4 (01:00:07)
+Okay. Fine, so I'm sending this to you. Let us if you want to send this questions and let us get the answers in the call and parallelly let us start setting app the code so that we can at least get this purse table out for one month.
+
+Speaker 4 (01:00:24)
+Let's say 31st, January 2026, just Just one month to start with.
+
+Speaker 2 (01:00:37)
+In the when you say one month, the historical data is still complete. Right like
+
+Speaker 4 (01:00:42)
+Full language number of transaction last one year, but last one year from snap
+
+Speaker 2 (01:00:47)
+Basically.
+
+Speaker 4 (01:00:50)
+Yeah, do this for one SnapShot, correct? Let's do this first table for one SnapShot. That itself will be a big achievement.
+
+Speaker 2 (01:01:03)
+Y h* Gaya Toh.
+
+Speaker 4 (01:01:05)
+Limit will be
+
+Speaker 2 (01:01:07)
+Awesome I don't see that happening very easily. They can With one merchant, see, that's why I know we will have to try and get this at least, the first level numbers, right at an aggregate level. First, then we will see.
+
+Speaker 2 (01:01:26)
+How do we do the joints at the transaction level?
+
+Speaker 4 (01:01:29)
+So what he has done is saying, first, let us get this column.
+
+Speaker 1 (01:01:34)
+No, understood, okay.
+
+Speaker 4 (01:01:35)
+First, you get this column out, then you get this column, find out how to get this columns.
+
+Speaker 1 (01:01:42)
+O'clock.
+
+Speaker 2 (01:01:44)
+So for account, you don't need to extract that the entire transaction data. Now just write the subquari and directly get this
+
+Speaker 3 (01:01:55)
+Okay.
+
+Speaker 1 (01:01:56)
+Audit, in last time.
+
+Speaker 3 (01:01:57)
+Sure, will this file come if you share to or you will share from you?
+
+Speaker 4 (01:02:02)
+I will tell you or if I share. Also, it will come, why not? It should let me just try.
+
+Speaker 2 (01:02:08)
+Another email se Toh jayegi jayega
+
+Speaker 4 (01:02:10)
+Now you may also Put directly, so let me try this. What is distribution? Okay, I cannot send it from here.
+
+Speaker 4 (01:02:23)
+I will send it through email just 1 second. I'm just sending it to email, just check In launch To learn what is your payment is started with starts with
+
+Speaker 3 (01:02:43)
+JPJP.
+
+Speaker 2 (01:02:45)
+AP milanoda, but won laga hoga uske aage or Pragati sank ke bhi aage won laga hoga.
+
+Speaker 4 (01:02:49)
+Happy Milan.
+
+Speaker 3 (01:02:53)
+Jp Milan daughters.
+
+Speaker 4 (01:02:55)
+To adjust you, send me. I think you had done that but somehow it's not coming up. Can you just send it once more in the chat done, perfect?
+
+Speaker 4 (01:03:03)
+And you send it for this thing, for Pragati, also absently Jp Milan Gowda won, at what
+
+Speaker 3 (01:03:11)
+Spray, you D.
+
+Speaker 1 (01:03:13)
+Hey, you don't take
+
+Speaker 4 (01:03:16)
+Pay, you JP Milan payu.in AP Milan Kaur.cauda, one at p.in and then Pragati's pragati.sang pragati kabhi won hai.
+
+Speaker 2 (01:03:33)
+Picihli bar reyloks, sabra chuke na. C Agli bar 2 banaya.
+
+Speaker 4 (01:03:44)
+Hopefully, if this engagements keep on continuing, then 1100, which is good.
+
+Speaker 3 (01:03:54)
+Exit.
+
+Speaker 4 (01:03:59)
+I have done and copy you on leopic. Therefore, what to do
+
+Speaker 2 (01:04:03)
+Are digually obvious?
+
+Speaker 4 (01:04:05)
+Require obtaining the optics. Sent Jersey? If you have received it.
+
+Speaker 2 (01:04:17)
+Aage, yeah, mere pass Toh aa Gaya hai. Slow hi, it will come. It will come with
+
+Speaker 3 (01:04:27)
+Payukh, pichla.
+
+Speaker 4 (01:04:41)
+Chicken, so you send this list of questions to risk quickly.
+
+Speaker 2 (01:04:47)
+Get Milan.
+
+Speaker 4 (01:04:49)
+Alright.
+
+Speaker 3 (01:04:50)
+Also, you just send it to the liberic size. I will somehow okay, great.
+
+Speaker 2 (01:04:54)
+Bit bit speed I don't want to keep working. I'm sending.
+
+Speaker 3 (01:04:58)
+Not it now, I got it. I got it.
+
+Speaker 4 (01:05:00)
+Oh, okay. Okay, let me know what happens towards evening. Just let's have a quick 5 minutes catch up then evening whenever 56, just a quick 5 minutes. This thing, okay? Okay? Okay, okay, thank you, thanks.
