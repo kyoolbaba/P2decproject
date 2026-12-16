@@ -1,0 +1,800 @@
+Speaker 1 (00:00)
+Kotar restaur.
+
+Speaker 2 (00:02)
+Right?
+
+Speaker 1 (00:03)
+Both will get the tariffs different merchandies, but they will have the same category code.
+
+Speaker 2 (00:08)
+Okay, okay, okay, okay.
+
+Speaker 1 (00:10)
+Okay, it's like that. And let's say both will have different merchandi, but same merchant category code
+
+Speaker 2 (00:20)
+Okay, but check category.
+
+Speaker 1 (00:23)
+So you so we have to ask that to them.
+
+Speaker 2 (00:25)
+That is right.
+
+Speaker 3 (00:27)
+Merchant categories mentioned apart from the code. Is it mentioned anywhere?
+
+Speaker 4 (00:37)
+And this category code is assigned on like
+
+Speaker 1 (00:44)
+No, no not randomly, they have, and usually what they follow is, they follow a hierarchical structure. Okay, like let's say usually it happens like this that let's say all food has starts with one outer. After that, there may be restaurants, which starts at with 2, then maybe some other, which is Some like food outlets retail store, they starts with 3 like that.
+
+Speaker 1 (01:10)
+They usually follow a hierarchical category like that. So I'm just writing down the stuff that we need to ask them. So the first question that we have to ask them Sorry, as done.
+
+Speaker 3 (01:29)
+I was saying, yeah, category here. But code nahin, hai, business category is mentioned here.
+
+Speaker 1 (01:35)
+So maybe they use business category, somehow that we have to use. We do not know we have to ask them so first question is go to the other file as Milan ones that you had shown earlier.
+
+Speaker 2 (01:46)
+Yeah, business category. Is it this financial service payment travel?
+
+Speaker 1 (01:51)
+Yeah, but then that is also not complete. Go to the other file for a minute.
+
+Speaker 4 (01:59)
+Transaction.
+
+Speaker 1 (02:00)
+Okay, transaction for a minute go to the other file. Go out this column, age action actually Transaction data. Ollam, action.
+
+Speaker 2 (02:18)
+Merchant trading?
+
+Speaker 1 (02:19)
+Bottles, which ones? Do we? Consider For defining Number of Transactions.
+
+Speaker 3 (02:41)
+Okay, outcome, there are so many failed in this generally. Quotam. Lots of failed.
+
+Speaker 2 (02:55)
+And then took the top 100 of all right, top 100 or 10000
+
+Speaker 4 (03:01)
+10000.
+
+Speaker 3 (03:04)
+Dulol, itna Toh phail nahin.
+
+Speaker 1 (03:06)
+Chaye, puchhta hai. Why are they so many? Field cases that is the first question.
+
+Speaker 1 (03:16)
+Okay, next question is how to identify mcc code mcc. They will understand
+
+Speaker 2 (03:24)
+But yes, I hold it, okay. Nothing won't.
+
+Speaker 1 (03:30)
+No, yeah, this is no 2000.
+
+Speaker 3 (03:32)
+Fif.
+
+Speaker 2 (03:32)
+They are 2015.
+
+Speaker 3 (03:35)
+So it doesn't mean that they can fail transactions at that time, right?
+
+Speaker 1 (03:42)
+Seems that there are many missing Values, in which ever column, we see Column seems like mcc code. Or business category? Okay, what else do we have?
+
+Speaker 1 (04:15)
+What other fields are important that we have
+
+Speaker 2 (04:23)
+Activity education column mode
+
+Speaker 1 (04:27)
+Tikka.
+
+Speaker 2 (04:28)
+Okay, God issue her. Okay, we have
+
+Speaker 1 (04:30)
+Kick, this is so fine. Master measure. Okay.
+
+Speaker 1 (04:34)
+Okay, okay, so these are two things yasdan. I'm thinking I'll just show my screen, and we will choke out what we initially, maybe we want to do, then some of the additional data questions melan, and aharati can ask basis that
+
+Speaker 3 (04:52)
+Tagged with AI indulg. Afraud and Bhuj risk car
+
+Speaker 1 (04:58)
+How risk table mehna, that is in the risk cable?
+
+Speaker 3 (05:01)
+Correct?
+
+Speaker 1 (05:03)
+Ticket, so fraud peg, is there. Let's go to that table. Look at the fraud tank.
+
+Speaker 2 (05:08)
+Okay.
+
+Speaker 2 (05:23)
+So on or ID is deleted, record type created D
+
+Speaker 3 (05:26)
+What was the column that he was telling you Milan hiraj?
+
+Speaker 4 (05:33)
+What's I think a million he is talking about? He was he mentioned yesterday, right? They use.
+
+Speaker 4 (05:40)
+I sent you this one some one column for risk.
+
+Speaker 3 (05:44)
+Coup.
+
+Speaker 2 (05:45)
+Risk on based on that risk rate
+
+Speaker 4 (05:48)
+That column now wait, let me check instantly. This was
+
+Speaker 3 (05:59)
+Milan, you have the like, you fed that to the agent, right? The conversation
+
+Speaker 2 (06:04)
+Yeah
+
+Speaker 3 (06:06)
+So you will have like, you are saying, you have APP T on that also right?
+
+Speaker 2 (06:11)
+Yeah, that is another
+
+Speaker 3 (06:17)
+So Check that. Also, it will have captured everything right, or you will get
+
+Speaker 2 (06:22)
+We have, we have opportunity MV okay? We have settlement status. Current status whole type in risk.
+
+Speaker 2 (06:32)
+In this only in this only we have whole type. All type pass, hold. And
+
+Speaker 1 (06:45)
+So which means a fraud
+
+Speaker 2 (06:47)
+1 minute risk.
+
+Speaker 4 (06:52)
+Milan, that was this one, no settlement. Settlement status si column, right? That was an opportun.
+
+Speaker 2 (07:01)
+Call Percent Time. We actually
+
+Speaker 4 (07:03)
+Yeah, opportunity. So I think Hindus, he mentioned. They used that column to define
+
+Speaker 3 (07:10)
+Go to that.
+
+Speaker 1 (07:11)
+Here is that.
+
+Speaker 4 (07:15)
+Settlement status?
+
+Speaker 2 (07:19)
+Third party, hold.
+
+Speaker 4 (07:21)
+This one.
+
+Speaker 1 (07:21)
+Yeah, but if not now how will I know which date this customer? Let's say third party hold is fraud. Which date this happened?
+
+Speaker 3 (07:33)
+Transaction ID will be there. I think
+
+Speaker 2 (07:35)
+Think no, no, no, no trans this opportunity. Third party hold. So, is it linked to some date?
+
+Speaker 4 (07:48)
+Just search date.
+
+Speaker 3 (07:51)
+Seat or transaction ID.
+
+Speaker 2 (07:54)
+And let us go transaction.
+
+Speaker 3 (08:01)
+Has to be?
+
+Speaker 4 (08:03)
+I think we have to connect this data with the permanent problem. This is merchant data.
+
+Speaker 2 (08:09)
+Last attended terms, transaction last attempted, transaction amount So once after hold
+
+Speaker 3 (08:18)
+Oh, last settled, transaction. You have this date right last attempted, transaction. Soham matlab.
+
+Speaker 1 (08:30)
+So let's ask that question as of now. How do I know which date this merchant was tagged as fraud?
+
+Speaker 3 (08:37)
+Milan, search for transaction in this
+
+Speaker 2 (08:48)
+Transaction.
+
+Speaker 3 (08:51)
+Keep ongoing must attempted last attempted. Since mass transaction They have everything other than transaction ID.
+
+Speaker 4 (09:04)
+You can search txn, also I think they do have some places to accel.
+
+Speaker 2 (09:13)
+Expert frequently.
+
+Speaker 3 (09:15)
+Left my job, what ids they have What ID is this
+
+Speaker 2 (09:25)
+Contid, name state name.
+
+Speaker 3 (09:27)
+No, no, this I. D.
+
+Speaker 4 (09:28)
+I think it should be merchant ID prombably. Because it's a merchant data, but we can confirm
+
+Speaker 2 (09:35)
+No, we no, at what level this is.
+
+Speaker 3 (09:38)
+Multiple fraud might also be recorded, right For a merchant, so can you check if this ID? Is a transaction ID, or is it different column? A
+
+Speaker 2 (10:00)
+What is transaction ID look So this is same, both are same, so this is no transaction ID. So the C it looks, this is
+
+Speaker 3 (10:19)
+This is just, you can forget it. That is just the row number. Merchant ride is there.
+
+Speaker 3 (10:29)
+Where is the transaction ID?
+
+Speaker 3 (10:43)
+Recharge, capture failed. Please, okay, I am just looking at those. 2 rows that are same right.
+
+Speaker 3 (10:52)
+Same transaction ID that you mentioned. Look at them. What is different?
+
+Speaker 4 (10:57)
+Capture an authentication. First, it got captured and then not attention.
+
+Speaker 3 (11:10)
+Or clevel, is this data head? Is it really one transaction, or is it? It is capturing it at an action level.
+
+Speaker 2 (11:21)
+This is only the transaction it this ID this column.
+
+Speaker 3 (11:28)
+Then, why are there 2
+
+Speaker 2 (11:29)
+Yes, because what did the status? I think authentication capture
+
+Speaker 1 (11:34)
+See why I think what is happening is. The transaction is first capturing the authenticating, then there is a failed or authenticated. Just see if it is like that.
+
+Speaker 2 (11:46)
+Yeah, here this both are same. But here like, you know, there is a different status action. First, is that authentication
+
+Speaker 3 (11:53)
+Do one thing even do one thing, do one thing choose any one ID and search it in the data. Okay, just choose one transaction ID anyone transaction ID.
+
+Speaker 4 (12:03)
+But you have to search in. This is limited data, right?
+
+Speaker 1 (12:08)
+Yeah, because you have taken top 10000 all of that may not come.
+
+Speaker 2 (12:11)
+Yeah, I just searched only for these 2, which are visible.
+
+Speaker 3 (12:15)
+Okay, no, no, no, not in this filter. Just choose any one ID copy paste any ID, insert it in the data database.
+
+Speaker 4 (13:04)
+Fighting.
+
+Speaker 2 (13:14)
+Take some time. Maybe
+
+Speaker 3 (13:27)
+William include set up right
+
+Speaker 2 (13:31)
+Clot, it gave hand like So I'm trying to use that token into the cli, right? But it is not that intelligent, like clot. So I did some jugaad, set up an agent, and try to pull it into cli.
+
+Speaker 2 (14:02)
+It's not that I don't. I can't depend on that actually, we'll have to do some more.
+
+Speaker 2 (14:26)
+Data programme is scheduled.
+
+Speaker 2 (14:53)
+Pragathil, text you the data, some data, profiling, skill code Okay.
+
+Speaker 2 (15:36)
+It is a huge data
+
+Speaker 4 (15:43)
+Mode sur.
+
+Speaker 2 (15:44)
+It will take a lot of time.
+
+Speaker 4 (15:46)
+Maybe meanwhile, you can check-in Excel only
+
+Speaker 1 (16:00)
+See one thing that you can do is when we are exploring this, you can take some merchant ids and take all transactions of those merchant idids for maybe 1 or 2 months. That's understood. Maybe take 10 or 15 merchandise.
+
+Speaker 1 (16:16)
+Okay, understood that way, you will be able to see everything, otherwise you will not be able to see everything in the Excel.
+
+Speaker 2 (16:22)
+That is right. Yeah So this is like a transaction data only, but any change in the actions, no, everything will get recorded. So with status change, also, it is recording even that details also capture high fee, and
+
+Speaker 3 (16:48)
+So capture is what like success then? Yes, so either it will, it should be either capture or failed, right?
+
+Speaker 1 (16:56)
+No, there is oath, also the oath also
+
+Speaker 3 (16:58)
+Cloth will always be there. Earth should always be there because that is the first step that needs to happen for all transactions. It can fail at that step, or it might fail because of any other step after half.
+
+Speaker 1 (17:11)
+Could capture, or is it capture then oath and fail? Is there a pass somewhere.
+
+Speaker 3 (17:18)
+And there are only these 3 apart from that refund. Is there what else anyway, just apply a filter on top Milan of this column and see unique values.
+
+Speaker 2 (17:32)
+Okay, you wonder this, okay. Hot cancel capture, failed refund and sale.
+
+Speaker 3 (17:41)
+Sale, okay, what is sale?
+
+Speaker 2 (17:43)
+Sale is mostly hello. And this, it's mostly what meal Airtel. I think, is it reached no.
+
+Speaker 2 (17:59)
+No. Everything is there Bharavi Bharatiya? Powai Bitla kar.
+
+Speaker 2 (18:07)
+Zune.
+
+Speaker 3 (18:07)
+Everything is there. Everything is there.
+
+Speaker 2 (18:16)
+Seal, in this
+
+Speaker 3 (18:35)
+That code is still running. Can
+
+Speaker 2 (18:46)
+I think it got
+
+Speaker 3 (18:50)
+No, no, that didn't get fail.
+
+Speaker 2 (18:54)
+Student.
+
+Speaker 3 (18:56)
+Still running. Okay.
+
+Speaker 2 (19:03)
+Okay, I'll do one thing. I'll just take some merchant ID, take some 10 transact, click some few transactions based on that, and I'll create some separate table. We'll start exploring in a small space first.
+
+Speaker 3 (19:25)
+Yeah, but can you go to that risk file where the tag was there?
+
+Speaker 4 (19:36)
+Settlement, one right, Put it at hold. So that was this one, no opportunity data.
+
+Speaker 2 (19:48)
+Cold reason also, in this At least you spotted this also right? He showed this also right risk cold reason also Hmm, stress settlement status is
+
+Speaker 4 (20:04)
+So they first define risk hold from in merchant data, and then the reasons from here probably
+
+Speaker 3 (20:28)
+So just go to the risk status filter for wherever it is available.
+
+Speaker 2 (20:33)
+Okay, only blank and hold stat.
+
+Speaker 3 (20:35)
+Not reason not reason the tag. Where is the tag?
+
+Speaker 4 (20:43)
+Egg settlement.
+
+Speaker 3 (20:44)
+Is this one year? What unique values it is having active Risk, hold that particularly hold and blank. So what did he say Pragati?
+
+Speaker 4 (20:57)
+If it's risk hold, that means according to them, it's a risky fraud that's outdated fine as of now.
+
+Speaker 3 (21:07)
+Okay, and this, it seems they are not scoring everybody. Because there are so many blanks.
+
+Speaker 1 (21:16)
+So what does the blank mean like? We have active, which is not fraud. What are the blanks mean?
+
+Speaker 3 (21:28)
+This we need to ask See, it could be that they are not even assessing them. Which basically should mean active
+
+Speaker 4 (21:43)
+And this one I think
+
+Speaker 3 (21:54)
+Iske Pragati, just note down this also. And achha bhi, Toh quote, chill liming, it takes so long Otherwise we could look at What percentage? Is basically tagged as fraud.
+
+Speaker 3 (22:22)
+And on a month basis on a monthly basis, also, they were saying they get 200. That also, we need to check
+
+Speaker 2 (22:44)
+So it is feeling I think this
+
+Speaker 3 (22:51)
+Why are you not able to run it on sequel server directly?
+
+Speaker 2 (22:55)
+That is even slow. Actually, so This is what nikkel told.
+
+Speaker 3 (23:02)
+He told that they also use it like this.
+
+Speaker 2 (23:04)
+He doesn't, he totally, I don't use. We don't use tea like those.
+
+Speaker 3 (23:10)
+It's equals to D or something.
+
+Speaker 2 (23:12)
+This db, I think.
+
+Speaker 3 (23:18)
+TV.
+
+Speaker 2 (23:19)
+Trying to connect, but it is like I'll just try to connect with them.
+
+Speaker 3 (23:23)
+What do they do? They are saying they use it like this.
+
+Speaker 2 (23:25)
+It's only I mean in your good notebook.
+
+Speaker 3 (23:31)
+And it takes this much time for them, also
+
+Speaker 2 (23:57)
+I think I'll have to give some time. Constreams, like before. So this is
+
+Speaker 4 (24:09)
+And this, I am
+
+Speaker 2 (24:11)
+So we'll have to give some time related constraint. Time related filter app to Put some time time related filter before
+
+Speaker 3 (24:21)
+But you're searching ID right? Transaction ID will be there only
+
+Speaker 2 (24:25)
+That is searching wonder, will it search the whole right?
+
+Speaker 3 (24:31)
+So you are saying it might be faster than 2, but that is not a solution. You can't do that all the time, right?
+
+Speaker 2 (24:37)
+So lately, so they have this problem generally, even in the last time, like They don't want, you know, let us scan the whole table. We had this issue, right even in the last project
+
+Speaker 1 (24:56)
+So so for that Milan, if you could take a random sample of merchandise
+
+Speaker 2 (25:04)
+Hmm, okay?
+
+Speaker 1 (25:05)
+And do everything for those random sample of merchandise that has can be the only solution.
+
+Speaker 4 (25:13)
+We can do that.
+
+Speaker 2 (25:14)
+Random sample? Max, we can take is 3 to 4 merchants. It'll be having a lot
+
+Speaker 1 (25:21)
+As the 3 to 4, yeah, see 3 to 4 May be little lesser. Because For example, if you are trying to find fraud 304, you may not find any fraud.
+
+Speaker 2 (25:31)
+That is right. Yeah
+
+Speaker 1 (25:33)
+You have to take at least. How many merchants do
+
+Speaker 2 (25:38)
+A lot, a lot actually looked
+
+Speaker 1 (25:42)
+Maybe at least 5 6000 merchants randomly. Because otherwise this fraud questions, you can't investigate them.
+
+Speaker 2 (25:49)
+That is right. But they always, you know, like restrict us to not to do a table full scan or something, because they are less in infrastructure.
+
+Speaker 1 (25:58)
+Ha will not do a see that's why we will first take a random sample of some merchants, and maybe he has done. If Panna, let's talk to them, maybe this whole analysis we can do with a 10% or 5% random sample of all merchants, if that this problem is there.
+
+Speaker 3 (26:19)
+Bhaan. Right?
+
+Speaker 2 (26:22)
+But. Hindu, last time, like, for even one merchant, if we just do a whole tables can only it was not supporting.
+
+Speaker 3 (26:32)
+See, whenever we talk with this guy. In aniraj, we should like Say exactly that we are trying to do the select star. It took them, it took us this much time.
+
+Speaker 3 (26:42)
+Is this is this expected, or is this some kind of a you know, there's some kind of a work around.
+
+Speaker 2 (26:49)
+Of course, they will ask is that select are necessary. Can't you Put a time and
+
+Speaker 3 (26:54)
+That's okay, that's okay. If that is what they are asking we know that there is no other way, then in that case, we have to say that we have to work on a sample, right if that is what they say. Right?
+
+Speaker 3 (27:07)
+And is this the same T?
+
+Speaker 2 (27:09)
+Milan, yes, yes.
+
+Speaker 3 (27:11)
+You remember right? This will play exact same table that we were using then.
+
+Speaker 2 (27:15)
+Or yeah, like, for example, what is this first one? You remember the data dumps? And all like I think it is almost.
+
+Speaker 2 (27:27)
+It is in the same you know, like place only this data dumps, consolidated db, this's all you remember in the previous project, it's only the same schema, same infrastructure, so Okay. So the server they give to us, you know, or the infrastructure that we have given to us. It is slow, though.
+
+Speaker 2 (27:53)
+So it is the same thing, same problem, what we might experience in the last project.
+
+Speaker 3 (28:02)
+So the last one we had to apply filters, right?
+
+Speaker 2 (28:05)
+That is, it just that was this data dumps? This it was this state.
+
+Speaker 3 (28:14)
+You can okay so we will need to check with Niraj how they work, because if they are working right, they'll be facing this problem every day.
+
+Speaker 2 (28:24)
+Yeah
+
+Speaker 3 (28:27)
+See what they told us last time was they never look at the whole of the data. They always look at 1 merchant data time, that is what they were saying.
+
+Speaker 2 (28:35)
+Right? Because and also even one merchant, they would not look at the whole data. They will only look at for some 2 to 3 months of the transaction for that month.
+
+Speaker 2 (28:45)
+Merchant, and that is also little slow. So if you want to scan for one merchant, to scan the whole, you know, data for just for one merchants also like, you know, they would tell lazy, is it actually necessary?
+
+Speaker 3 (29:07)
+See, we will need to some, take some help from these guys. We need to tell them, this is what we are trying to do. Like, how would you do it, given this infrastructure?
+
+Speaker 3 (29:16)
+Or how are you anywhere doing it every day?
+
+Speaker 2 (29:20)
+And also, like, we have to ask, like, how much data is dealing or like, what are the filters that you can said, you know, like, are you guys going to do a table scan or Therefore, one merchant target is going to take the whole data and check or argue is to Put any other filters.
+
+Speaker 3 (29:34)
+Yeah, yeah that's what he will say that if he was working on this problem, that is what he would do right. So we will have to take some suggestion from them because they are facing it every day, right? So they might have figured out some work around.
+
+Speaker 2 (29:50)
+Yeah, and also, here's also told, you know, like see the thing is the usual routine, how they work is. He told that whatever the skill code they run, it won't happen, you know, even like like there is just have to keep it, they just set it run, and let's leave it and they'll see it later that is how they work. That is what niklled.
+
+Speaker 1 (30:12)
+So I think what we have to do is you have to, as done I think we'll have to go to this route where we can, we have to take some Percentage of random merchants that code may take 1 or 2 days to run to get all the information for these random merchants create them as Datasets and restrict all our work on those Datasets. Otherwise I think there is no other way then.
+
+Speaker 3 (30:37)
+Correct? Correct, and see that is why we will need to check from them. Also, if this is what is possible, I don't want them to say later that, yeah, I mean, this works in this kind of a case.
+
+Speaker 3 (30:53)
+Generally, this is what we do so. We should tell them, I think that this is what we feel given, whatever challenges we are facing, if you know another way, you can let us know otherwise. This is the only thing Then, the problem might happen in the earliest, we'll have to see that that sampling of merchants becomes very important, then is it representative?
+
+Speaker 3 (31:19)
+Is it not
+
+Speaker 1 (31:20)
+See that is the thing either, and that is where the challenge you are right. Yes, done. That's where the challenge is.
+
+Speaker 1 (31:26)
+So then do we take Just simple randomly, or do we take all frauds? And then some non fraud? The problem is, then you have to do it every month because the frauds are different every month.
+
+Speaker 3 (31:40)
+Not even that in the like merchant category, right? Then, it should be a stratified sample on that.
+
+Speaker 1 (31:51)
+Or you see, or the thing is, you take a large enough random sample and assume that it is same as the base.
+
+Speaker 3 (31:58)
+Ha, we are humble, but then if we make it large enough, we'll have to see how long does it take to Execute That That Is the Only Thing
+
+Speaker 2 (32:10)
+The yeah, to get insights, it will be actually slow.
+
+Speaker 1 (32:15)
+No see, Milan, one is insights, but Even before insight, just to create the largen of sample like, for example, if I say that I will take 100000. Random merchants, if creating that one00000, only the job fails because of there Infra, then you can't take a 100000. Random.
+
+Speaker 2 (32:36)
+Temple also feels even for 10 merchants. Also, when the
+
+Speaker 1 (32:41)
+So what to do, so we have to find a solution for that. First
+
+Speaker 2 (32:47)
+Even for one it fails, I am pretty sure I have seen it.
+
+Speaker 3 (32:58)
+These guys must be doing something right. They can't, oh, they must.
+
+Speaker 2 (33:03)
+Flood out something they have other way for any priority, kind of work they use atinna atinnais something like data pressing unit. It will it will work sooner, but they won't. They will just give this platform red shift for us and That tell us to take insights.
+
+Speaker 3 (33:20)
+That's where, like, I want to tell this guy. The problem and ask from him, what is the way that he would have approached it, given this infrastructure, right?
+
+Speaker 2 (33:30)
+So for one big scan, if it is taking 2 days and all so it is just 3 months project. I can hardly do some like It will take, you know, the half of the yeah.
+
+Speaker 3 (33:44)
+But see, that is the thing these guys, of course, if it was such a big issue for them, right? They would not be even able to function. Their team will collapse, but that is not happening, right?
+
+Speaker 3 (33:55)
+They're working somehow, so they must have figured out some way.
+
+Speaker 2 (34:03)
+No, the data, the size of the data they would be dealing would be different, and the purpose would be different, right? The hour purpose is different.
+
+Speaker 3 (34:17)
+So basically what you are saying is that they will always talk about one merchant, or only one time window. Yeah right, like a small time window and maybe
+
+Speaker 4 (34:28)
+Particular colours?
+
+Speaker 3 (34:31)
+Yeah, something like that. Maybe maybe they're doing it, but that's that's fine. Let us, I think, talk to him.
+
+Speaker 3 (34:37)
+Tell him this is the issue. We are even thinking about doing a sample, but then, to make that sample representative How do we either do a stratification because for that also, we will need to access everything, or if we select a large enough sample Is there any way? That we can expedite that process or It will just take whatever time it takes.
+
+Speaker 1 (35:13)
+I think that is the most important problem because till we solve that there is no problem. No point in discussing what output do we want?
+
+Speaker 2 (35:21)
+Right? So first
+
+Speaker 1 (35:23)
+Right? Yes, then Correct, Cor.
+
+Speaker 3 (35:36)
+Villain, just check with akshart also. Right, he's working hands-on right? Okay, and some of these things, so, just ask him like, if I just want to check a transaction ID and to a select as risk like, how do I how do I get that information like, is there anything else that I want to do?
+
+Speaker 3 (36:01)
+This is very strange that it's a one transaction ID. Still taking so long
+
+Speaker 2 (36:10)
+No, actually, when he actually said and I was setting this notebook, I had given some 100 as limit. And he was like, no, they did as too much. You just give limit as one.
+
+Speaker 2 (36:21)
+That is what it told so.
+
+Speaker 3 (36:25)
+Ach.
+
+Speaker 1 (36:25)
+No, we have to then also talk to Kashish about it Azam, because at this rate to see that you can do some bit of One merchant search with this, but analysis the same problem.
+
+Speaker 3 (36:38)
+This was the same problem we were working with last time. Also indulf, the only thing was there, we were doing a lot of the things for a filtered set of data so some work around could be.
+
+Speaker 2 (36:50)
+Even that was also difficult, actually
+
+Speaker 3 (36:52)
+That was also difficult, but at least it was restricted to one merchant at a time.
+
+Speaker 1 (36:57)
+But here, though, there is nothing like one merchant at a time, everything is have to do together. Otherwise, how do we build anything?
+
+Speaker 3 (37:03)
+Correct? You know, we Mother, they have created models, right? So I'm pretty sure
+
+Speaker 1 (37:10)
+There must be somewhere. There must be some
+
+Speaker 3 (37:11)
+Okay, that's that's what I'm saying that we'll need to speak with these guys to figure out what have they done whenever they create models.
+
+Speaker 1 (37:21)
+And remember, Kashish also said that they have done this vintage analysis, kind of thing that they have done it on the full day
+
+Speaker 2 (37:27)
+Data, but they would have now took 3 months to do that. Actually, they would have to and on the distance, but the work on this kind of infrastructure
+
+Speaker 3 (37:35)
+They would not have taken one year to do that, right? Maybe they took more than 3 months. Also, that is fine.
+
+Speaker 3 (37:43)
+But at this time
+
+Speaker 1 (37:45)
+Lumen, it's not about 3 months or so. It's not that even if the day even if something takes to run, it can run 23 days. It can't be that one query takes one month to run.
+
+Speaker 1 (37:55)
+They won't know who will work like that, right? So there must be something right?
+
+Speaker 4 (38:00)
+I think he did mention like Mahi did so. We can connect with her also and check how she did exactly vintage guys.
+
+Speaker 3 (38:07)
+I think this is this is more of a general process. Anybody who works on modelling right? Here, they will be able to tell us what do they do.
+
+Speaker 3 (38:17)
+Yeah.
+
+Speaker 4 (38:20)
+Lekin, connect vikashat, Mahi, and then maybe Nikhil. If If we don't find Answer
+
+Speaker 1 (38:28)
+Hmm, and And if you have to really, as an, we can ask our Abhishek also
+
+Speaker 3 (38:38)
+Ha visheshekya, bhi poochh, sakta hai, we can do that.
+
+Speaker 1 (38:42)
+Whatever social, let's find this out. This is on priority because other this otherwise nothing can progress beyond this.
+
+Speaker 3 (38:51)
+Best is to talk to people who have created models.
+
+Speaker 1 (38:55)
+Correct?
+
+Speaker 4 (38:59)
+I think we can have call with Akshat and mine and then see what they say.
+
+Speaker 3 (39:06)
+And tell them, and we'll tell them the problem
