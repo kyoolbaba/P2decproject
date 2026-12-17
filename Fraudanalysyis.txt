@@ -1,0 +1,353 @@
+Yazdhan Actify Data Labs and Me (00:00)
+Please cohster team has generated right there would be some people public sub merchant who, although they have been tagged as fraud right in the next whatever 3 months so once they are tagged as fraud after being tagged as fraud, are they still being current hard one is the electric good or are you still getting successful transactions? Okay. Delisted, delisted or remote tomorrow.
+
+Yazdhan Actify Data Labs and Me (00:27)
+From them in the past, like in the future, sorry. In the
+
+Me and Yazdhan Actify Data Labs (00:30)
+future, okay, okay, okay, okay, okay, and after that. Right.
+
+Yazdhan Actify Data Labs (00:35)
+Yeah, so that is one simple thing that we can add to this just to see that is it that once they say somebody a thought it is like permanently ease of fraud, and they sometimes after some time that they will come back, also.
+
+Yazdhan Actify Data Labs (00:47)
+So two things what you can do is I'm thinking that after being declared a fraud, right?
+
+Yazdhan Actify Data Labs (00:56)
+Right after being declared a fraud, if we look at like 0 to 3 months or 3 to 6 months or 6 to 9 months or 9 to 12 or greater than 12 months right, and I think for some cases it might not be possible, because if you are taking a very recent call, it might not be possible right.
+
+Me (01:11)
+Right?
+
+Me (01:12)
+Right.
+
+Yazdhan Actify Data Labs (01:13)
+But maybe even if you want to take 0 to 3326 in, like at least 3 to 6 months, right?
+
+Me (01:20)
+Hmm.
+
+Yazdhan Actify Data Labs and Me (01:20)
+These 2 buckets, or in some cases, 6 to 9 months, then can we figure out that after being declared fraud in the next 0 to 3 months, how many successful transactions they are having or basically. Hmm. Hmm.
+
+Yazdhan Actify Data Labs (01:32)
+How many transactions they are having?
+
+Yazdhan Actify Data Labs and Me (01:34)
+Forget successful or filled. Oh, Gaya.
+
+Yazdhan Actify Data Labs (01:37)
+Right, how many transactions if you want?
+
+Yazdhan Actify Data Labs and Me (01:38)
+You can also calculate successful in field, the bicircation also, yes, so idea is basically trying to find out that are people coming back again as normal or once they are deared, they are done finally removed. Okay, wonderstood understood.
+
+Me (01:53)
+Understood.
+
+Me (01:53)
+You could do better if they deal stated them, but sure.
+
+Yazdhan Actify Data Labs (01:58)
+But because it can happen that maybe after some time they are saying, oh, now we have addressed whatever issue was there and now we can start again.
+
+Me (02:07)
+And also, we wanted to know what is the delay of identification?
+
+Me (02:11)
+No, like, anyway, that risk call is not.
+
+Me (02:13)
+It happened.
+
+Me (02:13)
+We have to ask, because.
+
+Yazdhan Actify Data Labs (02:15)
+Yes.
+
+Me and Yazdhan Actify Data Labs (02:16)
+That is the main, you know, only if the gap is more now, then our model might not give a proper. Yeah,
+
+Yazdhan Actify Data Labs (02:20)
+see that.
+
+Yazdhan Actify Data Labs (02:21)
+And also one very important thing is transaction level fraud identification.
+
+Me (02:26)
+That is also there.
+
+Me and Yazdhan Actify Data Labs (02:27)
+If we produce happening at the transaction level, then what will merchant do? That is very important.
+
+Yazdhan Actify Data Labs (02:31)
+Correct, and see ultimately, how are you training that?
+
+Yazdhan Actify Data Labs and Me (02:34)
+What's your discount based on transaction only right? Hmm,
+
+Me (02:35)
+that is right.
+
+Yazdhan Actify Data Labs and Me (02:38)
+Nobody is fraud by looking at his face right merchant is not fraud. Why? Yeah?
+
+Me (02:42)
+Merchant is obviously they want to register.
+
+Me and Yazdhan Actify Data Labs (02:44)
+You know, like see, there can be 2 types of produ. Haha, so if
+
+Yazdhan Actify Data Labs and Me (02:46)
+you are seeing merchant, that fraud really, we should see some kind of a pattern in there, transactions being fraud also, right? Hmm.
+
+Me (02:53)
+Obviously.
+
+Yazdhan Actify Data Labs (02:55)
+So if we know transaction level fraud, it will, it will be helpful there.
+
+Me and Yazdhan Actify Data Labs (02:58)
+To fraud, I want to get a proper meaning fraud Y fraud, you know, is there any someone getting lot of money or are you losing money someone losing? So feed there has lots of
+
+Yazdhan Actify Data Labs and Me (03:05)
+different reasons that is what we need to understand that what are all of those different reasons, right? Ah, we wanted?
+
+Me (03:12)
+Right, right.
+
+Me (03:13)
+Right.
+
+Yazdhan Actify Data Labs (03:13)
+I don't think they will have listed down reason for everyone in being fraud.
+
+Yazdhan Actify Data Labs (03:19)
+We can check, but come cases, they might Put some reason, but I don't know, they have told some column is there right to the reason.
+
+Me (03:29)
+Reason is there, but no, it is just risk hold.
+
+Me (03:32)
+That is only which China I don't think so.
+
+Me (03:35)
+Particular reason even there.
+
+Me (03:36)
+Also I don't know, any risk team will connect with them.
+
+Me (03:38)
+Tomorrow we will get to know what is happening actually.
+
+Yazdhan Actify Data Labs and Me (03:43)
+So lots of important questions to ask the risk team, but till then you do this thing, and then I'm thinking of 1 or 2 more things that I will tell you. You want it
+
+Me (03:50)
+ACC DC UPI separate or what you want it?
+
+Yazdhan Actify Data Labs (03:55)
+That also, you can do yeah, that.
+
+Me and Yazdhan Actify Data Labs (03:57)
+Aapko, credit cards separate, and you pay separate or you want card DC separate DC separate, do pay separate. Also, you can do.
+
+Me (04:05)
+What do you want it?
+
+Yazdhan Actify Data Labs (04:06)
+And you can do all three separated sine.
+
+Me (04:07)
+Organ metal, okay.
+
+Yazdhan Actify Data Labs (04:10)
+You can just do all 3 severed.
+
+Yazdhan Actify Data Labs and Me (04:12)
+The only problem is that the fraud count will become very smaller. Every
+
+Me and Yazdhan Actify Data Labs (04:14)
+smaller we can't actually then, but we might yet, you know what if you know, only upa is having more proudly? That is the only problem solving.
+
+Me and Yazdhan Actify Data Labs (04:22)
+I don't know. Kare,
+
+Yazdhan Actify Data Labs (04:23)
+correct, correct, so we can look at that.
+
+Me (04:25)
+Hmm.
+
+Yazdhan Actify Data Labs and Me (04:28)
+But see, my problem is, how will you identify CTD C and up because you don't know transaction level fraud now. Okay.
+
+Me (04:35)
+Production level Braud, that is right.
+
+Me (04:37)
+That is right.
+
+Me (04:38)
+That is right.
+
+Me (04:39)
+You're right, you are right?
+
+Yazdhan Actify Data Labs and Me (04:41)
+You can see, I mean, how will you separate species? Ah, yeah, that is right.
+
+Yazdhan Actify Data Labs (04:45)
+Because every monts will have CC also DC also.
+
+Me (04:47)
+Yeah, you made a point that is great.
+
+Yazdhan Actify Data Labs and Me (04:52)
+Right, so for doing that, you have to identify transaction levels fraud. Yeah.
+
+Yazdhan Actify Data Labs (04:55)
+Only then you can do CCD C.
+
+Yazdhan Actify Data Labs (04:56)
+U.
+
+Yazdhan Actify Data Labs (04:57)
+Pi.
+
+Me (04:58)
+Right?
+
+Me (04:58)
+Right.
+
+Me (05:02)
+Okay, can't do that then only okay.
+
+Me (05:04)
+Got it.
+
+Yazdhan Actify Data Labs and Me (05:05)
+If you do this, I was thinking of 1 or 2 more things, but then I will have to think a little so that I will let you know. And again, there is no need
+
+Me (05:09)
+to do separate.
+
+Me (05:11)
+No.
+
+Me and Yazdhan Actify Data Labs (05:11)
+Then anyway, I. No,
+
+Yazdhan Actify Data Labs and Me (05:13)
+no, no see merchant will have all 3, so how will you separate merchants services in B? No, that is
+
+Me and Yazdhan Actify Data Labs (05:19)
+really can't. C?
+
+Me (05:20)
+We can't do it right?
+
+Yazdhan Actify Data Labs (05:22)
+Yeah, you can't.
+
+Me (05:24)
+Because it is not a transaction level anyway.
+
+Yazdhan Actify Data Labs and Me (05:27)
+Correct, because that is why the transaction level fraud identification or tag is very important. So we have lot of.
+
+Me (05:34)
+Right, we see the thing is, we need to get a lot of clarity.
+
+Me (05:37)
+One is if it is a if it is a fraud.
+
+Me (05:41)
+So what kind of a fraud?
+
+Me and Yazdhan Actify Data Labs (05:42)
+And due to what it became a fraudic because of the transactions that happened or it is because of some merchant reasons, there can be anything, and we have to pick it, and you know, we also I don't know, we have to create 2 models or not, don't know because the behaviour for one thought. Correct, correct current, exactly.
+
+Me (06:00)
+Might be different for the other thought.
+
+Me (06:01)
+It might be can be different, right?
+
+Me and Yazdhan Actify Data Labs (06:04)
+For that, and also, if there is, I okay, even if there are 2 models. Yes.
+
+Yazdhan Actify Data Labs (06:08)
+She likes recent 12 month and unboarded.
+
+Yazdhan Actify Data Labs and Me (06:11)
+Before that, those 2 are having different fraudility, so it is possible that maybe same model works maybe different model works so nose. Right.
+
+Me (06:19)
+Right?
+
+Me (06:19)
+And also, what is the, you know?
+
+Me (06:20)
+What is the actual speed?
+
+Me (06:21)
+You know, of the identifying the fraud after it has happened.
+
+Me and Yazdhan Actify Data Labs (06:26)
+That graph that gap. Correct.
+
+Me (06:27)
+How are you then?
+
+Me (06:28)
+Later, you know, are they going to change it back?
+
+Yazdhan Actify Data Labs and Me (06:32)
+So that that analysis you can do right now also right that after being declared fraud, do you see any transaction from them? Rather. Yeah, that is right. That is right? Yeah, right?
+
+Me (06:40)
+Understood, okay, that is great.
+
+Me (06:45)
+And do this part.
+
+Yazdhan Actify Data Labs (06:47)
+Seek, I think you do this, then, if I can think of something else, I will let you know.
+
+Yazdhan Actify Data Labs (06:52)
+Then we will see.
+
+Yazdhan Actify Data Labs and Me (06:53)
+Then tomorrow's discussion, whatever happened with risk, we will at least get some answers to some of these questions. Okay.
+
+Me (07:00)
+Understood, okay, okay.
+
+Yazdhan Actify Data Labs (07:03)
+Okay.
+
+Me (07:06)
+Yeah, nothing.
+
+Me (07:07)
+Yeah, anyway, cloud is set so.
+
+Yazdhan Actify Data Labs (07:10)
+Also, exactly.
+
+Me (07:12)
+This solves most of the problem.
+
+Yazdhan Actify Data Labs (07:14)
+Yes.
+
+Me (07:19)
+Okay, I think I will just do this part and I will send you.
+
+Yazdhan Actify Data Labs and Me (07:24)
+Tea, okay, fine, just thanks. Okay, thank you.
