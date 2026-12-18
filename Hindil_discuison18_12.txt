@@ -1,0 +1,458 @@
+Speaker 1 (00:10)
+Merchant broaderate merchandise operated a bucket
+
+Speaker 2 (00:21)
+So here Yeah Of clear, when you are talking about this. 45, hold on this 45 fraud in the next one month, okay?
+
+Speaker 3 (00:38)
+Or whichever we
+
+Speaker 2 (00:40)
+15 fraud in the next one month. Yeah? So that means they became fraud in Feb.
+
+Speaker 1 (00:47)
+Yeah
+
+Speaker 2 (00:48)
+See when we do this type of analysis, see if they are already fraud, then there is nothing to predict about them, right?
+
+Speaker 1 (00:56)
+Alright, right, okay.
+
+Speaker 2 (00:58)
+So we first
+
+Speaker 3 (00:59)
+Take a million I think you are getting. Yeah, I think in, though. I'll just check with Claude Millen.
+
+Speaker 3 (01:05)
+I think this 45 must be correct. What you are saying would not have happened right? Because otherwise hindall, this number should be bigger, right?
+
+Speaker 3 (01:14)
+The number of frauds that we are seeing, and like if we are taking anybody who was identified as a fraud as of 31st Jan, and continued that this number should have been bigger than
+
+Speaker 1 (01:27)
+Unhein risk, oh sorry, that is right. Okay, I
+
+Speaker 2 (01:32)
+So you want this alcohol from this? Whatever correct? So whatever number was fraud anytime before 31st January They should be taken out from the entire thing.
+
+Speaker 2 (01:47)
+Entire analysis first, then we need to look at merchants who were tagged as fraud in the month of February.
+
+Speaker 1 (01:55)
+Okay, so you want to confirm whether these are the targets or not. The in simple
+
+Speaker 3 (01:59)
+Yeah, I'm pretty.
+
+Speaker 1 (02:00)
+I'll just check.
+
+Speaker 3 (02:01)
+Ensure this should be. Yeah, this should be only in February because otherwise this number would have been big.
+
+Speaker 1 (02:07)
+Bigger, Al confirmal confirm, but I think I think these are targets only in the lie was actually trying to explain this part. Okay, I'll just confirm that part.
+
+Speaker 3 (02:18)
+You check with claudner, it will take
+
+Speaker 1 (02:20)
+Thank you, I was actually talking about, got it, got it. Yeah, I think hindul. It is actually these are targets only, but I will just confirm that logic.
+
+Speaker 1 (02:31)
+Once again, I'll look into that logic.
+
+Speaker 2 (02:34)
+Okay, fine, fine, looks like it should be the case, but you look at the logic. Okay, then okay, then you come to the next analysis. Okay, so here you are saying, one particular day.
+
+Speaker 2 (02:44)
+There are some very high frauds, and the next one month. Did they get corrected? Okay, fine.
+
+Speaker 2 (02:50)
+Okay.
+
+Speaker 1 (02:51)
+And yeah. So based on the cohs like, like, for example, these are the percentages of The frauds, okay, for example, at this cohort time, whatever the fraud merchants we had, we had so before 0 to 3 to 0 months before that, it was like those merchants were getting tagged 80 were 85% of them had a transaction, at least more than one transaction after they got tagged, it got reduced to 43 for 0 to 3 months and then 3 to 6 months, it got 1611 and so on.
+
+Speaker 2 (03:30)
+No, no, no, no, see. This is again, not the case I'm talking about again, go back to that earlier analysis, go back earlier to the earlier extension, now hold on here. So if you sum all of this, if you sum column D what is the sum?
+
+Speaker 2 (03:47)
+Some of entire column, the entire column D
+
+Speaker 1 (03:50)
+Column D in DD.
+
+Speaker 3 (03:53)
+The ent.
+
+Speaker 2 (03:54)
+Come down. TCD 6 to D.
+
+Speaker 3 (04:00)
+20.
+
+Speaker 1 (04:01)
+466.
+
+Speaker 2 (04:03)
+466. Now what this assuming that this 466 became fraud in the month of February, we are then now tracking them in March April, may.
+
+Speaker 3 (04:15)
+June, etc.
+
+Speaker 2 (04:17)
+Out of these 466, how many had any transaction in
+
+Speaker 1 (04:24)
+March, okay, G.
+
+Speaker 2 (04:25)
+Successful transaction, because see what is the idea. The idea is that If I am trying to create a target for my model right now, some people may be wrongly classified as
+
+Speaker 1 (04:39)
+Fraud.
+
+Speaker 2 (04:40)
+So should I take this entire 466 as my Y equal to one or should I exclude some of them?
+
+Speaker 1 (04:51)
+Under one.
+
+Speaker 2 (04:52)
+Way of excluding is if I see that maybe there are 30 of them for whom I see transactions in March and April successful transaction that means they were wrongly Put on hold. Okay. So we need this number first and then one month, 2 month, 3 month, 4 month, 6 month out of this, how many came back?
+
+Speaker 2 (05:14)
+And did a transaction. So that I will exclude them from my modelling.
+
+Speaker 3 (05:21)
+So in other words, Milan, what you are seeing about the structure of that merchant table, right? So these 466, who are highlighted as frauds in what February right? So If you do not see any updated row for these merchants, right?
+
+Speaker 3 (05:37)
+Because they are already tagged. As for all, so do not see any updated row for them. In March, April may, then basically what that means is that their status did not change.
+
+Speaker 3 (05:50)
+They continued to remain as fraud. Right, assuming that what you are saying about the data right is correct, which is that not every merchant, is reported every day only when their status changes, then they are reported.
+
+Speaker 1 (06:06)
+Hmm, okay? Okay, got it. So okay, so here you guys are actually stressing about the targets.
+
+Speaker 1 (06:17)
+Actually, and you guys are asking that whether these are actually analysis about the targets and what happened to them later?
+
+Speaker 3 (06:26)
+Doctor I mean, if you take
+
+Speaker 2 (06:28)
+Yeah, it's going to go.
+
+Speaker 3 (06:32)
+Hanunna, I was just saying that if we just follow along those people who are fraud. Now, we just want to see what became of them, so they continued to manage fraud, or some of them, these people were able to rectify and say that no, it was our mistake. Now it can be actually because of multiple reasons.
+
+Speaker 3 (06:52)
+Okay, got it. It can be number one, because of the fact that maybe these people classified them wrongly. Okay, that could be one reason they corrected it.
+
+Speaker 3 (07:02)
+The other reason could be maybe they highlighted an issue with the merchant, the merchant solved it and hence they removed that That could also be another reason right Indore, yeah Right? So in that case, Hindol, Wala, category, we do not need to remove them as targets, right?
+
+Speaker 2 (07:21)
+Yeah, right. We only need to remove
+
+Speaker 1 (07:25)
+Right, got it, that okay, then so got it. So yeah, so that I got it like what you guys were telling. So here the number is more, and here, it's only 46, because here we are only considering the merchants which are onboarded only like last 12 months.
+
+Speaker 2 (07:43)
+Before onboard, before last 12 months also
+
+Speaker 1 (07:45)
+Here, so here we have the whole I think here we have to
+
+Speaker 2 (07:49)
+No, no, that go back there. Also, it will be there, no everything. So onboarded, before 12 last 12 months should be everything else.
+
+Speaker 1 (07:57)
+To this is actually total merchants onboarded in last 24 months, right?
+
+Speaker 2 (08:03)
+Know how no then it is wrong.
+
+Speaker 3 (08:06)
+Attend before you have before 12, you have taken only from 24 to 12, is it? Yeah?
+
+Speaker 2 (08:14)
+No, no, that you can't enough effect. Everyone who came.
+
+Speaker 1 (08:18)
+Before 12 unboarded, before
+
+Speaker 2 (08:21)
+Last see. What does onboard it before 12 month mean.
+
+Speaker 1 (08:25)
+The merchant
+
+Speaker 2 (08:25)
+Any point in time who has onboarded in 1900 also should be there.
+
+Speaker 1 (08:31)
+Okay, before okay, I'm putting in last 12 months.
+
+Speaker 3 (08:35)
+You had 10 years of data, right? I think you already had it in the T.
+
+Speaker 1 (08:38)
+Yeah, 10 years of data. I have just checked out. I'll just check that part once again.
+
+Speaker 1 (08:42)
+Before last 12 month that is right. Okay, last 12 months. Okay, I'll just
+
+Speaker 3 (08:49)
+Riti, it has to be, I'm just thinking, like, look at the numbers, looking at some of the numbers, no sale or failed. Is very high. So I mean, if it was just I don't know, I mean so logic.
+
+Speaker 3 (09:08)
+Okay. This number should because some of the other numbers. A BTC T bucket, they look comparable to the onboarded.
+
+Speaker 3 (09:21)
+In the recent 12 months, 2000 and 1000 they look comparable, but no sale or failed. Does not seem comparable with one year period right? Because that number seems very big.
+
+Speaker 1 (09:34)
+Got it.
+
+Speaker 3 (09:35)
+That's why I mean
+
+Speaker 1 (09:36)
+Not sure the numberwise, this makes sense like So, you check this, I'll just check the 11th one, yeah.
+
+Speaker 2 (09:45)
+See, remember two things when we say onboarded. In last 12 month, it means that whoever was onboarded in the last 12 month onboarded, before last 12 month means onboarded before last 12 month. It can be at the time of Samrat Ashok also doesn't matter right?
+
+Speaker 1 (10:02)
+Okay, okay, I'll
+
+Speaker 2 (10:03)
+First thing, second thing, this fraud in February Or for that matter, next SnapShot that you have taken, it should be fraud, which has happened in that month. Only that's the second thing. Third thing is, for these many frauds, and that number should exactly match.
+
+Speaker 2 (10:21)
+We need to. We need to see how many became alive after one month, 2 month, 3 month, etc. Is the point which as Dan was mentioning, okay?
+
+Speaker 2 (10:30)
+Like because they may have wrongly been Put on, hold.
+
+Speaker 1 (10:34)
+Got it. Okay, okay? Mass frogs, the mass force included.
+
+Speaker 1 (10:40)
+Okay, okay.
+
+Speaker 3 (10:45)
+But I think see February, the number of frauds right? 466 is the summation of this right? This number should not change.
+
+Speaker 1 (10:53)
+Understood.
+
+Speaker 2 (10:56)
+Yeah, right. Loops like loops like that number is correct, but please
+
+Speaker 1 (11:00)
+Absolute, check it once.
+
+Speaker 3 (11:06)
+So yeah, and then just all you have to do is follow. Along with these 466 in every subsequent month.
+
+Speaker 1 (11:12)
+Correct, ok.
+
+Speaker 2 (11:14)
+And then next SnapShot, whatever the number, like, 466 is there in this next snap SnapShot, follow it through
+
+Speaker 1 (11:21)
+Okay, okay. So clearly 1.1. Okay.
+
+Speaker 1 (11:28)
+I'll just update it, and I'll give you a call as then Look, this, I'll look into this.
+
+Speaker 3 (11:35)
+Hmm, then the And see while you are doing business, so of course you will do this for try and do this. Because anyway, the agent is going to work on it right, so let it work for all the snapshots for which you have done this analysis.
+
+Speaker 1 (11:54)
+Right, anyway. Miss scored 3 response. Okay, okay.
+
+Speaker 1 (12:09)
+But this number should be more right? Like one? Which number any risk
+
+Speaker 3 (12:14)
+No, this is fraud in February.
+
+Speaker 1 (12:16)
+February on destructed, August
+
+Speaker 3 (12:18)
+So this is only one month ka, one month it doesn't matter.
+
+Speaker 1 (12:22)
+That is right.
+
+Speaker 3 (12:23)
+Doesn't matter? Yeah, what do you like?
+
+Speaker 2 (12:26)
+Because absolutely assault was saying that this looks like, correct, correct the entire thing, if you total everything right? 6 to 22 or 21 that should be the frog that happened in the month of February, which should be about the 300 400. How many frauds will happen each month ob?
+
+Speaker 1 (12:42)
+So this is a window analysis, and this is a point analysis like that estimate point. So okay, I'll update this part according to how you guys expect. And I'll give you a collection.
+
+Speaker 3 (12:54)
+Thank you. But just make sure whatever the cloud is doing right? So whatever assumptions is it taking?
+
+Speaker 1 (13:03)
+Right, right? And I just
+
+Speaker 3 (13:06)
+Because like it must have asked you that onboarded, before 12 month like you must have provided right? Some kind
+
+Speaker 1 (13:13)
+Prof. right?
+
+Speaker 3 (13:15)
+Otherwise, it will not stop at 24. Because that is not evident from the name
+
+Speaker 1 (13:21)
+Alright, this logic, I gave it before last 12 months only, and in last 12 months. Okay, I'll just look into it once again. I'll
+
+Speaker 3 (13:30)
+Yeah, I mean even this is looking slightly strange to me when I look at other than the no sale or failed one. So that number seems very big. But if I compare every I'm thinking
+
+Speaker 1 (13:46)
+Or okay, you mean this? No, this is might be like a merchant old merchants. Yeah, I do not remote.
+
+Speaker 1 (13:52)
+The merchants that can happen
+
+Speaker 3 (13:56)
+But you are taking only 24 months. What years are
+
+Speaker 1 (13:59)
+In last 12 months, only that is like, not 24 months. I think this is in 10 years, no
+
+Speaker 3 (14:05)
+Saying 12 to 24, you are taking right?
+
+Speaker 1 (14:07)
+No, no, this is before 12 months only. What Hindu told it is logical like Okay. Shows, this number makes sense.
+
+Speaker 1 (14:16)
+This
+
+Speaker 3 (14:18)
+No, no. So all of these numbers are saying that it is everything like till the beginning of time.
+
+Speaker 1 (14:25)
+Right, right, the so history is only till 2015 from 2015 to till the last the 12th month. So
+
+Speaker 3 (14:33)
+Till the one fact. So till first of February 25, right from 2015, whatever did, till first of februct 2025 right is that what this thing is?
+
+Speaker 1 (14:44)
+Right, but the merchants is too huge. I don't like, I'll just check that number again.
+
+Speaker 3 (14:49)
+No, but see, my confusion is if that number is big. Why is in 1 to 10 number as big or 11 to 15 as big? That also should be bigger only, right?
+
+Speaker 3 (15:00)
+Because history should have more
+
+Speaker 1 (15:01)
+I'll just okay, what is that?
+
+Speaker 3 (15:08)
+Just logic, you
+
+Speaker 1 (15:09)
+Watching on me about this number right? This number like this C6
+
+Speaker 3 (15:13)
+Not this one number. See, I'm just you check whatever logic it has done for creating this onboard it before last 12 month.
+
+Speaker 1 (15:23)
+Soke, hockey.
+
+Speaker 3 (15:26)
+Every number should be big, right as compared to onboarded in last 12 month.
+
+Speaker 1 (15:32)
+That is right, all the number must be there.
+
+Speaker 3 (15:34)
+10 years in 10 years, there will be like, maybe there are more people who would have done at least
+
+Speaker 2 (15:40)
+Thing is, yes, of course, now. One thing is that it may be, I'm just trying to conjustify this one to one0oneone to 50 that he also
+
+Speaker 3 (15:51)
+Satin Satya, but greater than 25 > 25000 Toh bahut Jayada hona chahiye na phir.
+
+Speaker 2 (15:58)
+Either, so this is here onboard. Last 12 month, this 368. There is 1 700 so, but it is more of one has versus.
+
+Speaker 2 (16:09)
+I don't know if it is enough.
+
+Speaker 3 (16:11)
+But 10 years Vs one year, itna Toh that number should be slightly bigger.
+
+Speaker 1 (16:16)
+Right? Yeah, even this number like 6000 and 10000
+
+Speaker 2 (16:18)
+No, no, that is fine. That number should be maybe fine?
+
+Speaker 3 (16:22)
+To 10 and 11 to 50 is like at least there is some kind of an explanation, but the bigger segments, right 5020 5000 > 25000 that it's still higher, but probably it should have been, maybe I don't know slightly higher. That's what at least I am. I would expect.
+
+Speaker 1 (16:42)
+Okay, I'll just take it. Okay, I'll just check this part.
+
+Speaker 2 (16:50)
+Correct?
+
+Speaker 3 (16:51)
+Just double-check this, but it doesn't look like to me. In any case, it is 24 to 12 otherwise you would not have got that big number hmm.
+
+Speaker 2 (17:01)
+Then, the 2 would have been very similar.
+
+Speaker 1 (17:04)
+Alright, right? Exactly right. Right.
+
+Speaker 1 (17:06)
+There is right. Okay, I'll, you know, I'll just recheck the values and I'll be back, yeah.
+
+Speaker 3 (17:17)
+Okay, so this and then we'll have to update the other one. Also, right? Accordingly, just track along this 466 and do it.
+
+Speaker 3 (17:28)
+I would say for all the cohorts for which you are doing this analysis.
+
+Speaker 1 (17:32)
+Okay, okay.
+
+Speaker 3 (17:33)
+Right, whatever one we did yesterday, we did for some 67 Cohens, right? So this one also we will do for same courts.
+
+Speaker 1 (17:43)
+Okay, okay. Okay, okay, okay, got it.
+
+Speaker 2 (17:50)
+So you do this and then you ping us, maybe, if possible, we can get into one quick call today, or something.
+
+Speaker 1 (17:57)
+Yeah And quick, okay?
+
+Speaker 2 (18:05)
+Okay. Fine, click and then Pragati, who had sent that email already, right?
+
+Speaker 3 (18:11)
+Oh, yeah, sent email also and over text team also, yeah.
