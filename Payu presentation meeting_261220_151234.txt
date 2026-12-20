@@ -1,0 +1,1238 @@
+Speaker 1 (00:02)
+Okay, fine, and how many merchants and this is a January SnapShot, right or no, this is 31st January SnapShot. Okay, how many merchants you are getting? First of all, what is the total sum of C?
+
+Speaker 1 (00:17)
+Just do just do one thing whenever you are putting this nut a sum.
+
+Speaker 2 (00:22)
+Okay. Yeah, at the room everyone understood. I'll Put it there.
+
+Speaker 1 (00:26)
+So this sum is 430. So that is the number of unique budgets are we getting in the data?
+
+Speaker 2 (00:33)
+Unique merchants? Yeah, in the data. We're having it transaction.
+
+Speaker 1 (00:38)
+Who are having a transit at least one trouble transaction? Okay, fine, fine? And these are the Frauds, in the next one month, right?
+
+Speaker 1 (00:52)
+How many is that?
+
+Speaker 2 (00:54)
+So that is 249.
+
+Speaker 1 (00:57)
+248, and then let's look at the fraud rates.
+
+Speaker 2 (01:04)
+And there is one explanation, why I have this part is grey is because like we can't, because we can directly trust the block numbers, not the grey, because like whichever the count is lesser than 30 I would have marked it as a grey.
+
+Speaker 1 (01:19)
+So, that is fine. That is okay, that is ok. That is ok.
+
+Speaker 1 (01:25)
+And Okay, fine, fine, and then if I see fraud in the next 3 months, that is also
+
+Speaker 2 (01:38)
+961 ok.
+
+Speaker 1 (01:40)
+961 okay, fine, and this is what is column 8.
+
+Speaker 2 (01:47)
+Call am, HS for example, in those 3 months window. Which of the frauds were at least held for one month? 1 minute, so no noise, 1 minute.
+
+Speaker 2 (02:00)
+This is for no, sorry, no mass days, actually sorry. Sorry. This is hello.
+
+Speaker 2 (02:04)
+Mass days, mass days, like, for example, that meaning, for example, 1 day, no there will be some 500 merchants. They would have marked transition into fraud or something.
+
+Speaker 1 (02:15)
+So if they were marked on one of those mass fraudders, then you are taking them out in this case, but there is nothing, it's the same, the Okay, okay, so what I would suggest is column H onwards you hide them, you don't need to tell them that, as of now, because the 2 numbers are same.
+
+Speaker 2 (02:35)
+Understood, understood. And this is a in those first in that one month, like in one month or 3 month, like you are held at least for one month like in fraud. They are in hold for more than 30 days in front.
+
+Speaker 1 (02:55)
+So hold on, so what does this mean is Hold the months so So which are on hold for 3 months, is 24, and these are inholed for at least 30 days, 30
+
+Speaker 2 (03:15)
+23.
+
+Speaker 1 (03:16)
+They were in hold states. So the rest were released in So what happened to the
+
+Speaker 2 (03:27)
+The other ones were released or released and again Put on hold. Those will be these cases they left hold will be
+
+Speaker 1 (03:35)
+So these, 23 cases were continuously held held in a whole state for 30 days in the 30 plus days in the 3 month period right? Okay, okay, then
+
+Speaker 2 (03:48)
+And then this for no mass days, like
+
+Speaker 1 (03:52)
+That is fine, no mass days, no mass days. We will take out here. Okay, fine, okay, then.
+
+Speaker 2 (03:56)
+And then Yale, so you want the break up, you know, like, follow-up of how these numbers are there for each month, right?
+
+Speaker 1 (04:03)
+Is this one month and these 3 month? Yeah?
+
+Speaker 2 (04:06)
+So right now, let's follow these 2 numbers. 1 is 1 month and 3 months, okay?
+
+Speaker 1 (04:11)
+Ha correct, so just so just do a so one month or 3 month Cor.
+
+Speaker 2 (04:15)
+Yeah, so let's go for like. We'll start from 3 months, so if you want to see the number here, the total number is 961. So, if you add this number, and this number it will be 96961.
+
+Speaker 1 (04:28)
+So which number and which number if I add
+
+Speaker 2 (04:30)
+7 or 6 and 255, the upper one is no new merchants. The below one is older merchants, okay, and below I have all combined.
+
+Speaker 1 (04:41)
+So 255 okay. Okay, fine, fine, okay, fine, okay, okay.
+
+Speaker 2 (04:47)
+Okay, got so in the 1st month, the waterpenter. To this 7, not six people are like in the 1st month. The capture window where they got captured.
+
+Speaker 2 (04:56)
+Finenty 3, you know, of this 7, not six people, that is, around 84 people. I had 84% had a sale in the 1st month.
+
+Speaker 1 (05:04)
+And what let's 1 second 1 second million, let's look at that. Ok, okay. So why is this may June July?
+
+Speaker 1 (05:16)
+So this is okay. So what is the difference between this? Why you have multiple rows for this?
+
+Speaker 1 (05:25)
+Just explain to me once.
+
+Speaker 2 (05:26)
+Small, so what will happen to these frauds in the coming months?
+
+Speaker 1 (05:37)
+Okay. So 706, where in February right? So then why is this may?
+
+Speaker 1 (05:46)
+What is then why is the next row?
+
+Speaker 2 (05:48)
+Hey, no, no this, I think this there is a I'll have to change it. I'll just check this, but this is just one month after this February. One month after this Jan, Jan, it will start from February actually.
+
+Speaker 1 (06:01)
+So February, they were all in fraud, right? So 0 is February, so one will be marched.
+
+Speaker 2 (06:08)
+They're run right. Yeah, yeah, that is right. Yeah, no, no, that you are right.
+
+Speaker 2 (06:15)
+You're right. I'll just this, I have to correct it, so, but we'll just take the number like what will happen for 123.
+
+Speaker 1 (06:23)
+Kids, okay, okay, okay, okay, tell
+
+Speaker 2 (06:25)
+So once they got captured, actually like, you know, finally, 593 people are almost like 84%. I still had sale after that, you know, like 4
+
+Speaker 1 (06:35)
+Sell in which part sell
+
+Speaker 2 (06:36)
+Which, on the first month, like when they got captured at the first windows itself, the February
+
+Speaker 1 (06:45)
+See that. Maybe because can it happen that like they were not, they had a they were not had a sale in 1st of February, but they were tagged as fraud in 15th February.
+
+Speaker 2 (06:55)
+Yeah, somewhere later, that is the reason why it is more.
+
+Speaker 1 (06:59)
+Okay, so let's not consider the first row. Okay, let's consider from the second row onwards then.
+
+Speaker 2 (07:04)
+Then, your age decreases, like 20% 17. And all like
+
+Speaker 1 (07:08)
+Well, so so what does this 20% mean this 20% had a fraud in had a transaction in March? Yes. Okay.
+
+Speaker 2 (07:22)
+And 40 people tried but everything every transaction, what 40 merchants tried were failed, failed only failed.
+
+Speaker 1 (07:29)
+So successful transaction was how many 147
+
+Speaker 2 (07:32)
+What is successful merchants who made at least one transaction is 147?
+
+Speaker 1 (07:37)
+But successful, but merchants, who made a successful transaction. What is that
+
+Speaker 2 (07:43)
+For example, okay, these are the number of merchants who made at least one successful transaction after a month, even though they were tagged as onhold.
+
+Speaker 1 (07:53)
+So 147 of them made a successful transaction in March. Yes So what is 40
+
+Speaker 2 (07:59)
+What is they tried, but it got failed. 40% tried, but it got failed.
+
+Speaker 1 (08:04)
+40s, not so 40s, not part of 147.
+
+Speaker 2 (08:07)
+No, no, no, no, if you add everything like 147 40 and 519, it will be almost 27, not 6, it will be equal to 7, not 6, the total merchants
+
+Speaker 1 (08:19)
+Okay, okay.
+
+Speaker 2 (08:20)
+So what is they tried to make a transaction? But everything got failed. Okay, and this finanteen, they don't have any transaction.
+
+Speaker 1 (08:30)
+They don't have any transactions, okay? Okay.
+
+Speaker 2 (08:35)
+So going like going forward. This is just one number going forward. What happened like so till that till the end of the month, how many were on risk hold?
+
+Speaker 2 (08:44)
+So by this end of this month, end out of 7, not 6, there were only 632 of them were on, hold. The risk 74 were released.
+
+Speaker 1 (08:56)
+By that month, it's
+
+Speaker 2 (08:57)
+Yes, yes, by the month-end, yeah.
+
+Speaker 1 (09:03)
+So you are saying 706 If you add their own hold in February.
+
+Speaker 2 (09:09)
+If add this also 7, not 6, will come, because Out of this, 7 or 6 at the month at this month and window 7474 merchants were released, and this 632 were unchanged.
+
+Speaker 1 (09:25)
+This is a 74 were released. But then there were 147 which made a transaction. So if I look at next month So Hmm.
+
+Speaker 1 (09:56)
+So okay? So when you are saying they were released, they were released by the end of that.
+
+Speaker 2 (10:06)
+End of that month, at that month, right? Like that ended at that point.
+
+Speaker 1 (10:11)
+Which been said, 28th, February
+
+Speaker 2 (10:13)
+Yeah, at the end of month, if they checked, they just check the status, and then we took the count. What was the status that's all?
+
+Speaker 1 (10:22)
+Okay, let me just try to get this a little clearer. Okay, understood? So you are saying, let me keep on looking at this.
+
+Speaker 1 (10:32)
+So 706, where tagged as Fraud in February. Tagged as fraud in February after that Tagged, as hold or we will set tact as hold right right in February right? Is 706?
+
+Speaker 2 (11:03)
+700 or 6.
+
+Speaker 1 (11:05)
+Then, released.
+
+Speaker 2 (11:08)
+By the end of that, I
+
+Speaker 1 (11:10)
+Vice 1st of March, tagged as spot in February released by 1st March, how many were released by 1st March 74? 74. Fine?
+
+Speaker 1 (11:26)
+So, uh, tagged as Hold On 1st March. Pause. Will be 706 - 74.
+
+Speaker 1 (11:47)
+Correct? Yeah. Then Had A Successful transaction in March.
+
+Speaker 1 (11:56)
+How many had a successful transaction? In March 147 100 and
+
+Speaker 2 (12:01)
+In one fine. No, no, no, you are taking. You took 74 as the first row, and you were taking 147 as the second you take 93 actually in that.
+
+Speaker 2 (12:12)
+I think you go
+
+Speaker 1 (12:13)
+Successful transaction in March is 93. No 93 year. Okay, then has a transcessful transaction in April.
+
+Speaker 1 (12:27)
+How much is that number?
+
+Speaker 2 (12:28)
+94.
+
+Speaker 1 (12:30)
+94 at a successful transaction in March April. May sorry, sorry
+
+Speaker 2 (12:37)
+96.
+
+Speaker 1 (12:40)
+Scientists. Okay? So Tagged as.
+
+Speaker 1 (12:50)
+Hold Till. Hold a Monday, June. 1st June.
+
+Speaker 1 (13:04)
+So that number should be 632 - 93 - 94 - 96 will be 349. Is it?
+
+Speaker 2 (13:17)
+1 minute, Hindu, 1 minute, much February, okay, oh, exactly is one correction here Ingle, tell me actually, there is a 3 months fraud right? There is a 3 month window actually, so from Feb feb after Feb March and April. So we are going to capture the thoughts that are there in 3 months.
+
+Speaker 2 (13:40)
+So it will be 7, not 6. So what happened? Okay, whatsoever is 7 or 6 in the next window in the next coming months.
+
+Speaker 1 (13:48)
+Oh, okay, okay, okay, so tag does hold. Okay, so that was the if I look at understand does hold. In March or April, correct?
+
+Speaker 1 (14:08)
+That's what you are saying. Okay, hold on. That is 706 released by 1st of May.
+
+Speaker 2 (14:19)
+Correct? Yeah, right.
+
+Speaker 1 (14:21)
+Then, tagged as hold So these are released may June, tagged as old, so Okay. I think I like to
+
+Speaker 2 (14:36)
+I'll just
+
+Speaker 1 (14:37)
+No no problem if it will be some confusion that is fine when you so released by 1st of May, so Okay, then Then, we are saying that let's just do the number of transaction had a successful transaction in June right?
+
+Speaker 2 (14:58)
+In June, right, that is A
+
+Speaker 1 (15:00)
+Kisi, peaceful one transaction in June. How much it is 125. 125, correct?
+
+Speaker 1 (15:10)
+Now the thing is Had a successful transaction in June is 125, right? Now what whichever had a successful transaction in July, so there can be common between this one25 and whatever have you been in July, so we cannot subtract it.
+
+Speaker 2 (15:28)
+Right? That is no, we can't. Actually, there it can overlap, actually, but if you want it in that way.
+
+Speaker 1 (15:35)
+No, no, we don't. We don't. That's okay, that's okay.
+
+Speaker 1 (15:37)
+But at least this is. But if I subtract 706 - 74 - 125, it should be correct.
+
+Speaker 2 (15:46)
+70 which 1, which 174?
+
+Speaker 1 (15:48)
+I will just show my I will show you my screen. Then you tell me the numbers as we go along.
+
+Speaker 2 (15:58)
+Okay, so this is for which month for may
+
+Speaker 1 (16:03)
+See, this is for 31st. Jan. 2026 SnapShot, okay.
+
+Speaker 1 (16:19)
+Okay, so tagged as hold in Feb March or April 700 706. So they were released by 1st of May, so within that 3 month period they only were released, right? And 74.
+
+Speaker 2 (16:43)
+Yeah, and 632 were still on hold.
+
+Speaker 1 (16:47)
+So this minus that yeah, is 632 706 - 74 is 632, so that we do not need to write. Then had a successful transaction in June is 125.
+
+Speaker 2 (16:59)
+1 minute, successful transaction in June Uh, you want it, okay. We are calculating it for may, right? So you want how many people had it?
+
+Speaker 2 (17:08)
+Successful transaction in June? Okay, okay, in June June in 1 25 1 25. Yeah.
+
+Speaker 1 (17:14)
+Now can we then subtract this and say that, therefore, my number of actual flood is 507 or are there overlap between these 2?
+
+Speaker 2 (17:22)
+There is a overlap, actually.
+
+Speaker 1 (17:26)
+Can there be an overlap between these
+
+Speaker 2 (17:28)
+Yeah, there will be there will be Hello, hello. Yes, yeah, Hindu. Yeah, there will be overlap actually.
+
+Speaker 2 (17:47)
+So if you want that number, also, that number is also there.
+
+Speaker 1 (17:54)
+Hello, and so what you are your audible? So what you are saying is
+
+Speaker 2 (18:05)
+You want to see the numbers?
+
+Speaker 1 (18:08)
+So what will be this number, which is out of the 632, whichever had so this one25 out of 632? Can you do it then?
+
+Speaker 2 (18:18)
+No, I can. I can out of 125. You want, how many were still no one?
+
+Speaker 1 (18:24)
+Ha ha released, so still on hold.
+
+Speaker 2 (18:29)
+But making transactions
+
+Speaker 1 (18:32)
+Fine? Cold. On 1st May, so this will be 706 - 74.
+
+Speaker 2 (18:43)
+Okay, okay.
+
+Speaker 1 (18:44)
+Let's look at like this. So when we do it like this, it's better to This like this, this is me. This is a minus B.
+
+Speaker 1 (18:57)
+Okay, so this is 632 now out of 632. How many had A Transaction had a successful still on hold. Out.
+
+Speaker 1 (19:13)
+Of the Merchants. One Still on. Cold as of 1st May
+
+Speaker 2 (19:26)
+Komet, Sela.
+
+Speaker 1 (19:28)
+Once that Out of the verge. Add A
+
+Speaker 2 (19:35)
+Success.
+
+Speaker 1 (19:37)
+Transaction in June, you will just take one month only top it matters CC, okay? So this will be say, like, this will be C. So let's say this is C.
+
+Speaker 1 (19:50)
+And then what? Problems. On fibres, this better no Then, final exchanges.
+
+Speaker 1 (20:09)
+Brought count. For the 5th March April window Will be. Ear minus B minus C.
+
+Speaker 1 (20:28)
+So what is this C?
+
+Speaker 2 (20:30)
+Okay, out of merchants who are still on hold as of first and one who is successful. 1 minute released and said Out of Okay, 125.
+
+Speaker 1 (20:51)
+125 125. So there is no world between the 74 and 125, right?
+
+Speaker 2 (20:56)
+Released in overlap, released no
+
+Speaker 1 (20:59)
+No one very good, so I'll make it formal. This is when you are presenting something, it's better to present like this abcde, so this is a this is there is no calculation here, this is B no calculation, so C is a minus B. Seeing ZA minus right so D is, who has successful transaction D is D so this is C minus D
+
+Speaker 2 (21:28)
+C minus DE is equal to
+
+Speaker 2 (21:42)
+Telling C minus DC.
+
+Speaker 1 (21:47)
+C minus. D is 567.
+
+Speaker 2 (22:04)
+C minus. So suspicious is still on old, okay? C is Salmon, fail payment still.
+
+Speaker 2 (22:31)
+632. D is number?
+
+Speaker 2 (22:57)
+47 methods. Hindul, the released by 1st May and okay out of merchants, someone is still hold. That one25 is, for example.
+
+Speaker 2 (23:14)
+Lekh, Uber on. Cold and merchants were still on her and got successful. Final fraud count in the 487.
+
+Speaker 2 (23:50)
+So we want it in that way, finan, 3 1 47.
+
+Speaker 1 (24:09)
+Or you could say, without successful transaction, you can say, which were released by 1st of June, you can take that also.
+
+Speaker 2 (24:17)
+That is what for the release. By 1st of June, that will only like I will have to take
+
+Speaker 1 (24:28)
+So out of the marchest will have ones who were
+
+Speaker 2 (24:33)
+Released minus the total. Yeah, that EE, I was just worried about the E formula.
+
+Speaker 1 (24:39)
+Who were released? By end of June June, which is 13th, Jun.
+
+Speaker 2 (24:48)
+Oh, then it is it is we are talking about June, it is 9393 I think
+
+Speaker 1 (24:54)
+So this is 93, right between 93. So out of the merchants were still on hold in 1st of May, once we were released in 30th, June, right?
+
+Speaker 2 (25:04)
+5 93 7 0 6 74 6 30 to 93 and Okay, please so see okay. Hindu, you have to minus the D by total D is equal to C is equal to D minus a right
+
+Speaker 1 (25:33)
+No. Because these are 706, which out of 7074, got released within 31st April itself, or 30th, April itself, right? So Whatever was released in June is out of 632.
+
+Speaker 2 (25:57)
+Right? 632, right.
+
+Speaker 1 (25:59)
+So out of 630 to 93 got released.
+
+Speaker 2 (26:02)
+Out of 630 to 93 got released, so 632 minus
+
+Speaker 1 (26:07)
+-193 will be 539.
+
+Speaker 2 (26:16)
+Minus. Here's 539. Okay, Hindu, 93 is the total.
+
+Speaker 2 (26:29)
+You know, like not 93, not released in that month. At that point out of 7 or 6, how many frauds were released?
+
+Speaker 1 (26:40)
+Okay, so 74 were released in
+
+Speaker 2 (26:44)
+So it's actually 93 and 74 will overlap
+
+Speaker 1 (26:48)
+So this number is actually 93 - 74.
+
+Speaker 2 (26:51)
+93 point, which
+
+Speaker 1 (26:53)
+So 19.
+
+Speaker 2 (26:54)
+Is it right?
+
+Speaker 1 (26:56)
+So this is number is 19.
+
+Speaker 2 (26:58)
+So yeah, 613, yes, yeah, this matches now yeah.
+
+Speaker 1 (27:08)
+Okay, and if I have to know how many words released by 38, June 31st July, what will that number be?
+
+Speaker 2 (27:16)
+How many were released? The new new released or the total counter released? You wanted release
+
+Speaker 1 (27:21)
+No, no, the new release. Let us say the new release.
+
+Speaker 2 (27:25)
+Neural release is 19. Because okay.
+
+Speaker 1 (27:31)
+See 30th June now, I am saying 30th, July 31st, July.
+
+Speaker 2 (27:35)
+31st, July 31st, July releases, 94. Just one.
+
+Speaker 1 (27:42)
+So one more got added to this. Yeah Of the older, I think, that way Singh makes this one second. First.
+
+Speaker 1 (28:01)
+July Released by 38 July is 31st right? Yeah.
+
+Speaker 2 (28:15)
+Anyway, end of July.
+
+Speaker 1 (28:17)
+31st, July. Only one merchant, right right? Final fraudcount, so you can call it.
+
+Speaker 1 (28:31)
+E! Also, that is fine, so F will become your final fraudcount, right? Because it is good because The count is becoming so low.
+
+Speaker 1 (28:43)
+It is no point of going further. So this is a good logic, so you are saying this number will be 632 - 90 - 1 will be 612. Went, yeah.
+
+Speaker 2 (28:56)
+The number matches so
+
+Speaker 1 (28:58)
+So now this is equal to C minus E minus F.
+
+Speaker 2 (29:07)
+C minus EC minus.
+
+Speaker 1 (29:15)
+Snow now C minus.
+
+Speaker 2 (29:17)
+B minus E yeah, yeah, now it matches
+
+Speaker 1 (29:21)
+So this is C minus ha D minus E
+
+Speaker 2 (29:27)
+Right, correct?
+
+Speaker 1 (29:30)
+C minus D minus. E! Yeah, so 612.
+
+Speaker 1 (29:36)
+Right? So this is my water form for the 3 month. Now, let us do the same waterfall for the one month, okay?
+
+Speaker 1 (29:49)
+Okay, so what so this will be mine? Will make it slightly smaller, but it can accommodate all of this. Okay?
+
+Speaker 1 (30:01)
+So Will do the same thing here? In Feb. Released by first of Preparch, March released within the one month period We will Put these numbers, a fresh, okay, then one month, then still on hold on 1st of April.
+
+Speaker 1 (30:38)
+Raised out of 1st of April. Atiyata.
+
+Speaker 2 (30:48)
+That poor.
+
+Speaker 1 (30:50)
+3530%, 38 of 8.
+
+Speaker 2 (30:53)
+Free, no much, no release by okay first. Okay.
+
+Speaker 1 (31:00)
+By April, and these are caught on first off. April Mein. On 31st May Final foughtcround for save window.
+
+Speaker 1 (31:17)
+Why do it correctly? Factor code in fame, released by 1st of March, still hold still on hold in 1st of April, is this out of that? What got This thing by end of April.
+
+Speaker 1 (31:36)
+What got end of May? And whatever remains, right?
+
+Speaker 2 (31:39)
+The final, so what are my numbers? The a is 172.
+
+Speaker 1 (31:44)
+172, what happened
+
+Speaker 2 (31:55)
+Put it in next cell.
+
+Speaker 1 (32:15)
+Stranger happened to this real rolling.
+
+Speaker 2 (32:47)
+So 172. Okay, is it okay? C minus t-minus C.
+
+Speaker 2 (32:59)
+I told you that the ninth row C minus D minus E In the calculator sorry. What is this in the ninth this one? Yeah, ninth row C minus D minus E.
+
+Speaker 1 (33:16)
+Ah, C minus. N minus Q right.
+
+Speaker 2 (33:21)
+Same way in the next launch.
+
+Speaker 1 (33:27)
+Quick calculation, this is my column. Tagged as fraud. And this is for Okay, 172, right?
+
+Speaker 1 (33:42)
+Okay.
+
+Speaker 2 (33:45)
+Next is 70 sorry, 70.
+
+Speaker 1 (33:49)
+17 year. Okay.
+
+Speaker 2 (33:52)
+So yeah, am and is B.
+
+Speaker 1 (33:57)
+Minus B155 okay, then and D is
+
+Speaker 2 (34:09)
+140, what is that okay? Total risk in the 1st April 144.
+
+Speaker 1 (34:17)
+140 will be lesser. No 155 - 144 mean 11, maybe
+
+Speaker 2 (34:25)
+3219, yeah, sorry, 17, so it is 28, so 28 - 17 is 1111. Yeah.
+
+Speaker 1 (34:34)
+I'm not sure in singular understanding, and then what is this?
+
+Speaker 2 (34:37)
+This number next is again 0.
+
+Speaker 1 (34:39)
+0, so this number is 155 - 11 - 0, which is 144. Correct? Yeah, so these are my Now Now let's do the same thing for the other one with had did not had any transaction in last 0 transaction.
+
+Speaker 1 (35:05)
+No transaction In last 12 month for both of these
+
+Speaker 2 (35:10)
+Okay, first transaction is not in last, not in last 12 months.
+
+Speaker 1 (35:17)
+And the other one, these 706, the other part of 700, whatever that is, underst.
+
+Speaker 2 (35:24)
+This is for 3 months now. 3 months?
+
+Speaker 1 (35:27)
+First dute, let's do it for 3 month.
+
+Speaker 2 (35:29)
+255. 10 and 78. So it is 177, correct?
+
+Speaker 2 (35:43)
+The next is X3 extra added 80, next is 81, so it is 18 3 3 extra added 3.
+
+Speaker 1 (35:50)
+Pre, extradit, okay.
+
+Speaker 2 (35:52)
+And next is 18 86 5 extra at it.
+
+Speaker 1 (35:55)
+5 extra added, so 169 it matches correct. Perfect. Okay, fine.
+
+Speaker 1 (36:07)
+Okay. So we can also take up percentage of this. So Percentage, so this will be This
+
+Speaker 2 (36:21)
+That is a whole
+
+Speaker 1 (36:23)
+So so this is a 100%. So this is Percentage 632 divided by this would be 89% of it is here, right? And this is this divided by 706.
+
+Speaker 2 (36:40)
+86%.
+
+Speaker 1 (36:42)
+86%.
+
+Speaker 1 (37:06)
+And student here also So here this is 169 right? So 66%, so no transaction, the drop is much. Higher, right?
+
+Speaker 1 (37:27)
+Okay, let's do the numbers here, okay.
+
+Speaker 2 (37:34)
+77. Or 77. And 70
+
+Speaker 1 (37:45)
+7 ok.
+
+Speaker 2 (37:46)
+No, sounds 1770
+
+Speaker 1 (37:49)
+Once again, okay.
+
+Speaker 2 (37:51)
+60 and the next is it's 9 like totally. It is 26, you can Put 999 okay, and the next is 32. So, again, extra 8 air, and then here, extra 6 extra
+
+Speaker 1 (38:09)
+No, it cannot be because
+
+Speaker 2 (38:11)
+The main 1 minute still hold oh. Sorry, sorry, sorry you have to 60. No, no, you change the a minus B number.
+
+Speaker 2 (38:20)
+Actually, that is 60, it is a minus B. It will be 60 77 - 17. The K16.
+
+Speaker 1 (38:31)
+K16. Ah, 60.
+
+Speaker 2 (38:35)
+Okay? So the next is
+
+Speaker 1 (38:38)
+30 to 32.
+
+Speaker 2 (38:39)
+Sen in 26 9 99.
+
+Speaker 1 (38:42)
+9 okay.
+
+Speaker 2 (38:44)
+And the next is, it is 32, so 6 extra 6? 6, that turn it has 45. Yeah, it matches.
+
+Speaker 2 (38:51)
+It is 45.
+
+Speaker 1 (38:56)
+So 58% of frauds remain. Okay, so this is what we are trying to do essentially, so we can say that we will build a model with 632 or 632 - 90 or with 612. So, this is the decision, so between 632 and this thing does between this does not matter.
+
+Speaker 1 (39:17)
+Because there is only one very few added, so we may say that at what level we want to build the model so that is the fraud analysis we are trying to do okay.
+
+Speaker 2 (39:27)
+So
+
+Speaker 1 (39:28)
+Okay, now what we will do is we will just repeat this for another SnapShot. Okay, maybe another one or 2 SnapShot is good enough. We don't have to do it for many SnapShot.
+
+Speaker 1 (39:38)
+I will send this file to you okay. Okay? So that's the idea of the fraud.
+
+Speaker 1 (39:44)
+So pull up effect on this, I Put this full thing together.
+
+Speaker 1 (40:11)
+We will be able to explain this.
+
+Speaker 2 (40:13)
+It's right, yeah, this is yeah.
+
+Speaker 1 (40:14)
+Because I don't want to be there in the colonunderstood, I understood. This is the first one So, this should be your one. And then another thing is, whenever, so the first analysis that you are showing Just show these 2 numbers, so number of fraud.
+
+Speaker 1 (40:44)
+So you said SnapShot, so you just Put that table that you have also SnapShot. So That thing Whatever that transaction want to so Floor transaction, we Put it here. Actually, that should come before.
+
+Speaker 1 (41:09)
+So that that number comes before. So that number should go here. So this is for one SnapShot, so no transaction In last 12M.
+
+Speaker 1 (41:28)
+So there will be some groups. How many groups do you have 5 or 6, right?
+
+Speaker 2 (41:32)
+I was the snapshots.
+
+Speaker 1 (41:35)
+No, no, no, not number of no transaction in last 12, the number of trans
+
+Speaker 2 (41:39)
+Okay, mark, that bucket, bucket, okay on that bucket is Yeah, there's one I'll Put in the chat.
+
+Speaker 1 (41:53)
+AAP Putin, the chat.
+
+Speaker 2 (42:04)
+But Hindu, like, anyway, we are looking at the We want to look at the frauds, but what Like, for example, in some month, if there are too much of frauds, so villa like this SnapShot, it won't hamper this this SnapShot method, we are trying
+
+Speaker 1 (42:25)
+It will hamper, because what you are saying is, after Jan, there aren't any month, which has that high SnapShot, right? That high
+
+Speaker 2 (42:34)
+Must, you know there are there are I? Will, I will show you. Yeah Yeah, show me, because, for example, if you look at the owl transactions, so there are 2 filters, one is like any risk hold in 3 months or one month, and this is no mass, ok, select 3 months, no mass, and the first transaction.
+
+Speaker 2 (43:01)
+You want to select new older all so these are the filters I have, so and these are all the snapshots. I have here almost 38 snapshots, so based on the snapshots for all the transaction, and these are the transactions 1 to 1010 to 50 and so on till 25 25000 more than 2050. From here we see in this like maybe from October to April, or something.
+
+Speaker 2 (43:28)
+You can see almost like these levels are almost higher compared to other
+
+Speaker 1 (43:37)
+These are the what?
+
+Speaker 2 (43:38)
+What are the roads fraud rates?
+
+Speaker 1 (43:40)
+Fraud, reds, okay, okay, okay, okay. So we can show this, you can show this so we can see that will see there are two things. One is Which all snapshots we should select, okay, okay, and then second is, how do we define fraud?
+
+Speaker 1 (44:02)
+Do we need to exclude some, which are self-correcting themselves? Okay, so first of all Should show this so one is so what you are showing it number of frauds in one month or 6 month or 3 month?
+
+Speaker 2 (44:19)
+Itrimons
+
+Speaker 1 (44:21)
+In 3 months, okay? Okay? In the next 3 month and if you Put next one month
+
+Speaker 2 (44:28)
+One month also, it will also increase next one month. You can see again here 52. There is a like huge impact in this team.
+
+Speaker 2 (44:38)
+And especially, I think in March. So Okay, usually these 2 cases.
+
+Speaker 1 (44:51)
+Now the thing is, if you see as per our analysis also some are getting corrected, okay, so if you then look at this correction itself and show this
+
+Speaker 2 (45:02)
+It's okay.
+
+Speaker 1 (45:05)
+So meaning, what you are showing is See, because if you see one month, almost half of that is getting corrected.
+
+Speaker 2 (45:13)
+All right, that is right. That is right?
+
+Speaker 1 (45:16)
+So I'm just thinking I'm kind of thinking about. So if so, let me go back to your this thing, go up. What are your column names?
+
+Speaker 1 (45:26)
+Okay, these are the number of
+
+Speaker 2 (45:28)
+Transactions, bucket, that bucket.
+
+Speaker 1 (45:32)
+Fraud rate. Okay, thank you for watching
+
+Speaker 2 (45:35)
+And these are the fraud rates.
+
+Speaker 1 (45:49)
+So your number of transaction fraud and then fraud Just thinking what to do.
+
+Speaker 2 (46:01)
+Or
+
+Speaker 1 (46:03)
+How busy we have all the data? How best to show? That's what we are just talking about.
+
+Speaker 1 (46:10)
+So So how many snapshots? So we have? 3456 okay.
+
+Speaker 2 (46:24)
+Early snapshots, in like you are seeing the chart like more
+
+Speaker 1 (46:28)
+No, no, no, I'm just seeing your list.
+
+Speaker 2 (46:31)
+Here we have all these snapshots like these are full snapshots.
+
+Speaker 1 (46:33)
+Dhanul, I ICI know I understand that I understand that so So released. By the month? So in that case, I think what you have done is good.
+
+Speaker 1 (47:00)
+So if I Put one is so the same table that you have, if you Put SnapShot here. And here go up, you have number of transactions, right? Your other column
+
+Speaker 2 (47:14)
+Oh, yeah, all the column.
+
+Speaker 1 (47:16)
+So first is your 1 to 10 Then, 11 to whatever 11 to what is the next 111 to 50 like that, you have all of this right? So if you have number of transaction, no number of merchants
+
+Speaker 2 (47:33)
+Okay, I have below.
+
+Speaker 1 (47:35)
+No, no, I'm just saying how best, what all to show. So this is one table, then, number of merchants who had a fraud in the next one month. Which also you have from that, we will calculate the fraud rate.
+
+Speaker 2 (47:51)
+Yeah, we are yeah.
+
+Speaker 1 (47:53)
+Is the second thing third, if we Put number of merchants who were still on hold at the end of So if you are doing a one month thing Which is at the end of 1st month, 2nd month, 3rd month, something like that.
+
+Speaker 2 (48:16)
+We should okay, then this may if it decreases, then okay, or else I'll calculate
+
+Speaker 1 (48:22)
+Because see sometime what may happen is by, because if this mass numbers, they may get
+
+Speaker 2 (48:28)
+No, this is known as loss. This is no mass days here. I have excluded that.
+
+Speaker 1 (48:36)
+Okay, okay. Okay, fine? So if there are okay, so this is no mass, so we also have to show that no mass stays.
+
+Speaker 2 (48:49)
+Okay, okay, here I have that link here, mass old days are these are the mass old days.
+
+Speaker 1 (49:10)
+So first thing what you are talking about is we first look at the mass foldest, if there is 1 day, when we say huge number of products were
+
+Speaker 2 (49:20)
+Transition to old
+
+Speaker 1 (49:21)
+Oh, yeah, then we have done the analysis in 2 parts 1, including the mass folders, one, excluding the mass folders, right? So you have okay for the next, the numbers that you are showing me you have it excluding mass holders and including mass holders, both right right? Then, you have first is you are saying, first, we will One month window, we say, how many are frauds in the next one month?
+
+Speaker 1 (49:55)
+Then we are saying how many remains a fraud. After a 3 month period February
+
+Speaker 2 (50:03)
+Understood, understood for.
+
+Speaker 1 (50:05)
+February itself they are released or they are released in
+
+Speaker 2 (50:09)
+Maybe 11 month, 2 months
+
+Speaker 1 (50:14)
+Ha, how many where were released in that month itself? I mean, net fraud rate one is the first fraud rate in that month, and we will say net fraud rate net. Fraud rate is if they were released anytime within the next 3 month window.
+
+Speaker 1 (50:30)
+First, let's talk about the one month window.
+
+Speaker 2 (50:31)
+Okay, okay.
+
+Speaker 1 (50:33)
+First, we will not show the 3 month window immediately. Let's start with the one month.
+
+Speaker 2 (50:38)
+Okay, okay. Okay.
+
+Speaker 1 (50:43)
+Then, we do the same thing with t Including the mass, including the mass days
+
+Speaker 2 (50:52)
+Right? There are no mass tastes here. Okay, that is right, okay?
+
+Speaker 1 (51:02)
+Or say see for Monday, we can show excluding mass days. Also, that is not a problem. So we will have to have, I'm just thinking Habib.
+
+Speaker 1 (51:20)
+Coach.
+
+Speaker 1 (51:36)
+So was still in fraud, by the end of Feb March April. End of 3 month period So first, we should show the raw numbers and from the raw numbers. We should calculate the percentage in Excel so that they can verify the raw numbers.
+
+Speaker 2 (51:57)
+Okay, okay.
+
+Speaker 1 (51:59)
+So okay, do me one favour. Just give me the number of transactions in the chat number of transactions bucket that you have so I can just copy paste here. I want to try to create A
+
+Speaker 2 (52:15)
+Okay, I think you didn't get it. I think.
+
+Speaker 1 (52:19)
+You did it already, okay, then I just check. Got it, got it, got it. Got it, got it.
+
+Speaker 1 (52:25)
+I've got it. Just sorry, I'll. I'm taking some time giving me a little time.
+
+Speaker 1 (52:34)
+This control X.
+
+Speaker 1 (52:52)
+So these are my so number of first I Put number of merchants, okay? Then, I Put So total? Then, I Put Fraud in the next Act as fraud.
+
+Speaker 2 (53:25)
+But can you present
+
+Speaker 1 (53:27)
+Haha, I'll present.
+
+Speaker 1 (53:47)
+To whichever number of snap That's I have let's say, Put all my snapshots here. How many snapshots do I have?
+
+Speaker 2 (53:53)
+I have 38.
+
+Speaker 1 (53:57)
+38. 48 snapshots. Or we will Put the SnapShot month later just last week.
+
+Speaker 1 (54:14)
+So that I can, actually, we do not need this, we will Put it up to this. So we're 38 snapshots. So then how many are tagged as fraud in the next one month?
+
+Speaker 1 (54:32)
+That we first Put So this gives me the fraud rate. Okay, then Then, we will say
+
+Speaker 1 (54:59)
+So fraud rate. So cross or Or initial fraud rate Brot rate. Okay, so this is this is basically this divided by that, okay.
+
+Speaker 1 (55:22)
+Next, what we will have is number of cases which were released by The next 3 months, so we will take this number so we will not go through all of this we will Put this number directly, like no not this one month we are talking about. So we will Put this number directly.
+
+Speaker 2 (55:40)
+Okay, okay, now, that's right.
+
+Speaker 1 (55:42)
+So number of Merchants, which were still tagged as fraud by the end of
+
+Speaker 2 (55:50)
+Okay? So you wanted, like end of one month thomat, or at least 2 month or much ago. And 3 month, how much were reduced?
+
+Speaker 2 (55:58)
+So
+
+Speaker 1 (55:58)
+We will just grow 3 month 3 month, 3 month directly, or maybe one month and 3 month, not so much.
+
+Speaker 2 (56:04)
+Okay.
+
+Speaker 1 (56:06)
+Okay, okay, initial fraud rate. Then, what we will have is tagged as fraud. I think we will do first directly.
+
+Speaker 1 (56:21)
+3 month itself, we don't have to do so much complication to start with that still, tax tax still tagged as fraud in the next
+
+Speaker 2 (56:34)
+No, I'll keep in all-in-one. Table with the filter on top.
+
+Speaker 1 (56:40)
+No, no, no, do, don't do that, don't do that. It will be difficult for the still tagged as fraud by the end of 3 months. Okay, just let's just see.
+
+Speaker 1 (56:52)
+We will have all the raw numbers with us, but we'll start by showing this, okay. Okay. This will be final fraudwate.
+
+Speaker 1 (57:08)
+So So this is number of merchants, we will Put okay tagged as plot in the 1st one month. Pretend initial fraud rate, which is just this divide divided by that. Then Still tagged as fraud by the end of the 3 month period Okay, so if I am doing in February so 7 marchin April still April.
+
+Speaker 1 (57:39)
+And also, they attacked as brought
+
+Speaker 2 (57:40)
+Not not yet, April, and I think on May no forget. We have to skip that 3 month Ali, if the SnapShot is February from February start from March March, can you kill me? Yeah, you have to leave this March.
+
+Speaker 2 (57:59)
+May you have to leave it and start counting from the next 3 months?
+
+Speaker 1 (58:04)
+No, no, I'm talking about one month window here.
+
+Speaker 2 (58:06)
+Ah, okay, okay, okay, okay.
+
+Speaker 1 (58:08)
+How about one month window?
+
+Speaker 2 (58:10)
+Okay, then okay.
+
+Speaker 1 (58:12)
+I'm talking about one month, got it. Got it. Then first leads to one month, then we will do 3 month.
+
+Speaker 1 (58:17)
+First lets do one month, okay? So Then, still tagged as fraud by the end of 3 months. So if I will leave out February so March April Mein may end also, they're still tracked as
+
+Speaker 2 (58:37)
+Run, okay, okay.
+
+Speaker 1 (58:44)
+And then fraud red in the so this is Broad rent. Final fraudcent, final. Final front.
+
+Speaker 1 (59:07)
+So what we are saying is, so we will take an example of this in the beginning. So this makes it easier, we will take a few. We will Put a small diagram here so we will say that I am taking my
+
+Speaker 1 (59:39)
+As an example Or maybe I would take like this to measure here only without putting that SnapShot 31st Jan, then Prudin Feb 2026. This is tagged as plotting the next one month. Then, we are taking, as this is March.
+
+Speaker 1 (01:00:19)
+Ikram So So this is SnapShot, this is first input. This is SnapShot this. I am looking at a fraud in the next period then I am observing them for further months.
+
+Speaker 1 (01:00:40)
+For that, sir. So this is This is wisdom.
+
+Speaker 1 (01:01:23)
+If the Customer. Released. So I observed them for another three months.
+
+Speaker 1 (01:01:42)
+This is still tagged, as this is my final protract okay? This is my final product. So this is pipe, so this minus this.
+
+Speaker 1 (01:01:57)
+So this is Whatever? Will make it simpler, this is B. This is K minus B.
+
+Speaker 1 (01:02:09)
+This is what we are doing for the This is what we are doing for the one month piece.
+
+Speaker 2 (01:02:18)
+Okay, okay, the C3 part okay. Okay.
+
+Speaker 1 (01:02:30)
+So first, let us do this. For One month wind only, okay. Okay.
+
+Speaker 1 (01:02:39)
+First, let's do one month window without mass fold, so
+
+Speaker 1 (01:02:56)
+Without muscle. So first of all, so this, this is just our rough number, don't do anything. This scratch work.
+
+Speaker 1 (01:03:06)
+So first, even before that, you show, what is the whole idea of mass hold?
+
+Speaker 2 (01:03:10)
+Okay, okay.
+
+Speaker 1 (01:03:12)
+Mass hold base. So you show that the days with the large number of fraud that you have seen, so, then we will do the same thing with mass old days.
+
+Speaker 2 (01:03:26)
+Okay. And for 3 months without marshold, 3 month with massole
+
+Speaker 1 (01:03:34)
+Haha, correct, then, 3 months, so 3 months, so this is one month is clear. Now we will go to 3 month. So rename?
+
+Speaker 1 (01:03:45)
+Team. This is 3 month now. So now we are looking at fraud in Feb March.
+
+Speaker 1 (01:04:06)
+April, and then we are holding them for 3 months. So
+
+Speaker 2 (01:04:12)
+Maine, July June.
+
+Speaker 1 (01:04:15)
+July Okay. So this is what we are seeing in this second one. In the next so this will become 3M.
+
+Speaker 1 (01:04:28)
+This will become PM. And then this will become steel tax by the end of PM. And End of 3 mendo.
+
+Speaker 1 (01:04:48)
+So we call this some other name and observing if the customer is released. If the customer serve, we didn't say Pull back. For something like that, so pr Initial front rate.
+
+Speaker 1 (01:05:08)
+Skill. Brought by the end of Pull back period Final bracket.
+
+Speaker 1 (01:06:07)
+End of the roll back period then 3 months we will do Same. With So that's what we will do. So mass voltage one month With my Son without muscle 3 month with Mysore So this is what we.
+
+Speaker 1 (01:06:43)
+So this is what we will tell them to use, to explain to them what we have done. If this is a SnapShot, we are looking at fraud in the next one month, then observing them for further 3 months. And then do you give this rollback, so this is the initial, and then this is the initial fraud rate.
+
+Speaker 1 (01:06:58)
+And this one okay, so let's do it this way. So first we will do the mass fund case. And then this one okay.
+
+Speaker 1 (01:07:06)
+Okay, okay, I will send you this file. I think you have all the numbers alread.
+
+Speaker 2 (01:07:15)
+I'll have to Put it, it's just
+
+Speaker 1 (01:07:17)
+You're just putting it on this, putting it together. You can do it tomorrow morning, also On Since 21. Okay, so I'll send it to you by mail or not.
+
+Speaker 1 (01:07:47)
+You want me to send in your
+
+Speaker 2 (01:07:49)
+Mean, I got it in. Okay, my God.
+
+Speaker 1 (01:07:52)
+Okay, I'm just so
+
+Speaker 1 (01:08:14)
+Okay, I've sent it to you okay? Okay, so you slowly do it whatever see if we are able to do 1st one month. Also that's fine.
+
+Speaker 1 (01:08:25)
+The 3 month period we will say we are doing it okay, but one month at least let us do it completely like that. One month period if we can do both even better.
+
+Speaker 2 (01:08:34)
+Yes, I'll be finished all right.
+
+Speaker 1 (01:08:37)
+Okay, okay, perfect. Okay. Okay.
+
+Speaker 2 (01:08:40)
+Okay, I think that received it okay.
+
+Speaker 1 (01:08:43)
+Oh, thank you. So oh fine? Yeah?
