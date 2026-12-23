@@ -1,0 +1,827 @@
+Speaker 1 (00:00)
+To work on you, some Datasets. Can you just walk it through in a very, very brief manner? What Is the What was the work that you have done so that I'm able to connect to this kind of a convolution?
+
+Speaker 2 (00:13)
+No, no, this is the first analysis that we have done promote.
+
+Speaker 3 (00:17)
+Kya.
+
+Speaker 1 (00:18)
+You did that analysis on On a certain data set right? To write, yeah, so can you just give me a brief Bengal? Just a very, very brief insight into that, because I am not familiar with that.
+
+Speaker 1 (00:34)
+I am, that will help me to just connect what you are talking about.
+
+Speaker 2 (00:39)
+Okay, so Milan, do you have the risk? You know the risk table handy with you? Because promote the other data that we are working with as a base is just the transactions and the merchant specific information.
+
+Speaker 2 (00:52)
+Like when was onboarded right? The merchant master so that and transactions are the base that we are working with an additionally. Just to get the fraud tags, we took the the risk Datasets where this fraud tag was already available.
+
+Speaker 1 (01:11)
+Okay. Fine, let me know. Let me note.
+
+Speaker 1 (01:16)
+About
+
+Speaker 2 (01:17)
+To give me some new context.
+
+Speaker 4 (01:19)
+Yeah, then in team has access to pay you Transaction plus fraud tagging the pre risk or post testing, do some fraud tagging from the system so they have access to all of that through our databases and their kind of onboarded as on the use system. So the data they are talking about is all pay you transactions and floods. Fraud labels, which the risk still tax
+
+Speaker 1 (01:53)
+Thank you, bye, bye that helps Thank you.
+
+Speaker 2 (02:00)
+Sure Okay, sukashish, like I was mentioning. We have looked at 2 targets for every SnapShot, one with a one month horizon into the future and 3 month. So basically how many frauds do we see one month down-the-line, or how many frauds do we see 3 months down-the-line that's basically the far that says
+
+Speaker 5 (02:21)
+Kind of a fundamental disconnect workers, and this will the surprise this is coming up again. I think we have discussed, right? I'm looking at a number of transaction viewpoint.
+
+Speaker 3 (02:30)
+No, no, yeah, yeah, Kashish kashish, that is with that will come here, also what? Yeah, that will come in a minute. So here, what we have done is just to see what is the tag for defining, let's say, our model or a Wife or my model.
+
+Speaker 5 (02:50)
+Now
+
+Speaker 3 (02:51)
+It could be number of transaction in future. Also, we will just count to. We have a complete transaction level cut, but this is just an initial analysis to see how we will look at the transaction cuts.
+
+Speaker 3 (03:01)
+That is there just on the next step? When they go, they will look at that.
+
+Speaker 5 (03:05)
+Okay. Okay, continue this.
+
+Speaker 2 (03:12)
+Yeah, so again, as I said Kashish, the idea was to look at like, initially, if we see, you know, just at a particular SnapShot, what kind of fraud rates that we see in the initial one month or 3 months? And then if we just follow along these fraud further, the next 3 months, do we see some kind of a rollback status in them, being called frauds, right? Because what we wanted to see is and what we wanted to ensure is when we are developing the model, we develop the model with the definition of fraud that is more concrete.
+
+Speaker 2 (03:51)
+Right? So if we are having a lot of rollbacks in the subsequent 3 months, it is it would make more sense, or maybe one month it would make more sense to have a definition of fraud that is more concrete so that the model learns from the right examples. So that is why we had this now moving on to the next part.
+
+Speaker 2 (04:14)
+I mean, there were a few things before we look at the analysis, there are a couple of things that I wanted to highlight 1 for a lot of the merchants, we did not have the merchant onboarding date itself. So we just started looking at the number of like the first transaction date, and that's basically what we have considered as their first date that is one call out in The onboarding matters quantity.
+
+Speaker 5 (04:41)
+So the model of highway, different people. When we are referring to I mean something Rahul. We are someone in the team can help you somewhere, correct?
+
+Speaker 5 (04:52)
+Nyao, ke. Okay, pretty, I'm getting you.
+
+Speaker 2 (04:57)
+And then the other thing that we saw Milan, if you can move on to the mass whole days. Right. Is we notice that in history, there were certain days where You know, more than 500 merchants were placed on hold in a single day.
+
+Speaker 2 (05:16)
+And these are some of those examples. So we were not sure if
+
+Speaker 5 (05:21)
+The data migration is basically we had a different system. Earlier for railways, threshold emergent data. I think what we are looking to is the dates.
+
+Speaker 5 (05:29)
+Then, when the data was highlighted from that system to this system, so this is probably due to that
+
+Speaker 2 (05:36)
+Okay, but this is more recent as well. Like when was the data migrated?
+
+Speaker 5 (05:42)
+No, I think recent day should not be there. In 25 26 36 May something is happening. I'm little surprise 25, also for 24 I think it's still okay.
+
+Speaker 5 (05:57)
+Rose, you know, was there any determination? It will do a mask risk hold on merchants on these 2 dates. The road 3132.
+
+Speaker 2 (06:07)
+2
+
+Speaker 1 (06:08)
+See, there was A Aluka, release that we had done this is, let me tell you. We had done bulk releases based on RB. I instructions, this is what data you see August, right?
+
+Speaker 5 (06:26)
+Yeah, 23rd thirteenth, August 2026. This is based on
+
+Speaker 2 (06:29)
+It's not easy.
+
+Speaker 1 (06:32)
+The old I mean, we didn't bulk releases, or holds basically. Like a bunch of release related
+
+Speaker 2 (06:42)
+This is about number of odds that were made
+
+Speaker 3 (06:45)
+Factories, yeah, and then, but again, this one, you see, like row 13, there were 524, which were placed on hold on. 566 were released within the next one month. Which all see these 2 numbers roll up.
+
+Speaker 2 (07:03)
+Tournament, 32 Pramod.
+
+Speaker 1 (07:06)
+Okay. Yeah, the release. I can say for sure was on accurate August, right?
+
+Speaker 1 (07:18)
+So August 2005, in August 26. I need to just check the dates. I remember one such thing activity happened in 25, around August.
+
+Speaker 1 (07:35)
+Maybe I don't know about 26 I need to reach it.
+
+Speaker 5 (07:41)
+For the last floor around maybe you can check with product if that did know something about these things, very Saurabh, or someone with probably Saurabh, will know about the stock, let's say within months.
+
+Speaker 4 (07:51)
+Yeah, sure, just current question on this piece. On 26th August. We are saying 169 were placed on hold, so it is daily level holds.
+
+Speaker 4 (08:00)
+Yes, correct? And in some cases like 4th of May, they're saying, one337, we Put on hold out of that one279 got released in
+
+Speaker 2 (08:13)
+Meri, digital one month, yeah.
+
+Speaker 3 (08:18)
+The next one month they got released.
+
+Speaker 4 (08:21)
+Okay.
+
+Speaker 1 (08:23)
+Actually, Rahul little helped to say, but even Sumit into the Paul, you guess he'll remember, they're able to give us clarity on tints. Let me see if I can.
+
+Speaker 2 (08:37)
+Sure
+
+Speaker 3 (08:46)
+So Kashish essentially have been, as you understand the prati question is from a modelling standpoint, do we consider them, or are they averations? And we don't consider them historically. That is one question we have to
+
+Speaker 5 (08:59)
+I think if you look at the data. If this is like a bulk migration that is happening, most likely these methods are not transacting in the last 10 30 60. If that is the case, the enemy is not part of the SnapShot.
+
+Speaker 2 (09:12)
+Right?
+
+Speaker 3 (09:15)
+Right, right? But if they're so see we are taking, and that will come when we look at the number of transaction based analysis that depends on where we Put the cut off
+
+Speaker 5 (09:28)
+Hello, I'm missing and last 1030 days before the Put onboard like. I'm assuming a lot of these merchants, one has built like their first transition date would be very old. And they would have stopped transacting a long time ago.
+
+Speaker 5 (09:41)
+If that's the case, I think we are okay to just do unique.
+
+Speaker 3 (09:46)
+So I think we have to check that we have to check that. Nevertheless, all the rest of the analysis, the team has done by considering them and not considering them, so they have created 2 versions of all analysis.
+
+Speaker 5 (09:58)
+Though, just one call out if you are going to build a model, only let's say we've build a model after September 2025, right, then this issue is just not there, we don't need to go as far as I have far. The only average is studying 1006 that also released within one month, right? So the elements will not come as part of your risk.
+
+Speaker 5 (10:18)
+Hold
+
+Speaker 1 (10:20)
+True.
+
+Speaker 3 (10:22)
+And see those are some of the questions as we look at the fraud rate across snapshots, which snapshots to consider. So those, I think we'll discuss that as we go along.
+
+Speaker 5 (10:35)
+Sale again, please phone.
+
+Speaker 1 (10:39)
+Human probably can ask him those specific dates. Now
+
+Speaker 4 (10:45)
+So Sumit what we are discussing here is that on 13th, August 2026 524 merchants were Put on hold in column in cell number C32. So this date, 524 merchants were Put on hold, and release within one month out of these 5 24 97%, which means 506%. In within the next month, one month
+
+Speaker 2 (11:12)
+Are you so? Is there any
+
+Speaker 4 (11:14)
+Activity, which you guys have done to basically Put them on, hold or release some merchants out of them. Or something has happened.
+
+Speaker 6 (11:22)
+These 524 years saying, were Put on hold.
+
+Speaker 2 (11:26)
+Understanding at least
+
+Speaker 6 (11:28)
+Or same or reasonably?
+
+Speaker 4 (11:30)
+Yadin, this is same only right, same out of this 524.
+
+Speaker 2 (11:34)
+This is just same
+
+Speaker 4 (11:36)
+Correct, same months were released, 566 were released.
+
+Speaker 1 (11:38)
+Thank you, sorry. And then
+
+Speaker 5 (11:41)
+6 other ways in
+
+Speaker 6 (11:43)
+This in his sender's list, please let me have a look unke assist mulple activated, kiya Nazar hai, did you check? This is post was hold or pre-or ob, did you check that?
+
+Speaker 4 (11:56)
+I don't think
+
+Speaker 6 (11:58)
+To case the numbers, you are saying, now a numbers corroborate, Karni Rahe today, paper wobhi, check kar. Look, this is only post is called not all
+
+Speaker 2 (12:11)
+Okay.
+
+Speaker 4 (12:13)
+And then What Is the What could be the possible reason for previous schold?
+
+Speaker 6 (12:18)
+Tiris Mein nahin hoga Obi Mein h* sakta, because they do some exercises like NFT ka, kuch, they do data uploads, or I believe August, may if I am not wrong.
+
+Speaker 2 (12:29)
+Oh?
+
+Speaker 6 (12:30)
+This credit card usage ka, pci, dss, credit activity Mila, tha Hmm, Joe obina kiya, tha. That could be one, because I don't remember putting bulk hold of 500 mids in our activity. Okay, then releasing the same.
+
+Speaker 6 (12:47)
+Also, that is not possible. This could be up on boarding hold.
+
+Speaker 1 (12:54)
+Excellent France.
+
+Speaker 4 (12:58)
+Sure, we'll check that as well.
+
+Speaker 2 (13:03)
+Okay, and Milan, what exactly is the name of the column that we are using?
+
+Speaker 7 (13:10)
+Like for marking them as fraud or on, hold status.
+
+Speaker 2 (13:14)
+Will you on mute?
+
+Speaker 7 (13:21)
+So, for just marking them as a onhold status for that Yeah, yeah, there's a current value column like in the risk detailed history table I'm using that.
+
+Speaker 5 (13:35)
+I think, let's take this offline here Son, I don't think really we will solve it here, but again, as I said, see, we had an embargo for some time. So I think we started onboarding merchants again around May 2024, so unless I don't want you to go a lot better. This model has to be on more recent data.
+
+Speaker 5 (13:53)
+And from this, what I can say is maybe just go focus the data on post August 2025, we don't have seen to revel issue, but yeah, you can go back and check. I think if this is your capturing over, we hold our pre hold as well. That's something to correct for because we are only significant for post resources.
+
+Speaker 5 (14:13)
+Milan can connect with Rahul and team to figure out the data degree table details. Okay, are you insent to Sunil? The 524 so that you can change once.
+
+Speaker 2 (14:24)
+Okay. Yeah, melan, I think after this call if you can send a list of this 524, right? And also the 506 that were released.
+
+Speaker 2 (14:34)
+They can then check that
+
+Speaker 5 (14:37)
+Thanks for the new please.
+
+Speaker 2 (14:41)
+So then Kashish, what we did was we have done the entire analysis with a cut of with these mass holds, and without these mass holds, I mean, the trends that we were seeing across the number of transactions they are by-and-large the same, but we can have a look at both. So and as I said, we have also looked at both the targets one month ahead and 3 months ahead as well. So Yeah, go ahead, Kashish.
+
+Speaker 2 (15:13)
+You're saying something.
+
+Speaker 5 (15:14)
+No reason.
+
+Speaker 2 (15:16)
+Okay, okay, Milan, so if you can go to the one month window without mass old. Now, just room that in a little bit So for Kashish, what we are seeing here is we have done this across multiple snapshots, let's focus on the newer snapshots. Milan as Kashish said, is, quote down and maybe you can just freeze this.
+
+Speaker 3 (15:46)
+Stoppies, or maybe hide the hide. The rows between 12 to 80 40 12 to 40 height, don't freeze hide, then Argentina, this is also
+
+Speaker 2 (15:59)
+Okay, so uh, if you see here, what we have tried to do here is we've classified the columns on the basis of the number of transactions a merchant has made prior to that SnapShot.
+
+Speaker 5 (16:15)
+This number of transactions is lifetime transactions and are like typeword, and are you like when you take a SnapShot? You're only taking active motions, right, not anyone that has already onboard has been removed.
+
+Speaker 2 (16:28)
+Only correct. That's correct. Only active merchants, as of that particular SnapShot.
+
+Speaker 5 (16:37)
+Okay, continuing, please.
+
+Speaker 2 (16:39)
+So first of all, we have this for all the merchants, as you see on the top, just below it, we have also separate cuts for new merchants, which are like on boarded in the first 12 months in the last 12 months, and then everybody who is on boarded prior to that right. Then, what we have done is we, if you look towards the table on the right which is column L to column T. Basically what we are looking at is the number of prods.
+
+Speaker 2 (17:08)
+For the same snapshots, and every transaction Combination, okay, right, then if we go towards the right? We are just looking at the percentage of frauds. Right, so this is for the overall level.
+
+Speaker 2 (17:25)
+Now what you will notice here is as you move from left to right and the number of transactions increase, you will notice that the fraud rate increase is slightly Right, so merchants who had done more than 25000 transactions before that SnapShot had a higher likelihood to be tagged as a fraud.
+
+Speaker 5 (17:55)
+Okay, yeah.
+
+Speaker 2 (17:58)
+Okay, so this is what we see here then if we, if we just follow along. Yeah, Sumitra.
+
+Speaker 6 (18:12)
+So this fraud that we have picked up is Which is identified? This is from Vang portal. The frauds voted by the Ali team.
+
+Speaker 5 (18:25)
+There is more than Sumit.
+
+Speaker 6 (18:28)
+Sorry.
+
+Speaker 2 (18:29)
+Urgent unhold.
+
+Speaker 6 (18:31)
+Okay, so much important, hold is fraud.
+
+Speaker 1 (18:34)
+Cate.
+
+Speaker 4 (18:34)
+Yeah, at a merchant.
+
+Speaker 5 (18:37)
+Thank you, Rahul. Yes, also add your deactivation and terminations to this risk. It's not just the postrest code, but deactivated terminated should also be part of the bike plan.
+
+Speaker 1 (18:52)
+Is it a fair thing to do if anybody's Put on hold out? I mean, if we categorise the result is that something that is right in terms of how you properly
+
+Speaker 6 (19:11)
+Hi.
+
+Speaker 5 (19:15)
+So Pramod, this basically credit has flawed only for the purpose of this analysis. Like purpose, we're not reporting it outside anyways, those for building the model we are also looking at illeis. If the merchant is released, total holder release gets in the next 30 to 90 days, then it's not categorised as of course.
+
+Speaker 1 (19:32)
+AAP interview, then that's important, because otherwise even for the sake of analysis we may then not make the right assumptions.
+
+Speaker 2 (19:42)
+Correct? Yes, and that's why, yeah, go ahead, go ahead.
+
+Speaker 4 (19:47)
+Add-on to your point. Yes, then this happens.
+
+Speaker 2 (19:49)
+Because of 2 reasons.
+
+Speaker 4 (19:51)
+Fun, because the suspicious merchant may have also problemed merchants, right? These froden merchant will try to make more and more out of it. So first of all, they do a lot of transactions.
+
+Speaker 4 (20:01)
+As soon as they get orged, it's fun. Second is, what happens is our current system merchant.
+
+Speaker 2 (20:12)
+Monitoring.
+
+Speaker 4 (20:14)
+Is based on manured activity. And hence, as the transactions increase more and more alerts goes to Sumit and team and they take actions on more actions. I would say on those merchants, so if you were doing more transactions.
+
+Speaker 4 (20:33)
+So maybe that those are the 2 reasons why this is happen.
+
+Speaker 2 (20:37)
+Makes sense makes sense. And that's why so this table that we are seeing on the top, right? This is for all the merchants were there now.
+
+Speaker 2 (20:46)
+If we just look at the merchants who were recently onboarded like in the last 12 months, these numbers. And these are all these merchants, so just look at the fraud rate that we have for them in the highest transaction bucket. It's very high, actually.
+
+Speaker 2 (21:05)
+Toh 10.814 point 3. Right. These numbers are much higher than you have at the overall level.
+
+Speaker 2 (21:14)
+So basically what it is saying is, in general merchants who have made higher number of transactions, they have a higher chance to be a fraud. And secondly, this behaviour is exaggerated with newer merchants. Is that?
+
+Speaker 5 (21:36)
+Jantangi shows the final hold rate after considering factoring reports. What does this numbers look like overall? And you
+
+Speaker 2 (21:43)
+Emotions. Yes, so if you move to the right Milan and you can go on top for all the merchants, the table with all the merchants. Yeah
+
+Speaker 3 (21:56)
+Put the right, go to the final front, okay.
+
+Speaker 2 (22:00)
+Just the extreme right, yes. So this includes Kashish, removing all of the cases that were rolled back in the following 3 months.
+
+Speaker 5 (22:14)
+So there gets lots of score or dess after 250 transitions grows more or less planned. Right? So we might be okay.
+
+Speaker 5 (22:27)
+So problem, okay, I understand so putting a lot more permissions in the hir transition group onboard. But really reducing them anyways, after that Interesting
+
+Speaker 2 (22:41)
+Right and prashish, I think that's where the target definition becomes important. So right?
+
+Speaker 5 (22:50)
+One question here. So this has basically a monthly view and the transaction view. Understand what I would also love to understand is see like in credit.
+
+Speaker 5 (23:00)
+We do right. Let's say if I'm building a big score, I'll look at a SnapShot and track against months. What is the proportion of people going into going bad?
+
+Speaker 5 (23:09)
+Can we do a similar thing here, basically, against a SnapShot? Can we look at Number of transactions made after snapshots, let's say 100 transactions 500 transactions and then look at the curve. Maybe let's do it for the a few snapshots only without the massholds.
+
+Speaker 5 (23:28)
+You know, are you able to calculate capital? And
+
+Speaker 3 (23:31)
+Today I understood understood, understood, so we are saying after the SnapShot. How many are going bad? After making 3 transaction 5 transaction 100 transactions and so on.
+
+Speaker 3 (23:43)
+Yes, yes, it is
+
+Speaker 5 (23:43)
+Exact, exactly, and the base can. The base can be your overall, right? I think the base can be looked at in 2 ways.
+
+Speaker 5 (23:50)
+One is all merchants and SnapShot other is all merchants that breach that's issue so if I'm looking at 100 transactions after SnapShot, maybe I can only look at the denominator as the number merchants that actually reach that issue. Just look at it both ways because there is closer cons of both a pro is that you're looking at the right number. A con is that merchant was Put on risk code will not reach that anyways.
+
+Speaker 3 (24:14)
+So one that is
+
+Speaker 5 (24:16)
+So maybe it's required both ways that is one, so this is to understand key. After SnapShot, how many transactions is basically when the fraudent contends to mature, and if you can buy fit this by the number of transactions before SnapShot, that would be wonderful.
+
+Speaker 3 (24:32)
+Sure, sure.
+
+Speaker 2 (24:33)
+Okay, I think
+
+Speaker 5 (24:35)
+The role rate sort of analysis that we can see here, so you have like, what I'm interested in is you have the number of transactions before SnapShot, right? So if I say in next one month or 3 months, number of transitions done in next one month or 3 months. Or maybe just a transaction bucket of the merchant or no or no like number of transactions, add SnapShot number of funds should run next one month or 3 month.
+
+Speaker 5 (24:59)
+And then within those cross tab, look at the look at the fraud. Does that make sense?
+
+Speaker 3 (25:12)
+It's actioned down next 3 months. So we can, we can do that, we can do that.
+
+Speaker 5 (25:19)
+I don't asking out of analysis, but I just want to understand no fundamental level. What is happening on that portfolio? To be honest, I don't understand at least I don't understand this.
+
+Speaker 5 (25:29)
+At this level of detail key transition pattern care emergency, so kitne, transition per hold karte, Hain, kya, karte Hain, and how are we acting towards it? Because this analysis really, if we are saying we Put a lot more versions at high gmv on hold, or at least on suspicion, and then release them afterwards, that's indicated to me that at least our whole process like we are more conservative and when it comes to higher 0. Yeah, but when you are unset used right?
+
+Speaker 5 (25:59)
+So 50 or from 12 is like, you know, like a role right? You have the DPT buckets on one side. It have trans this SnapShot, on the other hand you have number of transitions done in the next one month or few months, this is adding to start, and then that cost time, if you look at poison distribution.
+
+Speaker 5 (26:14)
+And you look at the frauds.
+
+Speaker 3 (26:18)
+Thank you, Kashish, the reason I think we will. The team will of course do that. The reason that they have done the analysis this way right now is because they also wanted to see after a merchant has been Put on fraud.
+
+Speaker 3 (26:33)
+Hold, how many are coming back so now? Given that after you Put it on fraud hold, there will be no more transaction on the roll back side. They had to look at time.
+
+Speaker 5 (26:45)
+Yes, so no, so I'm starting my home remote fights. Yeah, no I am aligned with this. I am okay with this a bit for team as well.
+
+Speaker 5 (26:53)
+I think it's important to understand key rollback period kya, honestly, but this one question look at a rollback period of 3 months only have you evaluated other rollback periods one month or just sort of
+
+Speaker 3 (27:04)
+Also, we have that also I think the team can show that to you also.
+
+Speaker 2 (27:10)
+Yeah, just go to the last one yeah? But he just go up just go. Yeah, I mean a person, please go down.
+
+Speaker 2 (27:24)
+Yeah.
+
+Speaker 5 (27:26)
+And just for follow-up analysis, let's just remove the oldest snapshots. I don't think anything before August 25, at least anything before April 25, you can just remove Any of those snapshots, the reason I'm saying is, because we are all a embargo, we are not a moody merchants, still April 24 for a short period we are not a moding merchants, so one from maturating, a problem of U1 is an unsortan. We are only looking at nature.
+
+Speaker 3 (27:55)
+So your succession, consider from yeah.
+
+Speaker 2 (27:59)
+April 25, right
+
+Speaker 5 (28:01)
+Pick 25 ke baad, he loaabs, soochna, aapke, aapko, problematic Mantra Mein August ya, aapke, aapke, baad, mass holding, everything else is clear.
+
+Speaker 2 (28:12)
+Okay, so Kashish, E column GM, if you can see this is basically 1st month, may care. Release her rollback was then column HS the second and column IS the third we didn't go after the third, actually, we tried doing that. Also, we saw some kind of a flattening take place.
+
+Speaker 2 (28:31)
+That's why we did not move beyond 3. Right? But if you see, this gives you a sense
+
+Speaker 5 (28:40)
+Can you help me understand the columns?
+
+Speaker 2 (28:43)
+Yes, so column C is basically in to. Let's say the SnapShot is whatever 3025 right now. After that and Milan, can you go to the top, just to show what target month we collected?
+
+Speaker 2 (29:00)
+Right at the top, it's one month, so you see the fraud window here crushes, it's one month, which means we are looking at a one month horizon here. If you want, you can change it to 3 months also, right? Write at the top, you can, because we will go in months before
+
+Speaker 5 (29:15)
+Anyways will move to a number of transactions after SnapShot as a whole right? One month is ok for now.
+
+Speaker 2 (29:22)
+Okay, so just go down mill and again.
+
+Speaker 5 (29:27)
+So column says number of merchants that are Put on hold from this SnapShot in the next one month.
+
+Speaker 2 (29:36)
+Alright. Yeah. Correct in the following one month, so 3 per Put on hold in the following one month.
+
+Speaker 2 (29:46)
+Then, then you look at the initial rate, which is like a simple C by P. Then, column E which is saying that within that one month, right? Which is, let's say, say by the end of August.
+
+Speaker 2 (30:01)
+In the first row, 89 per actually released Right? So by the end, what you had at the end of one month, you had net net 383 -89 294. Okay, so these were remaining Like fraud holds by the end of 31st August 2023.
+
+Speaker 2 (30:23)
+Then what we are saying is Further one month down, the line 271 were remaining another one month, 261 were remaining another one month, 251 were remaining right, and finally 251 we had out of
+
+Speaker 5 (30:42)
+The total
+
+Speaker 2 (30:44)
+Of 1 minute laptop has good stuck. Out of 3833, which is basically a 66%. Right?
+
+Speaker 2 (30:55)
+This is what we are.
+
+Speaker 5 (30:57)
+Question here quality released in window.
+
+Speaker 2 (31:01)
+Released in windows. Basically, you have that one month window right from 3onest July to 3onest August. That's right.
+
+Speaker 5 (31:08)
+Kanwan Mein liye.
+
+Speaker 2 (31:10)
+House ke Andar bhi kuch release hue honge na
+
+Speaker 5 (31:13)
+Because they're saying they are further releases after one month. So if you are saying 3 months, it starts to flatten out, right?
+
+Speaker 2 (31:23)
+Okay, you tag 3 at the 3 in that one month. But at the end of it, 51 were remaining after 3 months.
+
+Speaker 5 (31:31)
+Can we change it to 3 month window, please? And let's relink this data.
+
+Speaker 2 (31:35)
+Yes, alone, if you go up.
+
+Speaker 5 (31:48)
+Show me the latest months, please. Latest snapshots. For increase, many onboard and this released inventors again released in one month after a vote.
+
+Speaker 2 (32:01)
+No, no, so now it will become 3 months, right? Because your target is 3 months now.
+
+Speaker 5 (32:06)
+Then, the numbers are not matched right 817 - 108. That should be the final frauds, right? No, no I paid.
+
+Speaker 2 (32:18)
+That is 571.
+
+Speaker 5 (32:24)
+Like, I'm looking at room 159. So basically, if you are saying, distant window is 3 months, then Why is your C minus E equal to G?
+
+Speaker 2 (32:42)
+E minus. E! Equal to F.
+
+Speaker 2 (32:46)
+Right.
+
+Speaker 5 (32:49)
+I equal to F year. It should not so basically that F should be your final right? Actually, column, I should not be 348 should be 4.
+
+Speaker 3 (32:58)
+Oh, I
+
+Speaker 2 (33:01)
+I is For the final Final frauds are column M right, which is also column. I'm and I are same.
+
+Speaker 5 (33:12)
+Today's window is 3 months
+
+Speaker 3 (33:14)
+No, yes, see here, see here. If it is 3 months, let's say if this month's is November same, so first he is identifying fraud in December January February, then he's saying, what is getting Cured, within these 3 month itself. Then, when he say next one month, then he is talking March.
+
+Speaker 2 (33:36)
+Then, April, China, at total Kashish, minor target Thain ke baad, ka teen mahinon, or
+
+Speaker 5 (33:43)
+So it's say, how do I make? How do it scientific 3 months? The release are under one month spread.
+
+Speaker 5 (33:51)
+Yes, 6 months I did not sure if I can infer from this analysis.
+
+Speaker 3 (33:58)
+So see the thing is, if you see what is the yes done, you have that rate we wanted to show right.
+
+Speaker 2 (34:08)
+Which one in the so
+
+Speaker 3 (34:09)
+You know, go back to that Excel. Excel sheet only. So final fraud is how much we are having 462, right?
+
+Speaker 3 (34:20)
+For 6 or if that is so if you see fourth after so if you see after 3 months, so It doesn't change, so in fact, after 3 months, it sort of remains pretty much similar even if I take a fraud of one month or fraud within the first 3 months. Okay, so that's why we're saying a 3 month seems reasonable. Because whenever we are taking fraud within 3 months, the only difference with a one month or a 3 month window is that the 1st month gets little bit more time in the second case.
+
+Speaker 3 (35:04)
+But that's the whole structure of the analysis, and we think
+
+Speaker 2 (35:09)
+Or yeah, and Kashid also depends on what time does it really take for you to investigate a case and say with confidence that this is a fraud or a non fraud?
+
+Speaker 5 (35:21)
+Some merchant also revolting or not. In many cases, we have dependent on merchants to give us more information, but I'll push this to give me the resting are summer promot. So I think the discussion here is once some urgent is Put on hold.
+
+Speaker 5 (35:35)
+Should we consider it unhold if it's not released within 1 month 2 months 3 months. 6 months? What would be your recommendation?
+
+Speaker 1 (35:48)
+See if you use the simple yardstick of chargeback period if a merchant is going to be held till 1010 days. Then, obviously you are not comfortable with the transactions or the merchants do not explain the transaction, therefore Oh, we may not label it as front but we were not comfortable. So maybe we can have a definition for that those kind of cases, that is one.
+
+Speaker 1 (36:13)
+The other thing is that for certain set of merchants, there could be a lot of these administrative delays in terms of trying to follow-up for the documentation. You know, somebody is only the camp may not have, you know whatever, so you know, discounting for those kind of delays, if a merchant is You know, let's say we are. We are releasing the money.
+
+Speaker 1 (36:43)
+Let's say within portion 2 months or 3 months, because at some point we were comfortable with the transaction and hence we are allowing it to vote. So in Hindi, we can have some some definition that says that Tolerance of let's say whatever X number of days beyond which we will treat it as You know, inconsistent of Ram or
+
+Speaker 5 (37:11)
+Yeah, so what's that from your experience may be perhaps promot or sumil? So basically what we're trying to say is, once you Put a merchant onboard, we ask for more information to that. Give me these documents, invoices, you have proof delivery, etc.
+
+Speaker 5 (37:24)
+The good ones they usually do it within week. 10 days, one month, if merchant is not released within one month. Chances are they will be released only after the 200 attendance.
+
+Speaker 1 (37:35)
+What does your data say on that front? I mean, is there any kind of a period that you are seeing in the data? Where data is telling us that on an average, the release, let's say, is Heavy during, let's say A 90 day, or 60 day period kind of thing.
+
+Speaker 3 (38:01)
+So what we are seeing is 30 day. There is a big set, large number which gets released after that. It sort of tapers off and definitely it completely tapers off after 90 days.
+
+Speaker 1 (38:16)
+So we'll like, will something between 60 and 90 be a good safe, you know period resume or maybe 60-year-old.
+
+Speaker 5 (38:30)
+I think let's look at it from a data perspective. My first kitna data have already clear, etc. I also want to lose a lot of data.
+
+Speaker 5 (38:37)
+So one month is okay with 3 months as well. Can can you just do one thing? People who are released between one month after hold and 3 months, even more release between 1 to 3 months after hold.
+
+Speaker 5 (38:49)
+How many of them go back on, hold in the next? Let's say 36 months. If that number is not.
+
+Speaker 5 (38:55)
+If that number is pretty high, I think one month is okay, that number is pretty low. I think then we can stick to 3 months. Okay, Pradhan hamare anushva ke.
+
+Speaker 5 (39:07)
+I asked like humka. Is that doctor definition Mein? I think that's also what we have observed, so I
+
+Speaker 2 (39:14)
+Yeah, that makes sense, also cashish. Because if whatever 1995% of your merchants for them, you are able to investigate and come to a conclusion within one month and it makes sense to have one month.
+
+Speaker 5 (39:27)
+Sumit from your experience. Since you have more or not experience when you ask for merchant for documents. What are you the reasons key or document NE are there?
+
+Speaker 6 (39:38)
+Sorry, what are the can you
+
+Speaker 5 (39:40)
+Can you ask the merchant for a documents that a pod or invoice? When you Put them a settlement hold in many cases, you don't receive the documents from them on time, right? What are usually the reason key emerged conductable, linear merchant daily ride documents?
+
+Speaker 5 (39:52)
+Is there anything else, but what is your state?
+
+Speaker 6 (39:55)
+It is merchant, not responding to some much documents. But they just responding that we will not be able to share the documents and you just consider the release
+
+Speaker 1 (40:09)
+Of course. So other? President, if the urgent has not got the documents and doesn't give it No answer, click.
+
+Speaker 1 (40:22)
+Saying is that there are a lot of times and so many you can correct me if I'm wrong that either the there is a delay from the camp side or around there are a lot of administrative, procedural, kind of delays, then you know, there's some time from the verchant takes to retrieve. And then send it. So those are some kind of delays that we generally face, right?
+
+Speaker 1 (40:50)
+30 days if your data saying, 30 days is good and then it takes off, then maybe you can just give some some cushion for these administrative delays, and you know, have A
+
+Speaker 5 (41:09)
+Yeah, it makes sense.
+
+Speaker 1 (41:12)
+I mean, you know
+
+Speaker 5 (41:14)
+This, or maybe we also want to keep it consistent with other models. I don't want to have 116 1 and 13 other thing means the 30 and 16. Maybe in the lesson you can check.
+
+Speaker 5 (41:24)
+Just keep between people at least between 1 to 2%, 1 to 3 months. Woh wapis hold by Jatti area the next 6 months also.
+
+Speaker 2 (41:32)
+Okay, because okay, because we cannot
+
+Speaker 5 (41:34)
+Makes it to be used at least
+
+Speaker 2 (41:37)
+Right, correct?
+
+Speaker 5 (41:38)
+Keep bidded for now. I think for moving on, I think you can use strategies as a definition.
+
+Speaker 2 (41:45)
+Okay, doubt it's 30 and move 30 days and we can complete that analysis. Hopefully it should give the same information and we can confirm it, yeah.
+
+Speaker 5 (41:53)
+The level of iron merchant models make here yeah, 30 days. I remember it's from the onboarding model among a merchant part model may care supervised model. There were certain 90°
+
+Speaker 4 (42:06)
+I need to check that
+
+Speaker 5 (42:08)
+Google, check it naa, please connect with the Azan. Once after that, I just wanted to make sure that you're consistent trying. There might be the reason why I've kept it in 19 days earlier.
+
+Speaker 5 (42:19)
+Okay. Prakta achha na samarchan, bhojers have been said, they're going to 43 49, whether we have actually removing about For 1015% of the vultures in Now, after one month as well, don't understand me. Rucks also tea.
+
+Speaker 5 (42:41)
+I think let's lower the classes and then decide Okay, yes, and would be able to tell me a simple one slider. On this, we get today for our discussion tomorrow. Whether I see group
+
+Speaker 2 (42:57)
+Sure
+
+Speaker 5 (42:58)
+Analysis, you have right with the open question next step. And now I think we have limited time this one to understand as rajasan, are B on track. Are we delayed if we are delayed?
+
+Speaker 2 (43:07)
+No, no I go, and I think we should be. We should be good Kashish, I think what we'll have to do as a follow-up to. This is one thing we understand is we'll need a new target definition, right?
+
+Speaker 2 (43:22)
+So we'll check with Rahul on what is that new target definition? And the fact that we'll use data from April 2025, those is half se, we will have to decide what are the cohorts that we will need to create the analysis that we are doing to figure out even month target hair key 2 month targeter, that is also going to close soon, is my sense, and then I think we can start with the modelling. Once we start with the modelling, at least the supervised model development shouldn't take that much of a time.
+
+Speaker 2 (43:55)
+Is what is there my senses?
+
+Speaker 5 (43:58)
+Can ideas will be had Rahul jokiamari nikle, Anna shegi annoys a subset for feature ideas, please, let's not Put any everything into give them to yastra, so they can incorporate all of them. Okay. Yes, there anything else you need from us or from the restream?
+
+Speaker 2 (44:18)
+No, the only thing is, I think. Maybe once we connect a validation on the final target that we are using the target horizon that we are using right, just all of that, I think other than that, I think we should be good like infrastructure point of view. I think we're much better off now.
+
+Speaker 5 (44:38)
+Got it. Just one request from my side is government next meeting onwards. Let's first start with rb on track, delayed ahead that to you and then go into the details, etc.
+
+Speaker 2 (44:47)
+Okay, sure.
+
+Speaker 5 (44:49)
+I also want to make this monthly promote the same time every week. Works for you. You would recommend a different time.
+
+Speaker 5 (44:57)
+I want to make this a weekly meeting.
+
+Speaker 1 (45:01)
+Ugh, what I suggest is, you know, irrespective, I don't want to be a blocker, but make sure that you know, Sumit and Manisha, there. I am happy to join every alternate week. But I can have it in my calendar whenever I am Pi joined.
+
+Speaker 5 (45:19)
+Sure, so I'll keep it for 3 to 4 so many. I hope that goes. I have also invited anali by also check with her so that she could not join today, but at least next meeting onwards.
+
+Speaker 5 (45:27)
+You will be able to join me.
+
+Speaker 1 (45:29)
+Yeah, instrument, I will join. Yes, or like today, I had suddenly something came up with alikhah. So I
+
+Speaker 5 (45:38)
+Oh, I understand I think every week might be overview for you as well, as long as I think. Malishana, joining should be okay.
+
+Speaker 1 (45:45)
+Yeah, I think
+
+Speaker 5 (45:46)
+Yeah, so when I hope this slot works for you, I just made this a week. Summit here.
+
+Speaker 6 (45:57)
+If it looks for me
+
+Speaker 5 (45:59)
+It directs.
+
+Speaker 4 (46:02)
+Metabolic power.
+
+Speaker 5 (46:06)
+Anything else you have done promote Sumit.
+
+Speaker 2 (46:12)
+No, no questions, think free are good.
+
+Speaker 5 (46:19)
+Okay, I think we can wrap up here.

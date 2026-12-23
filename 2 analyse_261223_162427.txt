@@ -1,0 +1,389 @@
+Speaker 1 (00:04)
+Though analysis indo ek Bara Pata denga, I think application.
+
+Speaker 2 (00:12)
+Okay, I'll try to tell you which case we give me 1 minute. Just give me one women data.
+
+Speaker 2 (00:33)
+In another fresh exhibition
+
+Speaker 2 (00:45)
+Thank you. So yes, that
+
+Speaker 3 (00:50)
+Plan, yeah.
+
+Speaker 2 (00:52)
+The analysis that he is talking about is let's take each of the snapshots, let's say we will take that SnapShot 31st Jan. 2026 SnapShot, okay.
+
+Speaker 1 (01:05)
+And million, you are recording this right
+
+Speaker 2 (01:09)
+Okay. Yeah, so here you have. First of all, number of transactions that bucket that you had like 1 to 101 to 10, then 11 to 50.
+
+Speaker 2 (01:23)
+Whatever those pockets you have Etc. Etc, draw all the pockets that you have and you have last bucket is going to whatever something 500 to 25000. Some impresentative, then you find out like For all the frauds After how many transactions they are going fraud?
+
+Speaker 2 (01:55)
+For example, let's say In the future, you take 10 transactions so in future so you don't have to take only February so in future. So Feb 20. 26 onwards.
+
+Speaker 2 (02:17)
+Okay, now, number of transactions after which so let's say I have You also, technically trying to explain so fare onwards you have number of transactions say number of transactions is Again, 1 to 10, so one, then there are one to trend transactions in February. How many say you have 2 frauds? Then, let's say 11 to I think we have to maybe have to keep higher buckets.
+
+Speaker 2 (02:58)
+I don't know you have another one fraud. So how many transaction in future you are seeing all the frauds, and let's say, let's take maybe 3 months window so fare. 2026 March faith, March April.
+
+Speaker 2 (03:18)
+Okay. Okay, how many let's say? Within 10 transactions, you are seeing a fraud, so now within 11 to 50 transactions.
+
+Speaker 2 (03:30)
+You are seeing how many frauds so this should sum up to the number of frauds that you have seen in the 3 month below.
+
+Speaker 3 (03:38)
+Okay, okay.
+
+Speaker 2 (03:40)
+Let's say NNC it will not go so much. It will pay ME51TO100 Maybe 100 within 500, I'm sure most of them will if they have to go fraud, they will go fraud. So this is greater than 500 So let's say total in these 3 month window.
+
+Speaker 2 (04:00)
+You have seen 20 frauds from them, so 2 happens here, one happen here. Maybe 5 happens here, 6 happens here command so after so 6 happens.
+
+Speaker 3 (04:11)
+After the SnapShot, so how did their bucket change? And they became fraud? Something
+
+Speaker 2 (04:17)
+No, when he became after doing how many transactions they are becoming fruit?
+
+Speaker 3 (04:22)
+Okay, okay, okay.
+
+Speaker 2 (04:24)
+After being Tele transactions, there'll be how many articles 11 transactions. How many are becoming fraud like transactions?
+
+Speaker 1 (04:29)
+Me, and what might happen is, in some worst case, if let's say if within these 3 months, one merchant is getting released, and he is again doing fraud, then you might see that he might be a fraud in 1 to 10 also and 51 to 100 also.
+
+Speaker 3 (04:42)
+Okay, but this
+
+Speaker 1 (04:44)
+Is that possible? In all
+
+Speaker 2 (04:46)
+You h* sakta, of course, h* sakta, but I'm just thinking the number that you have got when you are taking the 3 month window done, whatever number you have got first time when they were tagged as fraud. Let's just take that See in your 3 month, you have got certain number right, right? Yeah.
+
+Speaker 2 (05:06)
+From this SnapShot, in the next 3 month you have, let's say, got whatever number you
+
+Speaker 3 (05:10)
+But this number in that 20th, but this number will be small, actually compared to the whatever the buckets we had like. Okay, so before Jan.
+
+Speaker 1 (05:21)
+To Milan, what will happen is, let me explain you had how many let's just take an example. Let's say you had 200 frauds in the next 3 Mon.
+
+Speaker 2 (05:28)
+Show me your screen one ones. We will take actual numbers so that it is easier to just go to Jan 2031st Jan, 2026 SnapShot. So overall, let's not do this thing by okay.
+
+Speaker 2 (05:50)
+We can do it by new merchant roll merchant also. But that's okay, let's say, let's take new merchant.
+
+Speaker 3 (05:59)
+Newer, this new merchant, actually
+
+Speaker 2 (06:11)
+31st Jan 2026, how many frauds have you got 30 right 213 now 41, no no first group 41 float, right? Yeah.
+
+Speaker 3 (06:23)
+Group, yeah, 4140
+
+Speaker 2 (06:25)
+Got right.
+
+Speaker 3 (06:29)
+4160.
+
+Speaker 2 (06:30)
+Hello?
+
+Speaker 1 (06:32)
+Yeah, I handled.
+
+Speaker 2 (06:34)
+We can help.
+
+Speaker 3 (06:34)
+Able to hear me. I'll paste this in year.
+
+Speaker 2 (06:38)
+Hello, hello?
+
+Speaker 1 (06:40)
+Aham, we are able to
+
+Speaker 2 (06:41)
+Did you or not? Hello, you cannot afford that. Hello, you are hearing me.
+
+Speaker 3 (06:47)
+Luck, yes, yes, in all year.
+
+Speaker 2 (06:51)
+Alongsis, and then you are able to hear me.
+
+Speaker 3 (06:53)
+Yes, in hello I just spent
+
+Speaker 1 (06:55)
+Mention, we can hear now elect on chat on chat.
+
+Speaker 2 (07:02)
+Hello, Milan, you are able to hear me, yeah, you are able to hear me.
+
+Speaker 1 (07:07)
+Yeah, we are able to hear That's a million. You are able to hear me, right?
+
+Speaker 3 (07:12)
+Yeah, hear you.
+
+Speaker 2 (07:15)
+Okay. Hello? But hear me now.
+
+Speaker 1 (07:24)
+Yeah
+
+Speaker 2 (07:27)
+Visually.
+
+Speaker 1 (07:29)
+If you are clear, also I think you are not able to error.
+
+Speaker 2 (07:32)
+Okay, so let us take this 41 number. So this number is 41.
+
+Speaker 3 (07:37)
+Yeah, I past it returns message like
+
+Speaker 2 (07:39)
+You have tested it in the message. Very good, and why don't you paste me the bucket? Also one your buckets also cool very good.
+
+Speaker 3 (07:48)
+Okay, can you present screen?
+
+Speaker 2 (07:50)
+On ps, I'm just presenting my screen.
+
+Speaker 2 (08:37)
+So this 41, we have to break it down this way, so that the sum becomes 41 okay. So So all these frauds, how many happen in each one of these periods
+
+Speaker 3 (09:03)
+Okay, okay.
+
+Speaker 2 (09:04)
+So that is one analysis that he was talking about. Then, he was talking about another thing, which was even less clear to
+
+Speaker 3 (09:13)
+Okay, should I also find the exact buckets like 1 to 10? This top buckets like the column buckets, which I have Put right, so you, is this bucket finance, or you, no
+
+Speaker 2 (09:24)
+You can, you can change it, you can change it. You can change it, it is not fine, you, can it is not final? You can change it.
+
+Speaker 1 (09:33)
+Okay, another effort is looking to is cute when changing.
+
+Speaker 3 (09:37)
+Okay.
+
+Speaker 2 (09:38)
+Correct. Okay, so this was another, this was one the other thing that he was in English. Tom.
+
+Speaker 1 (09:55)
+404 se kya bulada wo kuch Toh ki 4 se 6 month Mein wo log the people. How many are curing or something, which is he?
+
+Speaker 2 (10:06)
+Ha ha, ha, he was saying something like that, so 6 months next, I think he was talking about something like this. Let's say, I still take this. So then I do number of transactions in let's say I Take Hum, say I take this buckets again.
+
+Speaker 2 (10:37)
+I take this buckets again. First I take the number of so here I have broken the frauds by this. Okay.
+
+Speaker 2 (10:48)
+Next, I'm taking how many transactions to the customers do in this period
+
+Speaker 1 (10:54)
+Like
+
+Speaker 2 (10:55)
+Okay, if you see how many customers were there in 1 to 2 bucket, like, how many merchants were there? Like there were 41 fraud, so which was the numerator what is the denominator so we Put the denominator in the chat?
+
+Speaker 3 (11:13)
+1 minute?
+
+Speaker 1 (11:14)
+Sort of the
+
+Speaker 2 (11:15)
+How many merchants were there in each bucket?
+
+Speaker 3 (11:24)
+Jab.
+
+Speaker 1 (11:28)
+Kya nikle, Gaya, se, Hindu.
+
+Speaker 2 (11:29)
+I really don't know, I don't ask me.
+
+Speaker 3 (11:38)
+Yeah, I Put in the
+
+Speaker 2 (11:53)
+What is this one0 0 9 5 se shuru Hota hai?
+
+Speaker 2 (12:10)
+So what did the number of merchants? So whatever is the and you can break it again? These buckets are not fine, and you can break it whichever buckets you want.
+
+Speaker 2 (12:20)
+Okay, so this is a number of transactions that they did, then if we wait for another three months, how many fraud happened in each one of them? Okay, so so then we take this whole thing so fed to this thing. Then, I see how many frauds happened in the next, maybe one month or 3 month?
+
+Speaker 2 (12:44)
+So here again, I see the same thing. So in each what is the total number of merchants and how many frauds happened up yazar, did he say in this period or in the next period
+
+Speaker 1 (13:06)
+I think of that in the next next period
+
+Speaker 2 (13:10)
+Bola, tha true. So we take this and we say Control V. Same.
+
+Speaker 2 (13:30)
+To suffer March April, so maybe May 2026. Number of The total, of course, I do not know what So then we can calculate the fraud rate out of this 2. If I divide this by this, I will get the fraud rate.
+
+Speaker 2 (13:54)
+I think you are talking about something like this.
+
+Speaker 3 (14:01)
+Okay, I'll check this in the recording. I'll
+
+Speaker 2 (14:10)
+Or you can take in the next 3 month. Also, so may June, July.
+
+Speaker 1 (14:15)
+Imp better than you create both
+
+Speaker 2 (14:21)
+So so may July 2026.
+
+Speaker 1 (14:28)
+That is the advantage of Claude. No, you don't have to think. Whether you give, whether you have to do one or the other.
+
+Speaker 2 (14:36)
+Ah, correct, so that possibly is what he's talking about. Okay. So this is one set.
+
+Speaker 2 (14:45)
+This analysis is one set of analysis. This is set one This is set, this is all set to This This, this is set to and the next one.
+
+Speaker 3 (15:06)
+Okay, you just send me this.
+
+Speaker 1 (15:10)
+A Milan, just You think about it for a moment.
+
+Speaker 3 (15:14)
+Yeah, yeah, they're saying Because I have the recording knowledge that they did. He explain the meeting directly. He explained these things in the meeting.
+
+Speaker 1 (15:27)
+You see this, he all he said, is you understand right? That's what the
+
+Speaker 2 (15:32)
+No, I don't think even Claude will be able to find out from that.
+
+Speaker 1 (15:36)
+Correct, exactly. But
+
+Speaker 3 (15:38)
+Okay, now because clause
+
+Speaker 2 (15:40)
+We do not spot intelligent them.
+
+Speaker 3 (15:42)
+Plus it knows the context, so it will Put things together and try to figure out what he was trying to tell.
+
+Speaker 1 (15:48)
+Try doing that. But then
+
+Speaker 3 (15:50)
+Well, I'll come back to you.
+
+Speaker 1 (15:51)
+This recording, yes, also use this recording don't only
+
+Speaker 3 (16:01)
+Okay, okay.
+
+Speaker 1 (16:02)
+And can you also share the okay? So that recording will also have the screen share right?
+
+Speaker 3 (16:09)
+No, no, not this Excel, I need that soil. I don't need screenshore, but yeah, recording voice recording and screen share is enough. This Excel is enough.
+
+Speaker 1 (16:17)
+That's okay.
+
+Speaker 2 (16:20)
+But I think these buckets keep it consistent.
+
+Speaker 3 (16:24)
+Present, okay, like
+
+Speaker 2 (16:25)
+They may change, but if you make it, let's say 1 to 30, keep it 1 to 30 every.
+
+Speaker 3 (16:30)
+Understood, okay, okay. Okay, okay.
+
+Speaker 1 (16:37)
+And Hindu yeju bucket hai, column, ji se column ke Wala, right so ye, so ye bucket, is counting transaction only in the next 3 month out of it.
+
+Speaker 2 (16:52)
+Easily, I have kept the highest test greater than 500
+
+Speaker 1 (16:56)
+Kyonki, a millon, or
+
+Speaker 2 (16:58)
+Now, I think this should be greater than 100 500 maybe too much in 3 months.
+
+Speaker 1 (17:02)
+In exactly remind him both the Patan, we will have to see
+
+Speaker 2 (17:10)
+On 66, transactions are also the gulga pawala times department
+
+Speaker 1 (17:17)
+Iss hakta hai and then column F Mein Joe hai wo Toh poora uska uska hai right poora history ka.
+
+Speaker 2 (17:23)
+I have Toh poora history kaha Toh ek Tak ka bucket, se he rakhenge, Gaya bhi.
+
+Speaker 1 (17:29)
+Toh Yeh Jeev, so this bucket, we will have to figure out Milan. Okay, okay, because this is just for that 3 month, right?
+
+Speaker 3 (17:37)
+Because this is this whatever the bucket I gave like, 25000 all that is for one whole year observation, so this might reduce actually.
+
+Speaker 2 (17:46)
+Yeah, this will reduce this. Of course will reduce, maybe this will become 105. This will become 6 to 10.
+
+Speaker 2 (17:54)
+This will become 10 to 30. This will become 30 to 50, and this will become greater than 50, most. Probably it will become like this.
+
+Speaker 2 (18:11)
+Most probably will become like this.
+
+Speaker 1 (18:16)
+Arindal wo yahi Bol rehta na ki at the end. Key, we need to see aise kaun se loghangio, if they are becoming fraud in the next 3 months, then they will again become fraud again after some time kuch bulk. Matlab jab hum iska discuss karna.
+
+Speaker 2 (18:37)
+Pragan h* Gaya tab Toh fraud Hui, Gaya, Theni Korea after they released. Then what happened?
+
+Speaker 1 (18:44)
+So basically, I think when we were trying to discuss, we should take 6 months, 3 months, one month. That time he was seeing something ki.
