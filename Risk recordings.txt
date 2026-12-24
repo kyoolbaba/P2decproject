@@ -1,0 +1,329 @@
+Speaker 1 (00:00)
+This Pragati, I saw that male in which Sumit has looked in me. So what is the requirement here so that I can help you
+
+Speaker 2 (00:17)
+Shall I or?
+
+Speaker 1 (00:19)
+Yeah, okay.
+
+Speaker 2 (00:20)
+Ah, hi session, so actually, we are building a model. You know, like to find out the merchants that might, you know, be, you know, as there might be some, you know, suspicious activities, or there might be marked as fraud due to usage activities. So right now we are taking this stack, a tag, which is called posthold, you know, like due to giving certain activities the merchant would be marked as posthold.
+
+Speaker 2 (00:46)
+So this is right. But we were asked Kashi had asked us to also add some of the merchants who would be terminal, deactivating the deactivated or terminated.
+
+Speaker 1 (00:59)
+Ok.
+
+Speaker 2 (01:00)
+Okay, so okay, when I ask this logic with Aman like he was like there are few logics, one is if the merchant says, you know, not active for more than 12 months, we would deactivate it or terminate it. Or else, you know, like he told another one. Like, where if we use on, if he's on posthold, and due to the for more than 200, you know, 10 days or something, so they would be listed as terminated or deactivated.
+
+Speaker 2 (01:28)
+So in this case we can't, we can't add both so, but you know, Kashi told there is another. Scenato, where the merchant is directly So we only knew that the merchant would the status would change from active to posthold posthold to terminated, but Kashi told there is a scenario that where the active would be directly changed to deactivated or terminated without, you know, notice of posthold, so we want. Yeah, so we wanted are this case there?
+
+Speaker 2 (01:58)
+Where the merchant is directly transition from act to true, deactivated or translated.
+
+Speaker 1 (02:04)
+Yes, we did this activity where we deactivated merchants from April to I guess October onwards so there around 6:00 on watches, we deactivated those midds and As a log, you can see it on the cell phone's Tb with the tagging is mid. I'll show you where you can see
+
+Speaker 2 (02:41)
+But, you know, on what basis did you guys actually, you know, change the status too directly?
+
+Speaker 1 (02:45)
+On the suspicious conduct on the suspicious conduct, we raise the request to the onboarding Ops for a deactivation. Picked up the request basis the approval of the head of risk and they deactivated the account mid.
+
+Speaker 2 (03:03)
+Okay, so, for example, okay, based on the suspicion. Did you guys? What did you guys look at into the?
+
+Speaker 2 (03:08)
+You know, suddenly there were any burst in transaction, or any anomally, or did you guys depend on any other model or like, actually what medias would suddenly deactivate it like, the, what is the total?
+
+Speaker 1 (03:20)
+Points data points would remain the same as the postress theme is currently doing at the post vector so there are multiple factors we check at the merchant end. We check the website liveliness, we check the website traffic. We then align check the transaction, whether they are aligned with the product listed on the website or not.
+
+Speaker 1 (03:51)
+We check the email ID is IP address and add a transaction pattern, so the same attributes that post estimate is using and currently assessing the merchant as per the checklist, so there is no as a change in what we have done for the deactivated merchants.
+
+Speaker 2 (04:12)
+Okay, so these are the parameters which you guys looked and you guys directly, okay, so is okay, whatever the things you guys looked, all those parameters is, it, will it will it be available on dB based on time to time or is it just like you guys?
+
+Speaker 1 (04:34)
+For the risk hold, all the activity is written in the db. You can say that care is something which Post with team is using.
+
+Speaker 2 (04:46)
+Which one?
+
+Speaker 1 (04:48)
+Mccare, McDonald, okay? Okay? Yeah, so whichever case is being handled or extent on the mc or as sale force.
+
+Speaker 1 (05:03)
+Those cases are updated in the Deb.
+
+Speaker 2 (05:07)
+Okay, because you also mentioned about the product. What are the products the merchant has you just checked if everything right like?
+
+Speaker 1 (05:15)
+Each every single thing they have a danger checklist, where they look out the website. Look at the merchant functions in transition, then they make the transition with the listed on the website. Come with the conclusion or spend that whether to make this merchant on hold or we can go ahead with a merchant market.
+
+Speaker 1 (05:42)
+He say.
+
+Speaker 2 (05:43)
+Okay, so at least in this half, at least half of the process were manual. You guys were like manually involved and looking at the websites and investigating it or
+
+Speaker 1 (05:56)
+Yeah, as of now Post risk team, the assessment is manual. The alerting is automated upon the MK dashboard through a data science model, and but the assessment is manual.
+
+Speaker 2 (06:11)
+Okay, and you guys assess only based on merchants, you get the alerts, right?
+
+Speaker 1 (06:18)
+Yes
+
+Speaker 2 (06:20)
+Okay, and there would be some procedure for those alerts, right? Some of the logics if so on so on. So then give the alert something like this right?
+
+Speaker 2 (06:28)
+Yes.
+
+Speaker 1 (06:30)
+There are multiple logics and rules that are embedded at the back end. And just to, you can say Suppose this team handle by the Sumit. So under Sumit, there is Purnima and the Purnima.
+
+Speaker 1 (06:55)
+Is taking care of the transaction monitoring, which is which includes the international transaction monitoring on the tride end plus the post risk monitoring right? I am not a part of Purnima's team or summit team. I directly reports to Manish Dev the deactivation activity, which we did from April almost to October that was conducted by me.
+
+Speaker 1 (07:25)
+Right, and That were the part of the hindsighting activity. So what I was doing? I am getting a report from the S MB team right and I am evaluating the merchant basis.
+
+Speaker 1 (07:47)
+The normal checklist, which the every analyst is following so While evaluation, if I found that this particular merchant is suspicious, right? So that time we were initiating requests for the deactivation directly right now we are not doing any deactivation activity. We are referring to those cases to the post resting punimasting.
+
+Speaker 2 (08:17)
+Understood, so okay, this deactivation, you know, is happened only from this year April to October and not in any time before.
+
+Speaker 1 (08:30)
+It happened, but the scenario would be different.
+
+Speaker 2 (08:33)
+Okay, and the alerts would alerts was there before, right? Even though before you start.
+
+Speaker 1 (08:38)
+Yeah, before that, there are the alerts were already in place. The MK alerts and the data science alerts and the tried, and they are using it, so they already in place, but this deactivation activity took place from the April and till
+
+Speaker 2 (09:00)
+Okay, so how accurate how many alerts? How accurate were the alerts? So how many alerts you got?
+
+Speaker 2 (09:06)
+So how many did you reactivate any percentage, or any like, did you know like you remember, like, for example, you got 100 only you only deactivated the half of it like anything like that. How much how accurate were the alerts?
+
+Speaker 1 (09:22)
+So I don't have the accuracy at this time. The problem is that There are multiple reports in my folder so I have to look at each and every report and conclude the numbers. Total numbers.
+
+Speaker 1 (09:39)
+But I know how many cases I have deactivated. It would be around 500 plus I have the data. And as you can see on my screen, there is a field which is called, is mid active
+
+Speaker 2 (09:55)
+Okay.
+
+Speaker 1 (09:57)
+If you see a tick mark, that means the Amad is active. And if you see a circle That defines this particular mid is inactive. Is right and corresponding to that you would get logs on the sale force.
+
+Speaker 1 (10:18)
+Opportunity fields where there is onboarding Ops mentioned that basis risk. We are deactivating this account.
+
+Speaker 2 (10:29)
+Okay, okay. Okay? So Okay.
+
+Speaker 2 (10:39)
+So okay. So just share, you know, like, maybe like, if you want further information on this, like whom to contact on. So you know, the db, you know, that you refer, you know, so that we can look into this, and also you have any timeline.
+
+Speaker 2 (10:57)
+Like, you know, when the merchant was deactivated and all
+
+Speaker 1 (11:03)
+I have the data. So when the mercure is reactivated, I have kept the data with me.
+
+Speaker 2 (11:10)
+So with the time you roll on what day-to-day? Yeah, with an merchant
+
+Speaker 1 (11:15)
+Yes, the deactivation date and risk school date is already there in the tracker, so if you need that tracker, I can share with you.
+
+Speaker 2 (11:23)
+We actually wanted it that okay, and also, we wanted to ask this, for example Okay, so for example, you For example, you deactivated 2 merchants, 12 merchants like let's talk about 2 scenarios. One is the merchant who recently started within, you know, like he recently started making this suspicious activity so that requires a you know, immediate attention, and we had to deactivate it. So we were very sure The other case was he started like that merchant started.
+
+Speaker 2 (11:56)
+You know, this maybe suspicious activities, long Bai, like 3 months back only, but it came to, you notice, you know, 3 months after the 3 months. Okay, so have you got any cases like this different or you got the cases like same level, because were the Alla? What is the buffer time of the alerts, for example, if there is any suspicious activities of the merchant happening today, when will you get the alert?
+
+Speaker 1 (12:24)
+So the report, which I refer on a leg daily basis, is depends upon the volume only. There is a report which is based on the gmv threshold. If any merchant crosses a threshold of ₹500000, it would come to me as an alert.
+
+Speaker 2 (12:44)
+So right rupees per day or play
+
+Speaker 1 (12:49)
+Not per day, not poddy, overall GM
+
+Speaker 2 (12:55)
+But obviously merchant will have 500000 transaction right? Like Suppose he was walking up only small segments. You're talking about small segment.
+
+Speaker 1 (13:05)
+Yeah, assembly, Assam B.
+
+Speaker 2 (13:07)
+Smv is a the full form of small merchant.
+
+Speaker 1 (13:11)
+Small small idiom, bus.
+
+Speaker 2 (13:13)
+Okay, sorry, okay, sorry, okay. Okay, understood.
+
+Speaker 1 (13:20)
+So my report is totally based on the gmb threshold, the alerts. The Post team is using the Purnima team is using it totally based on the data science model, and the inputs they have provided and time by time. They have enhanced those alerts, so For that particular thing, I would recommend you to connect with the any of the team members or the Purnima, or directly connect with the Purnia or Kartik gumbar, to have clarity on the alert based on you can say thresholds, patterns.
+
+Speaker 1 (14:05)
+And there are a few model alerts, anormally alerts and I guess 2 alerts are based on the charge back 2 alerts are based on the website if there is any increase in the fts or CTS value then you would get an alert so there are multiple alerts, I guess 30 or 35. Alerts, there.
+
+Speaker 2 (14:36)
+So this termination, immediate terminus is totally based on a model decision. The alerts that come from various models, and you guys investigate and eyeballit, and you guys just reacted it.
+
+Speaker 1 (14:47)
+Some risk hold is the decision. They can take either, they can go for a risk hold or they can mark that merchant on safer side. But for the deactivation deactivation is you can say approval based Decision, not analyst.
+
+Speaker 2 (15:12)
+Decision understood understood.
+
+Speaker 1 (15:14)
+It's right for deactivation, is something different from the risk school
+
+Speaker 2 (15:18)
+Risk code is again model driven.
+
+Speaker 1 (15:21)
+Yes, risk gold is not model driven in the model can predict the risk cold, but the problem is that the AI model cannot give. You cannot tell in a way that hey look, this merchant is bad. I am disabling or marking risk cold in the merchant, so AI model cannot work on those either.
+
+Speaker 1 (15:44)
+They can give anomalies in the form of that. There is a harisk factors involved in this merchant. It totally depends upon you, whether to take a strict action against that account, or if you are ok with a finding or observation, you can go for a market as save.
+
+Speaker 1 (16:08)
+No okay, so model doesn't give an output as a risk hold The risk analyst is the person who actually works on the alerts and give a conclusion. Basins, the findings and observation whether to mark that particular merchant on hold.
+
+Speaker 2 (16:30)
+Not okay, it is again a human involved.
+
+Speaker 1 (16:32)
+Are the manual assessment?
+
+Speaker 2 (16:33)
+Understood. It is again human involved, where based on the alerts that we get so human would manually, you know, assess it, and he would manually mark it as risk called. Right, even in same in the case of termination, also there are termination from active
+
+Speaker 1 (16:49)
+Combination termination again, this termination includes the decision from the upper side from the management relative to give termination to this. There is it something scenarios where you can send a termination letter to the merchant?
+
+Speaker 2 (17:11)
+Okay, okay.
+
+Speaker 1 (17:13)
+So that particular thing can also be discussed with the purnimas team because they also sent the termination letter GST, letters to the merchants.
+
+Speaker 2 (17:23)
+Okay, so we want to get to know this very deep, okay, so with the right person, as is Purnima and hope you can
+
+Speaker 1 (17:30)
+Gumbar, right for the models, you can discuss those things with that for the deactivation, which was a part of one of our activities right now. We are not doing it, but we have the data for the deactivated merchants, so we can provide the data. They flow as well.
+
+Speaker 2 (17:53)
+Just deactivation, you know, go on in future. Also, this program deactivation process
+
+Speaker 1 (17:58)
+I cannot. I cannot say anything on that as of now. We are not taking any action in the form of deactivation.
+
+Speaker 1 (18:09)
+But in future, if something comes in and from the management that hey look, you have to perform a deactivation, then we can Definitely go for the deactivation activity. But as of now, we are not doing
+
+Speaker 2 (18:23)
+Get okay from the outer picture. Do you feel posted and deactivation are almost same, or they are different like
+
+Speaker 1 (18:30)
+Know about all them, they are different. There. They are different, so there is a different risk called is totally depends upon.
+
+Speaker 1 (18:39)
+The assessment done by the analyst deactivation is the final decision whether to terminate the merchant or whether we are not doing any business with the merchant than deactivated the count, so deactivating account means the merchant cannot collect any sort of payment. Okay, so risk call means The merchant can collect the payment, but settlement will be pending.
+
+Speaker 2 (19:05)
+Okay, that's charge back so
+
+Speaker 1 (19:06)
+Settlement will be held by the payu. Until us, we get the clarity on the risk cold and the documentation piece. So both are different thing.
+
+Speaker 2 (19:19)
+Okay, okay. So risk, okay, so The Terminator people except the people who are active who are inactive, so the other people they are just like confirm fraud or confirm they are confirmed fraud rate.
+
+Speaker 1 (19:35)
+Again, their fraud fraud term fraudiser, broader term. We use it for merchant fraud as well as we use it for the transaction fraud so fraud. Means I'm not getting a point on why we are calling it as a fraud.
+
+Speaker 1 (19:54)
+Because yes, we can call it as a suspicious. Until unless we get the high spike or sports in the fts level Right? Okay, suppose I'll give you an example.
+
+Speaker 1 (20:09)
+Suppose one merchant has done a 100 transactions right and out of 100, there is one fraud transaction comes in from the Leh, so I cannot call that merchant as a fraud. But if I feel that this particular merchant is suspicious in terms of the transaction pattern and other anomalies that I have detected, so I can call it as a suspicious merchant, not a fraud merchant.
+
+Speaker 2 (20:36)
+So who mobile blame, whether the merchants or the users in this case
+
+Speaker 1 (20:42)
+So Blame, I would not say Might be the business, which the merchant is doing is not permissible. As per the payu policy that would be the first reason for the suspicious merchant. For the fraud for that particular merchant, if out of 100, there are 50 plus transaction on which Ali has reported fraud.
+
+Speaker 1 (21:11)
+Then in that case, I can call that merchant suspicious fraud merchant.
+
+Speaker 2 (21:15)
+Okay, okay.
+
+Speaker 1 (21:18)
+So we need, we can bifurcate that fraud Vs suspicious. Merchant can be fraud, and suspicious merchant can be fraud. Merchant can also be a suspicious merchant can also be a good one.
+
+Speaker 2 (21:34)
+Understood, understood under.
+
+Speaker 1 (21:37)
+Right? They 2 type of fraud merchant fraud is there and that the second one is transaction fraud transaction fraud. I am a genuine customer, suppose Myntra.
+
+Speaker 1 (21:48)
+Myntra is giving wallet facility to the user right taken by product. They can buy for the gift card, but on that particular product we're experiencing high value of fraud, because uh the frauds are at 1010 steps ahead of the normal individuals. They can bridge that particular wall easily, and they can, you can say misconduct or defraud any person?
+
+Speaker 1 (22:18)
+So that particular scenario would be transaction fraud. Because merchant is mytra Mitra is genuine. Second one is merchant as a fraud understood, so merchant has fought that defines that merchant, who is collecting payment from the customer, is unable to provide the services or run away with the money.
+
+Speaker 2 (22:39)
+He understood okay.
+
+Speaker 1 (22:42)
+And against that, we are getting numerous number of fraud complaints so that merchant would be called as fly-by-night merchant or fraud merchant.
+
+Speaker 2 (22:52)
+Understood, understood. Okay, for the deeper, like, you know, deeper insights, I think like we'll have to, yeah, we'll contact them.
+
+Speaker 1 (23:03)
+Yeah, for the deepest insight related to the model, you can connect with the right team, which is Purnima's team understood.
+
+Speaker 2 (23:11)
+Okay, you know, you can diseases can drop us the tables that you use and also their ids, you know, in the chat, like maybe they will start, you know, falling up them okay.
+
+Speaker 1 (23:20)
+Yes, I'll share the table of the sale force for the deactivated accounts, and the email ID, I think Purnima is already looked in, so if not, I looked in
+
+Speaker 2 (23:39)
+Okay, Yeh, then click Pragati. You have any did I miss something or you have any thing to ask Pranit?
+
+Speaker 1 (23:52)
+I think we are okay. Okay.
+
+Speaker 2 (23:55)
+Okay, that was a lot of information. Thank you so much, Sushanti, yeah
+
+Speaker 1 (24:01)
+No problem, Milan. Thank you, thank you.
